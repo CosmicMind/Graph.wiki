@@ -8,4 +8,8 @@ A powerful data structure that is backed by a RedBlackTree using an Order Statis
 
 A red-black tree is a Binary Search Tree that uses a colour property, which can either be red or black, to ensure the internal storage is approximately balanced. The benefit of the colour balance allows insertion, find, and remove operations to have a consistent worst case complexity of log(n).
 
+
+
 ## Order Statistic. 
+
+An order statistic is an augmentation to the red-black tree, which allows for keys to maintain order using indices like an Array data structure. Access using contiguous indices allows for a known key set when node keys may be completely sparse. 
