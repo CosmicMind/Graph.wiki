@@ -34,7 +34,7 @@ for var i: Int = 0; i < tree.count; ++i {
 
 ## Insert
 
-An insert operation may be done in a few ways depending on the Key type. When using an Int Key type, the tree insert method should be used:
+An insert operation may be done in a few ways depending on the key type. When using an Int key type, the Tree insert method should be used:
 
 ```swift
 // When Key is type Int
@@ -44,3 +44,13 @@ tree.insert(2, data: "Eve")
 tree.insert(3, data: "Natalie")
 ```
 
+If the Tree has a String key type, the insert method may be used, or dictionary type access may be used:
+
+```swift
+// Key is type String
+// Data is type [String: Int]
+
+tree["daniel"] = ["age": 32]
+tree["eve"] = ["age": 27]
+tree["natalie"] = ["age": 35]
+```
