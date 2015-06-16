@@ -80,6 +80,7 @@ The search method is used to return a subset Tree of matches to a parameter list
 
 ```swift
 // parameter list
+// search(keys: K...)
 
 tree["daniel"] = ["age": 32]
 tree["eve"] = ["age": 27]
@@ -92,6 +93,7 @@ or
 
 ```swift
 // array list
+// search(array: Array<K>)
 
 let friends: Tree = tree.search(["daniel", "eve", "jon"])
 println(friends) ) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
