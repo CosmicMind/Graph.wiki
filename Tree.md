@@ -65,6 +65,16 @@ To remove a key / value pair from a Tree, use the remove method.
 tree.remove("daniel")
 ```
 
+## Update
+
+To update a key / value pair from a Tree, use the update method. 
+
+```swift
+// remove(key: K, value: V?)
+
+tree.update("daniel", value: ["age": 21])
+```
+
 ## Find
 
 The find method iterates through the Tree in search of a key match. If a key is not found, nil is returned. 
@@ -72,6 +82,7 @@ The find method iterates through the Tree in search of a key match. If a key is 
 ```swift
 // find(key: K)
 // matching key
+
 println(tree.find("daniel")) // output:  ["age": 32]
 ```
 ## Search
