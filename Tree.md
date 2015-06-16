@@ -13,8 +13,21 @@ To construct a Tree<K, V>, where T is generic and may be any Type, use the follo
 ```swift
 `// Key is type Int`
 `// Data is type String`
+`
 `let tree: Tree<Int, String> = Tree<Int, String>()`
+```
 
 ## Order Statistic. 
 
 An order statistic is an augmentation to the red-black tree, which allows for keys to maintain order using indices like an Array data structure. Access using contiguous indices allows for a known key set when node keys may be completely sparse. 
+
+```swift
+`// Key is type Int`
+`// Data is type String`
+// Index access to data order 
+// from lowest to greatest
+`
+`for var i: Int = 0; i < tree.count; ++i {
+`	println("Node Data \(tree[i])")
+`}
+```
