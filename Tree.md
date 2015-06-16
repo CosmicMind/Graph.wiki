@@ -63,6 +63,7 @@ To remove a key / value pair from a Tree, use the remove method.
 // remove(key: K)
 
 tree.remove("daniel")
+```
 
 ## Find
 
@@ -72,6 +73,3 @@ The find method iterates through the Tree in search of a key match. If a key is 
 // find(key: K)
 // matching key
 println(tree.find("daniel")) // output:  ["age": 32]
-
-// non match
-println(tree.find("jon")) // output: nill
