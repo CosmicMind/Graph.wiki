@@ -94,3 +94,39 @@ or
 let friends: Tree = tree.search(["daniel", "eve", "jon"])
 println(friends) ) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
 ```
+
+## clear
+
+The clear method removes all stored key / value pairs from the Tree.
+
+```swift
+// clear()
+
+tree.clear()
+```
+
+## first
+
+The first property always points to the value where the key property is lowest from all keys in the Tree.
+
+```swift
+// lowest key value
+tree.insert(21, value: "orange")
+tree.insert(7, value: "banana")
+tree.insert(15, value: "pear")
+
+println(tree.first) // output: "banana"
+```
+
+## last
+
+The last property always points to the value where the key property is highest from all keys in the Tree.
+
+```swift
+// lowest key value
+tree.insert(21, value: "orange")
+tree.insert(7, value: "banana")
+tree.insert(15, value: "pear")
+
+println(tree.last) // output: "orange"
+```
