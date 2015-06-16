@@ -12,7 +12,7 @@ To construct a Tree<K, V>, where T is generic and may be any Type, use the follo
 
 ```swift
 // Key is type Int
-// Data is type String
+// Value is type String
 // Tree<K, V>
 
 let tree: Tree<Int, String> = Tree<Int, String>()
