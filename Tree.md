@@ -38,6 +38,7 @@ An insert operation may be done in a few ways depending on the key type. When us
 
 ```swift
 // When Key is type Int
+// tree.insert(key: K, value: V)
 
 tree.insert(1, value: "Daniel")
 ```
@@ -59,4 +60,7 @@ tree.insert("daniel", value: ["age": 32])
 
 ## Remove
 
-To remove a key / value pair from
+To remove a key / value pair from a Tree, use the remove(key: K) method. 
+
+```swift
+tree.remove("daniel")
