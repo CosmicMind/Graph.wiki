@@ -4,4 +4,6 @@
 
 A powerful data structure that is backed by a RedBlackTree using an Order Statistic. This allows for manipulation and access of the internal nodes as if an Array, while maintaining log(n) performance on all operations. All nodes in a Tree are uniquely keyed.
 
-## RedBlack Tree 
+## Red-Black Tree 
+
+A red-black tree is a Binary Search Tree that uses a colour property, which can either be red or black, to ensure the internal storage is approximately balanced. 
