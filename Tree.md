@@ -73,14 +73,24 @@ The find method iterates through the Tree in search of a key match. If a key is 
 // find(key: K)
 // matching key
 println(tree.find("daniel")) // output:  ["age": 32]
-
+```
 ## Search
 
 The search method is used to return a subset Tree of matches to a parameter list or array of key values.
 
 ```swift
 // parameter list
+
 tree["daniel"] = ["age": 32]
 tree["eve"] = ["age": 27]
-println(tree.search("daniel", "eve", "jon")) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
+
+let friends: Tree = tree.search("daniel", "eve", "jon")
+println(friends) ) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
+```
+
+or
+
+```swift
+let friends: Tree = tree.search(["daniel", "eve", "jon"])
+println(friends) ) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
 ```
