@@ -55,16 +55,6 @@ or
 tree.insert("daniel", value: ["age": 32])
 ```
 
-## Remove
-
-To remove a key / value pair from a Tree, use the remove method. 
-
-```swift
-// remove(key: K)
-
-tree.remove("daniel")
-```
-
 ## Update
 
 To update a key / value pair from a Tree, use the update method. 
@@ -73,6 +63,28 @@ To update a key / value pair from a Tree, use the update method.
 // update(key: K, value: V?)
 
 tree.update("daniel", value: ["age": 21])
+```
+
+If you know the index value, you may update using the index subscript.
+
+```swift
+tree[1] = ["age": 21]
+```
+
+When the key type is a String, updates may be done like a Dictionary type.
+
+```swift
+tree["daniel"] = ["age": 21]
+```
+
+## Remove
+
+To remove a key / value pair from a Tree, use the remove method. 
+
+```swift
+// remove(key: K)
+
+tree.remove("daniel")
 ```
 
 ## Find
