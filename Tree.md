@@ -126,6 +126,7 @@ The first property always points to the value where the key property is lowest f
 
 ```swift
 // lowest key value
+
 tree.insert(21, value: "orange")
 tree.insert(7, value: "banana")
 tree.insert(15, value: "pear")
@@ -138,7 +139,8 @@ println(tree.first) // output: "banana"
 The last property always points to the value where the key property is highest from all keys in the Tree.
 
 ```swift
-// lowest key value
+// highest key value
+
 tree.insert(21, value: "orange")
 tree.insert(7, value: "banana")
 tree.insert(15, value: "pear")
@@ -151,7 +153,7 @@ println(tree.last) // output: "orange"
 The empty property is a boolean check of whether the Tree has any nodes or not. 
 
 ```swift
-// lowest key value
+// empty check
 
 tree.insert(21, value: "orange")
 println(tree.empty) // output: false
@@ -162,10 +164,11 @@ println(tree.empty) // output: false
 The count property is the total number of nodes in the Tree.
 
 ```swift
-// lowest key value
+// total number of nodes
+
 tree.insert(21, value: "orange")
 tree.insert(7, value: "banana")
 tree.insert(15, value: "pear")
 
-println(tree.count) // output: 1
+println(tree.count) // output: 3
 ```
