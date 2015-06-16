@@ -28,7 +28,7 @@ An order statistic is an augmentation to the red-black tree, which allows for ke
 // from lowest to greatest
 
 for var i: Int = 0; i < tree.count; ++i {
-	println("Node Data: \(tree[i])")
+	println("Node Value: \(tree[i])")
 }
 ```
 
@@ -39,7 +39,7 @@ An insert operation may be done in a few ways depending on the key type. When us
 ```swift
 // When Key is type Int
 
-tree.insert(1, data: "Daniel")
+tree.insert(1, value: "Daniel")
 ```
 
 If the Tree has a String key type, the insert method may be used, or dictionary type access may be used:
@@ -54,5 +54,9 @@ tree["daniel"] = ["age": 32]
 or
 
 ```swift
-tree.insert("daniel", data: ["age": 32])
+tree.insert("daniel", value: ["age": 32])
 ```
+
+## Remove
+
+To remove a key / value pair from
