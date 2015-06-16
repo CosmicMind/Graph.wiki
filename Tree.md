@@ -97,7 +97,7 @@ tree["daniel"] = ["age": 32]
 tree["eve"] = ["age": 27]
 
 let friends: Tree = tree.search("daniel", "eve", "jon")
-println(friends) ) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
+println(friends) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
 ```
 
 or
@@ -107,7 +107,7 @@ or
 // search(array: Array<K>)
 
 let friends: Tree = tree.search(["daniel", "eve", "jon"])
-println(friends) ) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
+println(friends) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
 ```
 
 ## Clear
