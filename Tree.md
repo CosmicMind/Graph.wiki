@@ -11,8 +11,8 @@ A red-black tree is a Binary Search Tree that uses a color property, which can e
 To construct a Tree<K, V>, where T is generic and may be any Type, use the following syntax:
 
 ```swift
-// Key is type Int
-// Value is type String
+// key is type Int
+// value is type String
 // Tree<K, V>
 
 let tree: Tree<Int, String> = Tree<Int, String>()
