@@ -40,8 +40,6 @@ An insert operation may be done in a few ways depending on the key type. When us
 // When Key is type Int
 
 tree.insert(1, data: "Daniel")
-tree.insert(2, data: "Eve")
-tree.insert(3, data: "Natalie")
 ```
 
 If the Tree has a String key type, the insert method may be used, or dictionary type access may be used:
@@ -51,6 +49,10 @@ If the Tree has a String key type, the insert method may be used, or dictionary 
 // Data is type [String: Int]
 
 tree["daniel"] = ["age": 32]
-tree["eve"] = ["age": 27]
-tree["natalie"] = ["age": 35]
+```
+
+or
+
+```swift
+tree.insert("daniel", data: ["age": 32])
 ```
