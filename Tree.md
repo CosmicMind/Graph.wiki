@@ -23,10 +23,8 @@ let tree: Tree<Int, String> = Tree<Int, String>()
 An order statistic is an augmentation to the red-black tree, which allows for keys to maintain order using indices like an Array data structure. Access using contiguous indices allows for a known key set when node keys may be completely sparse. 
 
 ```swift
-// Key is type Int
-// Data is type String
-// Index access to data order 
-// from lowest to greatest
+// Index access to storage value 
+// in order from lowest to greatest
 
 for var i: Int = 0; i < tree.count; ++i {
 	println("Node Value: \(tree[i])")
@@ -38,7 +36,6 @@ for var i: Int = 0; i < tree.count; ++i {
 An insert operation may be done in a few ways depending on the key type. When using an Int key type, the Tree insert method should be used:
 
 ```swift
-// When Key is type Int
 // tree.insert(key: K, value: V)
 
 tree.insert(1, value: "Daniel")
@@ -47,7 +44,6 @@ tree.insert(1, value: "Daniel")
 If the Tree has a String key type, the insert method may be used, or dictionary type access may be used:
 
 ```swift
-// Key is type String
 // Data is type [String: Int]
 
 tree["daniel"] = ["age": 32]
