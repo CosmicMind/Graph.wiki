@@ -95,7 +95,7 @@ let friends: Tree = tree.search(["daniel", "eve", "jon"])
 println(friends) ) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
 ```
 
-## clear
+## Clear
 
 The clear method removes all stored key / value pairs from the Tree.
 
@@ -105,7 +105,7 @@ The clear method removes all stored key / value pairs from the Tree.
 tree.clear()
 ```
 
-## first
+## First
 
 The first property always points to the value where the key property is lowest from all keys in the Tree.
 
@@ -118,7 +118,7 @@ tree.insert(15, value: "pear")
 println(tree.first) // output: "banana"
 ```
 
-## last
+## Last
 
 The last property always points to the value where the key property is highest from all keys in the Tree.
 
@@ -129,4 +129,28 @@ tree.insert(7, value: "banana")
 tree.insert(15, value: "pear")
 
 println(tree.last) // output: "orange"
+```
+
+## Empty
+
+The empty property is a boolean check of whether the Tree has any nodes or not. 
+
+```swift
+// lowest key value
+
+tree.insert(21, value: "orange")
+println(tree.empty) // output: false
+```
+
+## Count
+
+The count property is the total number of nodes in the Tree.
+
+```swift
+// lowest key value
+tree.insert(21, value: "orange")
+tree.insert(7, value: "banana")
+tree.insert(15, value: "pear")
+
+println(tree.count) // output: 1
 ```
