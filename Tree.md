@@ -31,3 +31,16 @@ for var i: Int = 0; i < tree.count; ++i {
 	println("Node Data: \(tree[i])")
 }
 ```
+
+## Insert
+
+An insert operation may be done in a few ways depending on the Key type. When using an Int Key type, the tree insert method should be used:
+
+```swift
+// When Key is type Int
+
+tree.insert(1, data: "Daniel")
+tree.insert(2, data: "Eve")
+tree.insert(3, data: "Natalie")
+```
+
