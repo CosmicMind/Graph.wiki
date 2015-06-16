@@ -13,6 +13,7 @@ To construct a Tree<K, V>, where T is generic and may be any Type, use the follo
 ```swift
 // Key is type Int
 // Data is type String
+// Tree<K, V>
 
 let tree: Tree<Int, String> = Tree<Int, String>()
 ```
@@ -60,7 +61,9 @@ tree.insert("daniel", value: ["age": 32])
 
 ## Remove
 
-To remove a key / value pair from a Tree, use the remove(key: K) method. 
+To remove a key / value pair from a Tree, use the remove method. 
 
 ```swift
+// remove(key: K)
+
 tree.remove("daniel")
