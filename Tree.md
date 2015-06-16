@@ -122,14 +122,14 @@ let friends: Tree = tree.search(["daniel", "eve", "jon"])
 println(friends) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
 ```
 
-## Clear
+## Remove All
 
-The clear method removes all stored key / value pairs from the Tree.
+The removeAll method removes all stored key / value pairs from the Tree.
 
 ```swift
-// clear()
+// removeAll()
 
-tree.clear()
+tree.removeAll()
 ```
 
 ## First
