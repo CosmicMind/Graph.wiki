@@ -91,6 +91,8 @@ println(friends) ) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]]
 or
 
 ```swift
+// array list
+
 let friends: Tree = tree.search(["daniel", "eve", "jon"])
 println(friends) ) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
 ```
