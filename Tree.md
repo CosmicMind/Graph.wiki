@@ -8,7 +8,12 @@ A powerful data structure that is backed by a RedBlackTree using an Order Statis
 
 A red-black tree is a Binary Search Tree that uses a colour property, which can either be red or black, to ensure the internal storage is approximately balanced. The benefit of the colour balance allows insertion, find, and remove operations to have a consistent worst case complexity of log(n).
 
+To construct a Tree<K, V>, where T is generic and may be any Type, use the following syntax:
 
+```swift
+`// Key is type Int`
+`// Data is type String`
+`let tree: Tree<Int, String> = Tree<Int, String>()`
 
 ## Order Statistic. 
 
