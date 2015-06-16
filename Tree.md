@@ -70,7 +70,7 @@ tree.remove("daniel")
 To update a key / value pair from a Tree, use the update method. 
 
 ```swift
-// remove(key: K, value: V?)
+// update(key: K, value: V?)
 
 tree.update("daniel", value: ["age": 21])
 ```
