@@ -20,7 +20,7 @@ let tree: Tree<Int, String> = Tree<Int, String>()
 
 ## Order Statistic
 
-Trees use an **order statistic**, which allow for **contiguous** index access like an Array data structure. Contiguous indices allow for a known key-set when node keys may be sparse.
+Trees use an **order statistic**, which allows for **contiguous** index access like an Array data structure. Contiguous indices allow for a known key-set when node keys may be sparse.
 
 ```swift
 for var i: Int = 0; i < tree.count; ++i {
