@@ -1,12 +1,18 @@
 ### Overview
 
-A powerful data structure that is backed by a RedBlackTree using an Order Statistic. This allows for manipulation and access of the internal nodes as if an Array, while maintaining log(n) performance on all operations. All nodes in a Tree are uniquely keyed.
+A powerful data structure that is backed by a [Red-Black Tree](https://github.com/GraphKit/GraphKit/wiki/Red-Black-Tree). Tree subclasses GraphKit's implementation of a RedBlackTree data structure, and offers enhanced search features.
 
-## Red-Black Tree 
+## Generics
 
-A red-black tree is a Binary Search Tree that uses a color property, which can either be red or black, to ensure the internal storage is approximately balanced. The benefit of the color balance allows insertion, find, and remove operations to have a consistent worst case complexity of log(n).
+A Tree uses generics, which allow for dynamic key-type and value-type. 
 
-To construct a Tree<K, V>, where T is generic and may be any Type, use the following syntax:
+```swift
+Tree<Key, Value>
+```
+
+## Creating a Tree
+
+A Tree has a single initializer and offers unique key storage. Below is an example of a Tree that has a key-type of Int and a value-type of String.
 
 ```swift
 let tree: Tree<Int, String> = Tree<Int, String>()
