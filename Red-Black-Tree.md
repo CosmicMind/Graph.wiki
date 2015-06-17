@@ -8,6 +8,10 @@ GraphKit augments the red-black tree to include an **order statistic**, which al
 
 A red-black tree uses generics, which allow for dynamic key-type and value-type. 
 
+```swift
+RedBlackTree<Key, Value>
+```
+
 ## Creating a Red-Black Tree
 
 There are two initializers for a red-black tree, one offers unique key values, the other allows for duplicate key values within the tree. By default, the key values are not unique. Below is an example of a red-black tree that has a key-type of Int and a value-type of String. 
