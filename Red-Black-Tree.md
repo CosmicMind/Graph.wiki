@@ -2,4 +2,17 @@
 
 A **red-black tree** is a Binary Search Tree that uses a color property, which can either be **red** or **black**, to ensure the internal storage is **approximately balanced** in order to guarantee that basic dynamic-set operations take O(logn) time in the worst case.
 
-GraphKit augments the red-black tree, to include an **order statistic**, which allows for **contiguous** index access like an Array data structure. Contiguous indices allow for a known key set when node keys may be completely sparse.
+GraphKit augments the red-black tree to include an **order statistic**, which allows for **contiguous** index access like an Array data structure. Contiguous indices allow for a known key-set when node keys may be completely sparse.
+
+## Generics
+
+A red-black tree uses generics, which allow for dynamic key-type and value-type. 
+
+## Creating a Red-Black Tree
+
+There are two initializers for a red-black tree, one offers unique key values, the other allows for duplicate key values within the tree. By default, the key values are not unique. Below is an example of a red-black tree that has a key-type of Int and a value-type of String. 
+
+```swift
+let rb1: RedBlackTree<Int, String> = RedBlackTree<Int, String>()
+
+let rb2: RedBlackTree<Int, String> = RedBlackTree<Int, String>(unique: true) 
