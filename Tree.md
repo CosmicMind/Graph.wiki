@@ -20,7 +20,7 @@ let tree: Tree<Int, String> = Tree<Int, String>()
 
 ## Order Statistic
 
-An order statistic is an augmentation to the red-black tree, which allows for keys to maintain order using indices like an Array data structure. Access using contiguous indices allows for a known key set when node keys may be completely sparse. 
+GraphKit augments the red-black tree to include an **order statistic**, which allows for **contiguous** index access like an Array data structure. Contiguous indices allow for a known key-set when node keys may be completely sparse.
 
 ```swift
 for var i: Int = 0; i < tree.count; ++i {
