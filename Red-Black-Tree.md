@@ -6,7 +6,7 @@ GraphKit augments the red-black tree to include an **order statistic**, which al
 
 ## Generics
 
-A RedBlackTree uses generics, which allow for dynamic key-type and value-type. 
+A RedBlackTree uses generics, which allows for dynamic key-type and value-type. 
 
 ```swift
 RedBlackTree<Key, Value>
