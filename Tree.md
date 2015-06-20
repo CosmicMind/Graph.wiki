@@ -78,7 +78,7 @@ tree.remove("daniel")
 
 ## Find
 
-The find method iterates through the Tree in search of a key match. If a key is not found, nil is returned. 
+The find method traverses through the Tree in search of a key match. If a key is not found, nil is returned. 
 
 ```swift
 println(tree.find("daniel")) // output:  ["age": 32]
