@@ -24,11 +24,39 @@ let rb2: RedBlackTree<Int, String> = RedBlackTree<Int, String>(unique: true)
 
 ## Insert a New Red-Black Node
 
-A **red-black node** is inserted in the tree using a key / value pair model. A **key** may be any type. Based on the type of key index, different features are available. For example, using a key of type String allows for dictionary style access. 
+A **red-black node** is inserted in the tree using a key / value pair model.
 
 ```swift
-rbi["name"] = "Daniel"
+// user id index for user objects
+
+let u1: User = User(id: 12345, name: "Michael", "username": "mich11")
+rbtree.insert(12345, value: u1)
 ```
+
+or
+
+```swift
+// username index
+
+let u2: User = User(id: 8767, name: "Jenn", "username": "genn88")
+rbtree.insert("jenn88", value: u2)
+
+ A **key** may be any type. Based on the type of key index, different features are available. For example, using a key of type String allows for dictionary style access. 
+
+```swift
+rbtree["name"] = "Daniel"
+
+println(rbtree["name"])
+```
+
+
+
+
+
+
+
+
+
 
 Well what's the benefit that a red-black tree offers? A red-black tree offers order to the key values based on lowest to greatest key index value. So let's expand on the above example. Let's use a tree to search alphabetically for User objects by username. The structure then looks like:
 
@@ -55,8 +83,11 @@ u2.username = "eve"
 
 rbtree.insert(u2.username!, value: u2)
 
-for i in rbtree {
-	if "daniel" == i?.username {
-		println(i?.username)
+for user in rbtree {
+	if "daniel" == user!.username {
+		println(user!.username)
 	}
 }
+```
+
+When searching through the users for "daniel", the names are already sorted alphabetically, allowing a large list to be searched with better performance. For example, to split the search time in half, you can divide the list into half by comparing the middle index value with the value 
