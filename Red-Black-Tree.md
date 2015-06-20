@@ -24,8 +24,16 @@ let rb2: RedBlackTree<Int, String> = RedBlackTree<Int, String>(unique: true)
 
 ## Insert a New Red-Black Node
 
-A **red-black node** is inserted in the tree using a key / value pair. A **key** may be any type. Based on the type of key index, different features are available. For example, using a key of type String allows for dictionary style access. 
+A **red-black node** is inserted in the tree using a key / value pair. A **key** may be any type. For example:
 
 ```swift
-rbtree["name"] = "Daniel"
+rbtree.insert(123, value: "daniel")
+```
+
+Different key types allow for insertion in different ways. When a String key type is used, the insert method or dictionary style insertion is possible:
+
+```swift
+rbtree.insert("daniel", value: 123)
+
+rbtree["daniel"] = 123
 ```
