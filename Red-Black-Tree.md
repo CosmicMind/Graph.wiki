@@ -68,3 +68,55 @@ var u3: User? = rbtree.find(123)
 
 For more advanced search features, there are two subclasses of the RedBlackTree: [Tree](https://github.com/GraphKit/GraphKit/wiki/Tree) and [MultiTree](https://github.com/GraphKit/GraphKit/wiki/Multi-Tree).
 
+## Remove All
+
+The removeAll method removes all stored key / value pairs from the RedBlackTree.
+
+```swift
+rbtree.removeAll()
+```
+
+## First
+
+The first property always points to the value where the key property is lowest from all keys in the RedBlackTree.
+
+```swift
+rbtree.insert(21, value: "orange")
+rbtree.insert(7, value: "banana")
+rbtree.insert(15, value: "pear")
+
+println(rbtree.first) // output: "banana"
+```
+
+## Last
+
+The last property always points to the value where the key property is highest from all keys in the RedBlackTree.
+
+```swift
+rbtree.insert(21, value: "orange")
+rbtree.insert(7, value: "banana")
+rbtree.insert(15, value: "pear")
+
+println(rbtree.last) // output: "orange"
+```
+
+## Empty
+
+The empty property is a boolean check of whether the RedBlackTree has any nodes or not. 
+
+```swift
+rbtree.insert(21, value: "orange")
+println(rbtree.empty) // output: false
+```
+
+## Count
+
+The count property is the total number of nodes in a RedBlackTree.
+
+```swift
+rbtree.insert(21, value: "orange")
+rbtree.insert(7, value: "banana")
+rbtree.insert(15, value: "pear")
+
+println(rbtree.count) // output: 3
+```
