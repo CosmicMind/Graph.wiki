@@ -38,7 +38,15 @@ rbtree.insert("daniel", value: 123)
 rbtree["daniel"] = 123
 ```
 
-### Remove a Red-Black Node
+If the RedBlackTree.unique boolean is false, then additional objects with the same key may be inserted. 
+
+```swift
+rbtree.insert("daniel", value: ["username": "dan88", "age": 32])
+
+rbtree.insert("daniel", value: ["username": "gizooow", "age": 25])
+```
+
+## Remove a Red-Black Node
 
 To remove a node, use the remove method and pass in the key to remove.
 
@@ -46,4 +54,14 @@ To remove a node, use the remove method and pass in the key to remove.
 rbtree.remove(123)
 
 rbtree.remove("daniel")
+```
+
+If the RedBlackTree.unique boolean is false, then all keys with the same value are removed. 
+
+## Find a Red-Black Node
+
+The find method returns the first key match in a unique and non-unique key set. 
+
+```swift
+var u3: User? = rbtree.find(123)
 ```
