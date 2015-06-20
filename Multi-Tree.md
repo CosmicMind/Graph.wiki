@@ -48,7 +48,7 @@ or
 tree.insert("daniel", value: ["age": 32])
 ```
 
-For non-unique keys, the insert method ensures the key / pair is not overwritten. If the dictionary subscript is used, then it will update the first key match in the tree.
+For non-unique keys, the insert method ensures the key / pair is not overwritten. If the dictionary subscript is used, then it will update the first key match in the MultiTree.
 
 ## Update
 
@@ -87,72 +87,72 @@ println(mtree.find("daniel")) // output:  ["age": 32]
 ```
 ## Search
 
-The search method is used to return a subset Tree of matches to a parameter list or array of key values.
+The search method is used to return a subset MultiTree of matches to a parameter list or array of key values.
 
 ```swift
-tree["daniel"] = ["age": 32]
-tree["eve"] = ["age": 27]
+mtree["daniel"] = ["age": 32]
+mtree["eve"] = ["age": 27]
 
-let friends: Tree = tree.search("daniel", "eve", "jon")
-println(friends) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
+let friends: MultiTree = mtree.search("daniel", "eve", "jon")
+println(friends) // output: MultiTree(["daniel": ["age": 32]], ["eve": ["age": 27]])
 ```
 
 or
 
 ```swift
-let friends: Tree = tree.search(["daniel", "eve", "jon"])
-println(friends) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
+let friends: MultiTree = mtree.search(["daniel", "eve", "jon"])
+println(friends) // output: MultiTree(["daniel": ["age": 32]], ["eve": ["age": 27]])
 ```
 
 ## Remove All
 
-The removeAll method removes all stored key / value pairs from the Tree.
+The removeAll method removes all stored key / value pairs from the MultiTree.
 
 ```swift
-tree.removeAll()
+mtree.removeAll()
 ```
 
 ## First
 
-The first property always points to the value where the key property is lowest from all keys in the Tree.
+The first property always points to the value where the key property is lowest from all keys in the MultiTree.
 
 ```swift
-tree.insert(21, value: "orange")
-tree.insert(7, value: "banana")
-tree.insert(15, value: "pear")
+mtree.insert(21, value: "orange")
+mtree.insert(7, value: "banana")
+mtree.insert(15, value: "pear")
 
-println(tree.first) // output: "banana"
+println(mtree.first) // output: "banana"
 ```
 
 ## Last
 
-The last property always points to the value where the key property is highest from all keys in the Tree.
+The last property always points to the value where the key property is highest from all keys in the MultiTree.
 
 ```swift
-tree.insert(21, value: "orange")
-tree.insert(7, value: "banana")
-tree.insert(15, value: "pear")
+mtree.insert(21, value: "orange")
+mtree.insert(7, value: "banana")
+mtree.insert(15, value: "pear")
 
-println(tree.last) // output: "orange"
+println(mtree.last) // output: "orange"
 ```
 
 ## Empty
 
-The empty property is a boolean check of whether the Tree has any nodes or not. 
+The empty property is a boolean check of whether the MultiTree has any nodes or not. 
 
 ```swift
-tree.insert(21, value: "orange")
-println(tree.empty) // output: false
+mtree.insert(21, value: "orange")
+println(mtree.empty) // output: false
 ```
 
 ## Count
 
-The count property is the total number of nodes in the Tree.
+The count property is the total number of nodes in a MultiTree.
 
 ```swift
-tree.insert(21, value: "orange")
-tree.insert(7, value: "banana")
-tree.insert(15, value: "pear")
+mtree.insert(21, value: "orange")
+mtree.insert(7, value: "banana")
+mtree.insert(15, value: "pear")
 
-println(tree.count) // output: 3
+println(mtree.count) // output: 3
 ```
