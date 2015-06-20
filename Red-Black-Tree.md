@@ -20,3 +20,24 @@ There are two initializers for a red-black tree, one offers unique key values, t
 let rb1: RedBlackTree<Int, String> = RedBlackTree<Int, String>()
 
 let rb2: RedBlackTree<Int, String> = RedBlackTree<Int, String>(unique: true) 
+
+## Insert a New Red-Black Node
+
+A **red-black node** is inserted in the tree using a key / value pair model. A **key** may be any type. Based on the type of key index, different features are available. For example, using a key of type String allows for dictionary style access. 
+
+```swift
+rbi["name"] = "Daniel"
+```
+
+Well what's the benefit that a red-black tree offers? A red-black tree offers order to the key values based on lowest to greatest key index value. So let's expand on the above example. Let's use a tree to search alphabetically for User objects by username. The structure then looks like:
+
+```swift
+RedBlackTree<Username, User>
+```
+
+and may be used like this:
+
+```swift
+for node in rbtree {
+
+}
