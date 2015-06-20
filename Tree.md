@@ -50,7 +50,7 @@ tree.insert("daniel", value: ["age": 32])
 
 ## Update
 
-To update a key / value pair from a Tree, use the update method. 
+To update a key / value pair in a Tree, use the update method. 
 
 ```swift
 tree.update("daniel", value: ["age": 21])
