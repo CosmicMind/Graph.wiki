@@ -24,23 +24,32 @@ let rb2: RedBlackTree<Int, String> = RedBlackTree<Int, String>(unique: true)
 
 ## Insert a New Red-Black Node
 
-A **red-black node** is inserted in the tree using a key / value pair model.
+A **red-black node** is inserted in the tree using a key / value pair.
 
 ```swift
 // user id index for user objects
 
-let u1: User = User(id: 12345, name: "Michael", username: "mich11")
-rbtree.insert(12345, value: u1)
-```
+struct User {
+    var username: String?
+}
 
-or
+let rbtree: RedBlackTree<String, User>  = RedBlackTree<String, User>()
 
-```swift
-// username index
+var u1: User = User()
+u1.username = "michaelray"
 
-let u2: User = User(id: 8767, name: "Jenn", username: "genn88")
-rbtree.insert("jenn88", value: u2)
-```
+rbtree.insert(u1.username!, value: u1)
+
+var u2: User = User()
+u2.username = "jenn88"
+
+rbtree.insert(u2.username!, value: u2)
+
+for user in rbtree {
+    if "daniel" == user!.username {
+        println(user!.username)
+    }
+}
 
  A **key** may be any type. Based on the type of key index, different features are available. For example, using a key of type String allows for dictionary style access. 
 
