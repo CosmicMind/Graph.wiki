@@ -55,19 +55,19 @@ For non-unique keys, the insert method ensures the key / pair is not overwritten
 To update a key / value pairin a MultiTree, use the update method. 
 
 ```swift
-tree.update("daniel", value: ["age": 21])
+mtree.update("daniel", value: ["age": 21])
 ```
 
 If you know the index value, you may update using the index subscript.
 
 ```swift
-tree[1] = ["age": 21]
+mtree[1] = ["age": 21]
 ```
 
 When the key type is a String, updates may be done like a Dictionary type.
 
 ```swift
-tree["daniel"] = ["age": 21]
+mtree["daniel"] = ["age": 21]
 ```
 
 ## Remove
@@ -75,15 +75,15 @@ tree["daniel"] = ["age": 21]
 To remove a key / value pair from a Tree, use the remove method. 
 
 ```swift
-tree.remove("daniel")
+mtree.remove("daniel")
 ```
 
 ## Find
 
-The find method iterates through the Tree in search of a key match. If a key is not found, nil is returned. 
+The find method traverses through the MultiTree in search of a key match. If a key is not found, nil is returned. 
 
 ```swift
-println(tree.find("daniel")) // output:  ["age": 32]
+println(mtree.find("daniel")) // output:  ["age": 32]
 ```
 ## Search
 
