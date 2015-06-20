@@ -145,7 +145,7 @@ println(tree.empty) // output: false
 
 ## Count
 
-The count property is the total number of nodes in the Tree.
+The count property is the total number of nodes in a Tree.
 
 ```swift
 tree.insert(21, value: "orange")
