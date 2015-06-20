@@ -37,3 +37,13 @@ rbtree.insert("daniel", value: 123)
 
 rbtree["daniel"] = 123
 ```
+
+### Remove a Red-Black Node
+
+To remove a node, use the remove method and pass in the key to remove.
+
+```swift
+rbtree.remove(123)
+
+rbtree.remove("daniel")
+```
