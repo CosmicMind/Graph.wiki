@@ -4,7 +4,7 @@ A powerful data structure that is backed by a [Red-Black Tree](https://github.co
 
 ## Generics
 
-A Tree uses generics, which allow for dynamic key-type and value-type. 
+A Tree uses generics, which allows for dynamic key-type and value-type. 
 
 ```swift
 Tree<Key, Value>
