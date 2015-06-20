@@ -18,7 +18,7 @@ A Tree has a single initializer and offers unique key storage. Below is an examp
 let tree: Tree<Int, String> = Tree<Int, String>()
 ```
 
-## Order Statistic
+## Subscript [index: Int]
 
 Trees use an **order statistic**, which allows for **contiguous** index access like an Array data structure. Contiguous indices allow for a known key-set when node keys may be sparse.
 
