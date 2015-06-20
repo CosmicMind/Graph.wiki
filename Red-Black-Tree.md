@@ -66,4 +66,4 @@ The find method returns the first key match in a unique and non-unique key set.
 var u3: User? = rbtree.find(123)
 ```
 
-For more advanced search features, there are two subclasses of the RedBlackTree, [Tree](https://github.com/GraphKit/GraphKit/wiki/Tree) and [MultiTree](https://github.com/GraphKit/GraphKit/wiki/MultiTree).
+For more advanced search features, there are two subclasses of the RedBlackTree: [Tree](https://github.com/GraphKit/GraphKit/wiki/Tree) and [MultiTree](https://github.com/GraphKit/GraphKit/wiki/MultiTree).
