@@ -24,80 +24,14 @@ let rb2: RedBlackTree<Int, String> = RedBlackTree<Int, String>(unique: true)
 
 ## Insert a New Red-Black Node
 
-A **red-black node** is inserted in the tree using a key / value pair.
-
-```swift
-// user id index for user objects
-
-struct User {
-    var username: String?
-}
-
-let rbtree: RedBlackTree<String, User>  = RedBlackTree<String, User>()
-
-var u1: User = User()
-u1.username = "michaelray"
-
-rbtree.insert(u1.username!, value: u1)
-
-var u2: User = User()
-u2.username = "jenn88"
-
-rbtree.insert(u2.username!, value: u2)
-
-for user in rbtree {
-    if "daniel" == user!.username {
-        println(user!.username)
-    }
-}
-
- A **key** may be any type. Based on the type of key index, different features are available. For example, using a key of type String allows for dictionary style access. 
+A **red-black node** is inserted in the tree using a key / value pair. A **key** may be any type. Based on the type of key index, different features are available. For example, using a key of type String allows for dictionary style access. 
 
 ```swift
 rbtree["name"] = "Daniel"
-
-println(rbtree["name"])
 ```
 
+### Interview Question Username Index
 
+Once I was in an interview and had been asked to solve an interesting problem. I was given a scenario where users would be logging into a chat service, and that when they first enter the chat service, 10 random active users would be ready to chat. 
 
-
-
-
-
-
-
-
-Well what's the benefit that a red-black tree offers? A red-black tree offers order to the key values based on lowest to greatest key index value. So let's expand on the above example. Let's use a tree to search alphabetically for User objects by username. The structure then looks like:
-
-```swift
-RedBlackTree<Username, User>
-```
-
-and may be used like this:
-
-```swift
-struct User {
-	var username: String?
-}
-
-let rbtree: RedBlackTree<String, User>  = RedBlackTree<String, User>()
-
-var u1: User = User()
-u1.username = "daniel"
-
-rbtree.insert(u1.username!, value: u1)
-
-var u2: User = User()
-u2.username = "eve"
-
-rbtree.insert(u2.username!, value: u2)
-
-for user in rbtree {
-	if "daniel" == user!.username {
-		println(user!.username)
-	}
-}
-```
-
-When searching through the users for "daniel", the names are already sorted alphabetically, allowing a large list to be searched with better performance. For example, to split the search time in half, you can divide the list into half by comparing the middle index value with the value 
+I initially thought, well I need to store the active users in a way that I can easily work with. I chose a red-black tree. I knew inserting their IDS with a cached copy of their data would avoid requests to a remote resource and may grow nicely as users logged in. All basic operations execute in O(logn) complexity.
