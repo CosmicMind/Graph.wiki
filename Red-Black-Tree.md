@@ -20,6 +20,7 @@ There are two initializers for a red-black tree, one offers unique key values, t
 let rb1: RedBlackTree<Int, String> = RedBlackTree<Int, String>()
 
 let rb2: RedBlackTree<Int, String> = RedBlackTree<Int, String>(unique: true) 
+```
 
 ## Insert a New Red-Black Node
 
