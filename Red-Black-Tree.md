@@ -29,7 +29,7 @@ A **red-black node** is inserted in the tree using a key / value pair model.
 ```swift
 // user id index for user objects
 
-let u1: User = User(id: 12345, name: "Michael", "username": "mich11")
+let u1: User = User(id: 12345, name: "Michael", username: "mich11")
 rbtree.insert(12345, value: u1)
 ```
 
@@ -38,7 +38,7 @@ or
 ```swift
 // username index
 
-let u2: User = User(id: 8767, name: "Jenn", "username": "genn88")
+let u2: User = User(id: 8767, name: "Jenn", username: "genn88")
 rbtree.insert("jenn88", value: u2)
 ```
 
