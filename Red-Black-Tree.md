@@ -67,3 +67,4 @@ var u3: User? = rbtree.find(123)
 ```
 
 For more advanced search features, there are two subclasses of the RedBlackTree: [Tree](https://github.com/GraphKit/GraphKit/wiki/Tree) and [MultiTree](https://github.com/GraphKit/GraphKit/wiki/MultiTree).
+
