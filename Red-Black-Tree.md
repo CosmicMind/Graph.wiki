@@ -34,4 +34,4 @@ rbtree["name"] = "Daniel"
 
 Once I was in an interview and had been asked to solve an interesting problem. I was given a scenario where users would be logging into a chat service, and that when they first enter the chat service, 10 random active users would be ready to chat. 
 
-I initially thought, well I need to store the active users in a way that I can easily work with. I chose a red-black tree. I knew inserting their IDS with a cached copy of their data would avoid requests to a remote resource and may grow nicely as users logged in. All basic operations execute in O(logn) complexity.
+I initially thought, well I need to store the active users in a way that I can easily work with. I chose a red-black tree. I knew inserting their IDs with a cached copy of their data would avoid requests to a remote resource and may grow nicely as users logged in. All basic operations execute in O(logn) complexity, which means I can insert and search for active users in O(logn). 
