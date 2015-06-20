@@ -39,6 +39,24 @@ RedBlackTree<Username, User>
 and may be used like this:
 
 ```swift
-for node in rbtree {
+struct User {
+	var username: String?
+}
 
+let rbtree: RedBlackTree<String, User>  = RedBlackTree<String, User>()
+
+var u1: User = User()
+u1.username = "daniel"
+
+rbtree.insert(u1.username!, value: u1)
+
+var u2: User = User()
+u2.username = "eve"
+
+rbtree.insert(u2.username!, value: u2)
+
+for i in rbtree {
+	if "daniel" == i?.username {
+		println(i?.username)
+	}
 }
