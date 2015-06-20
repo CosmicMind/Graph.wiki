@@ -40,6 +40,7 @@ or
 
 let u2: User = User(id: 8767, name: "Jenn", "username": "genn88")
 rbtree.insert("jenn88", value: u2)
+```
 
  A **key** may be any type. Based on the type of key index, different features are available. For example, using a key of type String allows for dictionary style access. 
 
