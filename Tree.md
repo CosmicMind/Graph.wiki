@@ -1,6 +1,6 @@
 ### Overview
 
-A powerful data structure that is backed by a [Red-Black Tree](https://github.com/GraphKit/GraphKit/wiki/Red-Black-Tree). Tree subclasses GraphKit's implementation of a RedBlackTree data structure, and offers enhanced search features.
+A powerful data structure that is backed by a [RedBlackTree](https://github.com/GraphKit/GraphKit/wiki/RedBlackTree). Tree subclasses GraphKit's implementation of a RedBlackTree data structure, and offers enhanced search features.
 
 ### Generics
 
