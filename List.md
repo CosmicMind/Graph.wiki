@@ -16,42 +16,42 @@ List<T>
 let list: List<Int> = List<Int>()
 ```
 
-### Insert Front
+### Insert At Front
 
-The insertFront method inserts new values at the front of the List.
+The insertAtFront method inserts new values at the front of the List.
 
 ```swift
-list.insertFront(1)
-list.insertFront(2)
-list.insertFront(3)
+list.insertAtFront(1)
+list.insertAtFront(2)
+list.insertAtFront(3)
 ```
 
 ### Front
 
-The front property returns the value at the front of the List. Unlike the removeFront method, the front property does not remove the item from the List. 
+The front property returns the value at the front of the List. Unlike the removeAtFront method, the front property does not remove the item from the List. 
 
 ```swift
-list.insertFront(88)
-list.insertFront(5)
-list.insertFront(3)
+list.insertAtFront(88)
+list.insertAtFront(5)
+list.insertAtFront(3)
 
 var x: Int? = list.front
 print(x) // output: 3
 ```
 
-### Remove Front
+### Remove At Front
 
-The removeFront method returns the item at the front and removes that item from the List. 
+The removeAtFront method returns the item at the front and removes that item from the List. 
 
 ```swift
-list.insertFront(7)
-list.insertFront(3)
-list.insertFront(5)
+list.insertAtFront(7)
+list.insertAtFront(3)
+list.insertAtFront(5)
 
 print(list.count) // output: 3
 
-var x: Int? = list.removeFront()
-var y: Int? = list.removeFront()
+var x: Int? = list.removeAtFront()
+var y: Int? = list.removeAtFront()
 
 print(list.count) // output: 1
 
@@ -59,42 +59,42 @@ print(x) // output: 5
 print(y) // output: 3
 ```
 
-### Insert Back
+### Insert At Back
 
-The insertBack method inserts new values at the back of the List.
+The insertAtBack method inserts new values at the back of the List.
 
 ```swift
-list.insertBack(1)
-list.insertBack(2)
-list.insertBack(3)
+list.insertAtBack(1)
+list.insertAtBack(2)
+list.insertAtBack(3)
 ```
 
 ### Back
 
-The back property returns the value at the back of the List. Unlike the removeBack method, the back property does not remove the item from the List. 
+The back property returns the value at the back of the List. Unlike the removeAtBack method, the back property does not remove the item from the List. 
 
 ```swift
-list.insertBack(88)
-list.insertBack(5)
-list.insertBack(3)
+list.insertAtBack(88)
+list.insertAtBack(5)
+list.insertAtBack(3)
 
 var x: Int? = list.back
 print(x) // output: 3
 ```
 
-### Remove Back
+### Remove At Back
 
 The removeBack method returns the item at the back and removes that item from the List. 
 
 ```swift
-list.insertBack(7)
-list.insertBack(3)
-list.insertBack(5)
+list.insertAtBack(7)
+list.insertAtBack(3)
+list.insertAtBack(5)
 
 print(list.count) // output: 3
 
-var x: Int? = list.removeBack()
-var y: Int? = list.removeBack()
+var x: Int? = list.removeAtBack()
+var y: Int? = list.removeAtBack()
 
 print(list.count) // output: 1
 
@@ -114,8 +114,8 @@ var x: Int? = list.cursor
 The cursorToFront method moves the cursor to the front position of the List.
 
 ```swift
-list.insertFront(15)
-list.insertBack(10)
+list.insertAtFront(15)
+list.insertAtBack(10)
 
 list.cursorToFront()
 
@@ -129,8 +129,8 @@ print(x) // output: 15
 The cursorToBack method moves the cursor to the back position of the List.
 
 ```swift
-list.insertFront(15)
-list.insertBack(10)
+list.insertAtFront(15)
+list.insertAtBack(10)
 
 list.cursorToBack()
 
@@ -144,9 +144,9 @@ print(x) // output: 10
 The next property returns the item after the cursor and moves the cursor to that position in the List.
 
 ```swift
-list.insertFront(30)
-list.insertFront(20)
-list.insertFront(10)
+list.insertAtFront(30)
+list.insertAtFront(20)
+list.insertAtFront(10)
 
 list.cursorToFront()
 
@@ -160,9 +160,9 @@ print(list.cursor) // output: 20
 The previous property returns the item before the cursor and moves the cursor to that position in the List.
 
 ```swift
-list.insertFront(30)
-list.insertFront(20)
-list.insertFront(10)
+list.insertAtFront(30)
+list.insertAtFront(20)
+list.insertAtFront(10)
 
 list.cursorToBack()
 
@@ -173,7 +173,7 @@ print(list.cursor) // output: 20
 
 ### Insert Before Cursor
 
-The insertBeforeCursor method inserts a new item before the current cursor position. If the cursor is at the front, then the insertBeforeCursor is effectively the same as insertFront.
+The insertBeforeCursor method inserts a new item before the current cursor position. If the cursor is at the front, then the insertBeforeCursor is effectively the same as insertAtFront.
 
 ```swift
 list.insertBeforeCursor(22)
@@ -181,7 +181,7 @@ list.insertBeforeCursor(22)
 
 ### Insert After Cursor
 
-The insertAfterCursor method inserts a new item after the current cursor position. If the cursor is at the back, then the insertAfterCursor is effectively the same as insertBack.
+The insertAfterCursor method inserts a new item after the current cursor position. If the cursor is at the back, then the insertAfterCursor is effectively the same as insertAtBack.
 
 ```swift
 list.insertAfterCursor(33)
