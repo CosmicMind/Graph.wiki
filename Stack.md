@@ -35,7 +35,7 @@ stack.push(88)
 stack.push(5)
 stack.push(3)
 
-var x: Int = stack.top
+var x: Int? = stack.top
 print(x) // output: 3
 ```
 
@@ -50,8 +50,8 @@ stack.push(5)
 
 print(stack.count) // output: 3
 
-var x: Int = stack.pop()
-var y: Int = stack.pop()
+var x: Int? = stack.pop()
+var y: Int? = stack.pop()
 
 print(stack.count) // output: 1
 
