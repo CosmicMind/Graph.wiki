@@ -84,7 +84,7 @@ print(x) // output: 3
 
 ### Remove At Back
 
-The removeBack method returns the item at the back and removes that item from the List. 
+The removeAtBack method returns the item at the back and removes that item from the List. 
 
 ```swift
 list.insertAtBack(7)
