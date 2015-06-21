@@ -16,9 +16,9 @@ Stack<T>
 let stack: Stack<Int> = Stack<Int>()
 ```
 
-## Insert Using Push
+## Push
 
-
+The push method inserts new values at the top of the Stack.
 
 ```swift
 stack.push(1)
@@ -28,3 +28,32 @@ stack.push(3)
 
 ## Top
 
+The top property returns the value at the top, or latest item, in the Stack. Unlike the pop method, the top method does not remove the item from the Stack. 
+
+```swift
+stack.push(88)
+stack.push(5)
+stack.push(3)
+
+var x: Int = stack.top
+print(x) // output: 3
+```
+
+## Pop
+
+The pop method returns the value at the top and removes that values from the Stack. 
+
+```swift
+stack.push(7)
+stack.push(3)
+stack.push(5)
+
+print(stack.count) // output: 3
+
+var x: Int = stack.pop()
+var y: Int = stack.pop()
+
+print(stack.count) // output: 1
+print(x) // output: 5
+print(y) // output: 3
+```
