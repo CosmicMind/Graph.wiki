@@ -41,7 +41,7 @@ print(x) // output: 3
 
 ## Pop
 
-The pop method returns the value at the top and removes that values from the Stack. 
+The pop method returns the item at the top and removes that item from the Stack. 
 
 ```swift
 stack.push(7)
