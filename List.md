@@ -1,6 +1,6 @@
 ### Overview
 
-A **list** is the underlying data structure used to implement GraphKit's [Stack](https://github.com/GraphKit/GraphKit/wiki/Stack), [Queue](https://github.com/GraphKit/GraphKit/wiki/Queue), and [Deque](https://github.com/GraphKit/GraphKit/wiki/Deque) data structures. This implementation of a List uses a **doubly-linked list**, which is an advancement of the fundamental **linked-list** data structure. The advantage to a List compared to a Stack, Queue, and Deque, is that with a List it is possible to insert and remove items at a **cursor** position that points to different items in the List.
+A **list** is the underlying data structure used to implement GraphKit's [Stack](https://github.com/GraphKit/GraphKit/wiki/Stack), [Queue](https://github.com/GraphKit/GraphKit/wiki/Queue), and [Deque](https://github.com/GraphKit/GraphKit/wiki/Deque) data structures. This implementation of a List uses a **doubly-linked list**, which is an advancement of the fundamental **linked-list** data structure. The advantage to a List compared to a Stack, Queue, or Deque, is that with a List it is possible to insert and remove items at a **cursor** position that points to different items in the List.
 
 ### Generics
 
