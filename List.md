@@ -187,7 +187,31 @@ The insertAfterCursor method inserts a new item after the current cursor positio
 list.insertAfterCursor(33)
 ```
 
+### Remove At Cursor
 
+The removeAtCursor method returns the item at the cursor and removes that item from the List. 
+
+```swift
+list.removeAtCursor()
+``` 
+
+### Cursor At Front
+
+The cursorAtFront is a boolean check whether the cursor is at the front position or not. 
+
+```swift
+list.cursorToFront()
+print(list.cursorAtFront) // output: true
+```
+
+### Cursor At Back
+
+The cursorAtBack is a boolean check whether the cursor is at the back position or not. 
+
+```swift
+list.cursorToBack()
+print(list.cursorAtBack) // output: true
+```
 
 ### Count
 
