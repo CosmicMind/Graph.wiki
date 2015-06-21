@@ -61,7 +61,7 @@ print(y) // output: 3
 
 ## Count
 
-The count property returns the total number of items in the Stack
+The count property returns the total number of items in the Stack.
 
 ```swift
 stack.push(3)
