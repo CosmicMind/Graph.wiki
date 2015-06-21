@@ -35,7 +35,7 @@ deque.insertFront(88)
 deque.insertFront(5)
 deque.insertFront(3)
 
-var x: Int = deque.front
+var x: Int? = deque.front
 print(x) // output: 3
 ```
 
@@ -50,8 +50,8 @@ deque.insertFront(5)
 
 print(deque.count) // output: 3
 
-var x: Int = deque.removeFront()
-var y: Int = deque.removeFront()
+var x: Int? = deque.removeFront()
+var y: Int? = deque.removeFront()
 
 print(deque.count) // output: 1
 
@@ -78,7 +78,7 @@ deque.insertBack(88)
 deque.insertBack(5)
 deque.insertBack(3)
 
-var x: Int = deque.back
+var x: Int? = deque.back
 print(x) // output: 3
 ```
 
@@ -93,8 +93,8 @@ deque.insertBack(5)
 
 print(deque.count) // output: 3
 
-var x: Int = deque.removeBack()
-var y: Int = deque.removeBack()
+var x: Int? = deque.removeBack()
+var y: Int? = deque.removeBack()
 
 print(deque.count) // output: 1
 
