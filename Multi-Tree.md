@@ -2,7 +2,7 @@
 
 A powerful data structure that is backed by a [Red-Black Tree](https://github.com/GraphKit/GraphKit/wiki/Red-Black-Tree). MultiTree subclasses GraphKit's implementation of a RedBlackTree data structure, and offers enhanced search features.
 
-## Generics
+### Generics
 
 A MultiTree uses generics, which allows for dynamic key-type and value-type. 
 
@@ -10,7 +10,7 @@ A MultiTree uses generics, which allows for dynamic key-type and value-type.
 MultiTree<Key, Value>
 ```
 
-## Creating a MultiTree
+### Creating a MultiTree
 
 A MultiTree has a single initializer and offers non-unique key storage. Below is an example of a MultiTree that has a key-type of Int and a value-type of String.
 
@@ -18,7 +18,7 @@ A MultiTree has a single initializer and offers non-unique key storage. Below is
 let mtree: MultiTree<Int, String> = MultiTree<Int, String>()
 ```
 
-## Subscript [index: Int]
+### Subscript [index: Int]
 
 MultiTrees use an **order statistic**, which allows for **contiguous** index access like an Array data structure. Contiguous indices allow for a known key-set when node keys may be sparse.
 
@@ -28,7 +28,7 @@ for var i: Int = 0; i < mtree.count; ++i {
 }
 ```
 
-## Insert
+### Insert
 
 An insert operation may be done in a few ways depending on the key type. When using an Int key type, the MultiTree insert method should be used:
 
@@ -70,7 +70,7 @@ When the key type is a String, updates may be done like a Dictionary type.
 mtree["daniel"] = ["age": 21]
 ```
 
-## Remove
+### Remove
 
 To remove a key / value pair from a Tree, use the remove method. 
 
@@ -78,14 +78,14 @@ To remove a key / value pair from a Tree, use the remove method.
 mtree.remove("daniel")
 ```
 
-## Find
+### Find
 
 The find method traverses through the MultiTree in search of a key match. If a key is not found, nil is returned. 
 
 ```swift
 println(mtree.find("daniel")) // output:  ["age": 32]
 ```
-## Search
+### Search
 
 The search method is used to return a subset MultiTree of matches to a parameter list or array of key values.
 
@@ -104,7 +104,7 @@ let friends: MultiTree = mtree.search(["daniel", "eve", "jon"])
 println(friends) // output: MultiTree(["daniel": ["age": 32]], ["eve": ["age": 27]])
 ```
 
-## Remove All
+### Remove All
 
 The removeAll method removes all stored key / value pairs from the MultiTree.
 
@@ -112,7 +112,7 @@ The removeAll method removes all stored key / value pairs from the MultiTree.
 mtree.removeAll()
 ```
 
-## First
+### First
 
 The first property always points to the value where the key property is lowest from all keys in the MultiTree.
 
@@ -124,7 +124,7 @@ mtree.insert(15, value: "pear")
 println(mtree.first) // output: "banana"
 ```
 
-## Last
+### Last
 
 The last property always points to the value where the key property is highest from all keys in the MultiTree.
 
@@ -136,7 +136,7 @@ mtree.insert(15, value: "pear")
 println(mtree.last) // output: "orange"
 ```
 
-## Empty
+### Empty
 
 The empty property is a boolean check of whether the MultiTree has any nodes or not. 
 
@@ -145,7 +145,7 @@ mtree.insert(21, value: "orange")
 println(mtree.empty) // output: false
 ```
 
-## Count
+### Count
 
 The count property is the total number of nodes in a MultiTree.
 
