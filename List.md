@@ -134,7 +134,7 @@ list.insertBack(7)
 
 print(list.count) // output: 2
 
-deque.removeAll()
+list.removeAll()
 
 print(list.count) // output: 0
 ```
