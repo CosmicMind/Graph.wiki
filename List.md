@@ -104,7 +104,7 @@ print(y) // output: 3
 
 ### Cursor
 
-The cursor property returns the item at its current position in the List. 
+The cursor property returns the item at its current position in the List. The default position is at the front of the List.
 
 ```swift
 var x: Int? = list.cursor
@@ -173,9 +173,21 @@ print(list.cursor) // output: 20
 
 ### Insert Before Cursor
 
-```swift
+The insertBeforeCursor method inserts a new item before the current cursor position. If the cursor is at the front, then the insertBeforeCursor is effectively the same as insertFront.
 
+```swift
+list.insertBeforeCursor(22)
 ```
+
+### Insert After Cursor
+
+The insertAfterCursor method inserts a new item after the current cursor position. If the cursor is at the back, then the insertAfterCursor is effectively the same as insertBack.
+
+```swift
+list.insertAfterCursor(33)
+```
+
+
 
 ### Count
 
