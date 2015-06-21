@@ -2,7 +2,7 @@
 
 A powerful data structure that is backed by a [Red-Black Tree](https://github.com/GraphKit/GraphKit/wiki/Red-Black-Tree). Tree subclasses GraphKit's implementation of a RedBlackTree data structure, and offers enhanced search features.
 
-## Generics
+### Generics
 
 A Tree uses generics, which allows for dynamic key-type and value-type. 
 
@@ -10,7 +10,7 @@ A Tree uses generics, which allows for dynamic key-type and value-type.
 Tree<Key, Value>
 ```
 
-## Creating a Tree
+### Creating a Tree
 
 A Tree has a single initializer and offers unique key storage. Below is an example of a Tree that has a key-type of Int and a value-type of String.
 
@@ -18,7 +18,7 @@ A Tree has a single initializer and offers unique key storage. Below is an examp
 let tree: Tree<Int, String> = Tree<Int, String>()
 ```
 
-## Subscript [index: Int]
+### Subscript [index: Int]
 
 Trees use an **order statistic**, which allows for **contiguous** index access like an Array data structure. Contiguous indices allow for a known key-set when node keys may be sparse.
 
@@ -28,7 +28,7 @@ for var i: Int = 0; i < tree.count; ++i {
 }
 ```
 
-## Insert
+### Insert
 
 An insert operation may be done in a few ways depending on the key type. When using an Int key type, the Tree insert method should be used:
 
@@ -48,7 +48,7 @@ or
 tree.insert("daniel", value: ["age": 32])
 ```
 
-## Update
+### Update
 
 To update a key / value pair in a Tree, use the update method. 
 
@@ -68,7 +68,7 @@ When the key type is a String, updates may be done like a Dictionary type.
 tree["daniel"] = ["age": 21]
 ```
 
-## Remove
+### Remove
 
 To remove a key / value pair from a Tree, use the remove method. 
 
@@ -76,7 +76,7 @@ To remove a key / value pair from a Tree, use the remove method.
 tree.remove("daniel")
 ```
 
-## Find
+### Find
 
 The find method traverses through the Tree in search of a key match. If a key is not found, nil is returned. 
 
@@ -102,7 +102,7 @@ let friends: Tree = tree.search(["daniel", "eve", "jon"])
 println(friends) // output: Tree(["daniel": ["age": 32]], ["eve": ["age": 27]])
 ```
 
-## Remove All
+### Remove All
 
 The removeAll method removes all stored key / value pairs from the Tree.
 
@@ -110,7 +110,7 @@ The removeAll method removes all stored key / value pairs from the Tree.
 tree.removeAll()
 ```
 
-## First
+### First
 
 The first property always points to the value where the key property is lowest from all keys in the Tree.
 
@@ -122,7 +122,7 @@ tree.insert(15, value: "pear")
 println(tree.first) // output: "banana"
 ```
 
-## Last
+### Last
 
 The last property always points to the value where the key property is highest from all keys in the Tree.
 
@@ -134,7 +134,7 @@ tree.insert(15, value: "pear")
 println(tree.last) // output: "orange"
 ```
 
-## Empty
+### Empty
 
 The empty property is a boolean check of whether the Tree has any nodes or not. 
 
@@ -143,7 +143,7 @@ tree.insert(21, value: "orange")
 println(tree.empty) // output: false
 ```
 
-## Count
+### Count
 
 The count property is the total number of nodes in a Tree.
 
