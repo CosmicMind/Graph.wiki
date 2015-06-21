@@ -1,8 +1,8 @@
-## Overview
+### Overview
 
 A **queue** is a container of objects that are inserted and removed based on the **first-in** **first-out** principal. Objects may be inserted at anytime, but only the oldest object, first inserted, may be removed at anytime. The following Queue implementation is backed by a [List](https://github.com/GraphKit/GraphKit/wiki/List) data structure.
 
-## Generics
+### Generics
 
 A queue uses generics, which allows it to store any data type.
 
@@ -10,13 +10,13 @@ A queue uses generics, which allows it to store any data type.
 Queue<T>
 ```
 
-## Creating a Queue
+### Creating a Queue
 
 ```swift
 let queue: Queue<Int> = Queue<Int>()
 ```
 
-## Enqueue
+### Enqueue
 
 The enqueue method inserts new values at the back of the Queue.
 
@@ -26,7 +26,7 @@ queue.enqueue(2)
 queue.enqueue(3)
 ```
 
-## Peek
+### Peek
 
 The peek property returns the value at the front, or oldest item, in the Queue. Unlike the dequeue method, the peek property does not remove the item from the Queue. 
 
@@ -39,7 +39,7 @@ var x: Int = queue.peek
 print(x) // output: 88
 ```
 
-## Dequeue
+### Dequeue
 
 The dequeue method returns the item at the front and removes that item from the Queue. 
 
@@ -59,7 +59,7 @@ print(x) // output: 7
 print(y) // output: 3
 ```
 
-## Count
+### Count
 
 The count property returns the total number of items in the Queue.
 
@@ -69,7 +69,7 @@ queue.enqueue(3)
 print(queue.count) // output: 1
 ```
 
-## Empty
+### Empty
 
 The empty property is a boolean check if any items are in the Queue.
 
@@ -79,7 +79,7 @@ queue.enqueue(3)
 print(queue.empty) // output: false
 ```
 
-## Remove All
+### Remove All
 
 The removeAll method clears the Queue of all the items it holds. 
 
