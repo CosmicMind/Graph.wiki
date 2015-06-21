@@ -31,63 +31,64 @@ queue.enqueue(3)
 The peek property returns the value at the front, or oldest item, in the Queue. Unlike the dequeue method, the peek property does not remove the item from the Queue. 
 
 ```swift
-stack.push(88)
-stack.push(5)
-stack.push(3)
+queue.enqueue(88)
+queue.enqueue(5)
+queue.enqueue(3)
 
-var x: Int = stack.top
-print(x) // output: 3
+var x: Int = queue.peek
+print(x) // output: 88
 ```
 
-## Pop
+## Dequeue
 
-The pop method returns the value at the top and removes that values from the Stack. 
+The dequeue method returns the item at the front and removes that item from the Queue. 
 
 ```swift
-stack.push(7)
-stack.push(3)
-stack.push(5)
+queue.enqueue(7)
+queue.enqueue(3)
+queue.enqueue(5)
 
-print(stack.count) // output: 3
+print(queue.count) // output: 3
 
-var x: Int = stack.pop()
-var y: Int = stack.pop()
+var x: Int = queue.dequeue()
+var y: Int = stack.dequeue()
 
-print(stack.count) // output: 1
-print(x) // output: 5
+print(queue.count) // output: 1
+
+print(x) // output: 7
 print(y) // output: 3
 ```
 
 ## Count
 
-The count property returns the total number of items in the Stack
+The count property returns the total number of items in the Queue.
 
 ```swift
-stack.push(3)
+queue.enqueue(3)
 
-print(stack.count) // output: 1
+print(queue.count) // output: 1
 ```
 
 ## Empty
 
-The empty property is a boolean check if any items are in the Stack.
+The empty property is a boolean check if any items are in the Queue.
 
 ```swift
-stack.push(3)
+queue.enqueue(3)
 
-print(stack.empty) // output: false
+print(queue.empty) // output: false
 ```
 
 ## Remove All
 
-The removeAll method clears the Stack of all the items it holds. 
+The removeAll method clears the Queue of all the items it holds. 
 
 ```swift
-stack.push(3)
+queue.enqueue(3)
 
-print(stack.count) // output: 1
+print(queue.count) // output: 1
 
-stack.removeAll()
+queue.removeAll()
 
-print(stack.count) // output: 0
+print(queue.count) // output: 0
 ```
