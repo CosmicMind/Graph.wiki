@@ -4,7 +4,7 @@ A **stack** is a container of objects that are inserted and removed based on the
 
 ### Generics
 
-A stack uses generics, which allows it to store any data type.
+A Stack uses generics, which allows it to store any data type.
 
 ```swift
 Stack<T>
