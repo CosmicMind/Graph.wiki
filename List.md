@@ -205,8 +205,8 @@ print(list.count) // output: 2
 The empty property is a boolean check if any items are in the List.
 
 ```swift
-list.insertBack(3)
-list.insertBack(5)
+list.insertAtBack(3)
+list.insertAtBack(5)
 
 print(list.empty) // output: false
 ```
@@ -216,8 +216,8 @@ print(list.empty) // output: false
 The removeAll method clears the List of all the items it holds. 
 
 ```swift
-list.insertFront(3)
-list.insertBack(7)
+list.insertAtFront(3)
+list.insertAtBack(7)
 
 print(list.count) // output: 2
 
