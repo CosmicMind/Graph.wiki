@@ -104,11 +104,78 @@ print(y) // output: 3
 
 ### Cursor
 
-The cursor property returns the item at its current position. 
+The cursor property returns the item at its current position in the List. 
 
 ```swift
 var x: Int? = list.cursor
 
+### Cursor to Front
+
+The cursorToFront method moves the cursor to the front position of the List.
+
+```swift
+list.insertFront(15)
+list.insertBack(10)
+
+list.cursorToFront()
+
+var x: Int? = list.cursor
+
+print(x) // output: 15
+```
+
+### Cursor to Back
+
+The cursorToBack method moves the cursor to the back position of the List.
+
+```swift
+list.insertFront(15)
+list.insertBack(10)
+
+list.cursorToBack()
+
+var x: Int? = list.cursor
+
+print(x) // output: 10
+```
+
+### Next
+
+The next property returns the item after the cursor and moves the cursor to that position in the List.
+
+```swift
+list.insertFront(30)
+list.insertFront(20)
+list.insertFront(10)
+
+list.cursorToFront()
+
+print(list.cursor) // output: 10
+print(list.next) // output: 20
+print(list.cursor) // output: 20
+```
+
+### Previous
+
+The previous property returns the item before the cursor and moves the cursor to that position in the List.
+
+```swift
+list.insertFront(30)
+list.insertFront(20)
+list.insertFront(10)
+
+list.cursorToBack()
+
+print(list.cursor) // output: 30
+print(list.previous) // output: 20
+print(list.cursor) // output: 20
+```
+
+### Insert Before Cursor
+
+```swift
+
+```
 
 ### Count
 
