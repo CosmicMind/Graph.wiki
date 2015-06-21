@@ -57,3 +57,37 @@ print(stack.count) // output: 1
 print(x) // output: 5
 print(y) // output: 3
 ```
+
+## Count
+
+The count property returns the total number of items in the Stack
+
+```swift
+stack.push(3)
+
+print(stack.count) // output: 1
+```
+
+## Empty
+
+The empty property is a boolean check if any items are in the Stack.
+
+```swift
+stack.push(3)
+
+print(stack.empty) // output: false
+```
+
+## Remove All
+
+The removeAll method clears the Stack of all the items it holds. 
+
+```swift
+stack.push(3)
+
+print(stack.count) // output: 1
+
+stack.removeAll()
+
+print(stack.count) // output: 0
+```
