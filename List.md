@@ -35,7 +35,7 @@ list.insertFront(88)
 list.insertFront(5)
 list.insertFront(3)
 
-var x: Int = list.front
+var x: Int? = list.front
 print(x) // output: 3
 ```
 
@@ -50,8 +50,8 @@ list.insertFront(5)
 
 print(list.count) // output: 3
 
-var x: Int = list.removeFront()
-var y: Int = list.removeFront()
+var x: Int? = list.removeFront()
+var y: Int? = list.removeFront()
 
 print(list.count) // output: 1
 
@@ -78,7 +78,7 @@ list.insertBack(88)
 list.insertBack(5)
 list.insertBack(3)
 
-var x: Int = list.back
+var x: Int? = list.back
 print(x) // output: 3
 ```
 
@@ -93,14 +93,22 @@ list.insertBack(5)
 
 print(list.count) // output: 3
 
-var x: Int = list.removeBack()
-var y: Int = list.removeBack()
+var x: Int? = list.removeBack()
+var y: Int? = list.removeBack()
 
 print(list.count) // output: 1
 
 print(x) // output: 5
 print(y) // output: 3
 ```
+
+### Cursor
+
+The cursor property returns the item at its current position. 
+
+```swift
+var x: Int? = list.cursor
+
 
 ### Count
 
