@@ -28,7 +28,7 @@ stack.push(3)
 
 ## Top
 
-The top property returns the value at the top, or latest item, in the Stack. Unlike the pop method, the top method does not remove the item from the Stack. 
+The top property returns the value at the top, or latest item, in the Stack. Unlike the pop method, the top property does not remove the item from the Stack. 
 
 ```swift
 stack.push(88)
