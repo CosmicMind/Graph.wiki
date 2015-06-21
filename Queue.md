@@ -35,7 +35,7 @@ queue.enqueue(88)
 queue.enqueue(5)
 queue.enqueue(3)
 
-var x: Int = queue.peek
+var x: Int? = queue.peek
 print(x) // output: 88
 ```
 
@@ -50,8 +50,8 @@ queue.enqueue(5)
 
 print(queue.count) // output: 3
 
-var x: Int = queue.dequeue()
-var y: Int = stack.dequeue()
+var x: Int? = queue.dequeue()
+var y: Int? = stack.dequeue()
 
 print(queue.count) // output: 1
 
