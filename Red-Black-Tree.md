@@ -4,7 +4,7 @@ A **red-black tree** is a Binary Search Tree that uses a color property, which c
 
 GraphKit augments the red-black tree to include an **order statistic**, which allows for **contiguous** index access like an Array data structure. Contiguous indices allow for a known key-set when node keys may be completely sparse.
 
-## Generics
+### Generics
 
 A RedBlackTree uses generics, which allows for dynamic key-type and value-type. 
 
@@ -12,7 +12,7 @@ A RedBlackTree uses generics, which allows for dynamic key-type and value-type.
 RedBlackTree<Key, Value>
 ```
 
-## Creating a Red-Black Tree
+### Creating a Red-Black Tree
 
 There are two initializers for a red-black tree, one offers unique key values, the other allows for duplicate key values within the tree. By default, the key values are not unique. Below is an example of a RedBlackTree that has a key-type of Int and a value-type of String. 
 
@@ -22,7 +22,7 @@ let rb1: RedBlackTree<Int, String> = RedBlackTree<Int, String>()
 let rb2: RedBlackTree<Int, String> = RedBlackTree<Int, String>(unique: true) 
 ```
 
-## Insert a New Red-Black Node
+### Insert a New Red-Black Node
 
 A **red-black node** is inserted in the tree using a key / value pair. A **key** may be any type. For example:
 
@@ -46,7 +46,7 @@ rbtree.insert("daniel", value: ["username": "dan88", "age": 32])
 rbtree.insert("daniel", value: ["username": "gizooow", "age": 25])
 ```
 
-## Remove a Red-Black Node
+### Remove a Red-Black Node
 
 To remove a node, use the remove method and pass in the key to remove.
 
@@ -58,7 +58,7 @@ rbtree.remove("daniel")
 
 If the RedBlackTree.unique boolean is false, then all keys with the same value are removed. 
 
-## Find a Red-Black Node
+### Find a Red-Black Node
 
 The find method returns the first key match in a unique and non-unique key set. 
 
@@ -68,7 +68,7 @@ var u3: User? = rbtree.find(123)
 
 For more advanced search features, there are two subclasses of the RedBlackTree: [Tree](https://github.com/GraphKit/GraphKit/wiki/Tree) and [MultiTree](https://github.com/GraphKit/GraphKit/wiki/Multi-Tree).
 
-## Remove All
+### Remove All
 
 The removeAll method removes all stored key / value pairs from the RedBlackTree.
 
@@ -76,7 +76,7 @@ The removeAll method removes all stored key / value pairs from the RedBlackTree.
 rbtree.removeAll()
 ```
 
-## First
+### First
 
 The first property always points to the value where the key property is lowest from all keys in the RedBlackTree.
 
@@ -88,7 +88,7 @@ rbtree.insert(15, value: "pear")
 println(rbtree.first) // output: "banana"
 ```
 
-## Last
+### Last
 
 The last property always points to the value where the key property is highest from all keys in the RedBlackTree.
 
@@ -100,7 +100,7 @@ rbtree.insert(15, value: "pear")
 println(rbtree.last) // output: "orange"
 ```
 
-## Empty
+### Empty
 
 The empty property is a boolean check of whether the RedBlackTree has any nodes or not. 
 
@@ -109,7 +109,7 @@ rbtree.insert(21, value: "orange")
 println(rbtree.empty) // output: false
 ```
 
-## Count
+### Count
 
 The count property is the total number of nodes in a RedBlackTree.
 
