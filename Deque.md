@@ -1,6 +1,6 @@
 ### Overview
 
-A **deque**, pronounced "deck", is a [Queue](https://github.com/GraphKit/GraphKit/wiki/Queue) like data structure that supports insertion and deletion of items from both the front and back of the queue, also known as a **double-ended queue**. The following Deque, implementation is backed by a [List](https://github.com/GraphKit/GraphKit/wiki/List) data structure.
+A **deque**, usually pronounced "deck", is a [Queue](https://github.com/GraphKit/GraphKit/wiki/Queue) like data structure that supports insertion and deletion of items from both the front and back of the queue, also known as a **double-ended queue**. The following Deque, implementation is backed by a [List](https://github.com/GraphKit/GraphKit/wiki/List) data structure.
 
 ### Generics
 
@@ -10,85 +10,131 @@ A Deque uses generics, which allows it to store any data type.
 Deque<T>
 ```
 
-### Creating a Queue
+### Creating a Deque
 
 ```swift
-let queue: Queue<Int> = Queue<Int>()
+let deque: Deque<Int> = Deque<Int>()
 ```
 
-### Enqueue
+### pushFront
 
-The enqueue method inserts new values at the back of the Queue.
+The pushFront method inserts new values at the front of the Deque.
 
 ```swift
-queue.enqueue(1)
-queue.enqueue(2)
-queue.enqueue(3)
+deque.pushFront(1)
+deque.pushFront(2)
+deque.pushFront(3)
 ```
 
-### Peek
+### Front
 
-The peek property returns the value at the front, or oldest item, in the Queue. Unlike the dequeue method, the peek property does not remove the item from the Queue. 
+The front property returns the value at the front of the Deque. Unlike the popFront method, the front property does not remove the item from the Deque. 
 
 ```swift
-queue.enqueue(88)
-queue.enqueue(5)
-queue.enqueue(3)
+deque.pushFront(88)
+deque.pushFront(5)
+deque.pushFront(3)
 
-var x: Int = queue.peek
-print(x) // output: 88
+var x: Int = deque.front
+print(x) // output: 3
 ```
 
-### Dequeue
+### popFront
 
-The dequeue method returns the item at the front and removes that item from the Queue. 
+The popFront method returns the item at the front and removes that item from the Deque. 
 
 ```swift
-queue.enqueue(7)
-queue.enqueue(3)
-queue.enqueue(5)
+deque.pushFront(7)
+deque.pushFront(3)
+deque.pushFront(5)
 
-print(queue.count) // output: 3
+print(deque.count) // output: 3
 
-var x: Int = queue.dequeue()
-var y: Int = stack.dequeue()
+var x: Int = deque.popFront()
+var y: Int = deque.popFront()
 
-print(queue.count) // output: 1
+print(deque.count) // output: 1
 
-print(x) // output: 7
+print(x) // output: 5
+print(y) // output: 3
+```
+
+### pushFront
+
+The pushFront method inserts new values at the front of the Deque.
+
+```swift
+deque.pushFront(1)
+deque.pushFront(2)
+deque.pushFront(3)
+```
+
+### Front
+
+The front property returns the value at the front of the Deque. Unlike the popFront method, the front property does not remove the item from the Deque. 
+
+```swift
+deque.pushFront(88)
+deque.pushFront(5)
+deque.pushFront(3)
+
+var x: Int = deque.front
+print(x) // output: 3
+```
+
+### popFront
+
+The popFront method returns the item at the front and removes that item from the Deque. 
+
+```swift
+deque.pushFront(7)
+deque.pushFront(3)
+deque.pushFront(5)
+
+print(deque.count) // output: 3
+
+var x: Int = deque.popFront()
+var y: Int = deque.popFront()
+
+print(deque.count) // output: 1
+
+print(x) // output: 5
 print(y) // output: 3
 ```
 
 ### Count
 
-The count property returns the total number of items in the Queue.
+The count property returns the total number of items in the Deque.
 
 ```swift
-queue.enqueue(3)
+deque.pushFront(3)
+deque.pushBack(5)
 
-print(queue.count) // output: 1
+print(deque.count) // output: 2
 ```
 
 ### Empty
 
-The empty property is a boolean check if any items are in the Queue.
+The empty property is a boolean check if any items are in the Deque.
 
 ```swift
-queue.enqueue(3)
+deque.pushBack(3)
+deque.pushBack(5)
 
-print(queue.empty) // output: false
+print(deque.empty) // output: false
 ```
 
 ### Remove All
 
-The removeAll method clears the Queue of all the items it holds. 
+The removeAll method clears the Deque of all the items it holds. 
 
 ```swift
-queue.enqueue(3)
+deque.pushFront(3)
+deque.pushBack(7)
 
-print(queue.count) // output: 1
+print(deque.count) // output: 2
 
-queue.removeAll()
+deque.removeAll()
 
-print(queue.count) // output: 0
+print(deque.count) // output: 0
 ```
