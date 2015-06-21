@@ -194,8 +194,8 @@ list.insertAfterCursor(33)
 The count property returns the total number of items in the List.
 
 ```swift
-list.insertFront(3)
-list.insertBack(5)
+list.insertAtFront(3)
+list.insertAtBack(5)
 
 print(list.count) // output: 2
 ```
