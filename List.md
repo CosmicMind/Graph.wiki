@@ -4,56 +4,56 @@ A **list** is the underlying data structure used to implement GraphKit's [Stack]
 
 ### Generics
 
-A Deque uses generics, which allows it to store any data type.
+A List uses generics, which allows it to store any data type.
 
 ```swift
-Deque<T>
+List<T>
 ```
 
-### Creating a Deque
+### Creating a List
 
 ```swift
-let deque: Deque<Int> = Deque<Int>()
+let list: List<Int> = List<Int>()
 ```
 
 ### Insert Front
 
-The insertFront method inserts new values at the front of the Deque.
+The insertFront method inserts new values at the front of the List.
 
 ```swift
-deque.insertFront(1)
-deque.insertFront(2)
-deque.insertFront(3)
+list.insertFront(1)
+list.insertFront(2)
+list.insertFront(3)
 ```
 
 ### Front
 
-The front property returns the value at the front of the Deque. Unlike the removeFront method, the front property does not remove the item from the Deque. 
+The front property returns the value at the front of the List. Unlike the removeFront method, the front property does not remove the item from the List. 
 
 ```swift
-deque.insertFront(88)
-deque.insertFront(5)
-deque.insertFront(3)
+list.insertFront(88)
+list.insertFront(5)
+list.insertFront(3)
 
-var x: Int = deque.front
+var x: Int = list.front
 print(x) // output: 3
 ```
 
 ### Remove Front
 
-The removeFront method returns the item at the front and removes that item from the Deque. 
+The removeFront method returns the item at the front and removes that item from the List. 
 
 ```swift
-deque.insertFront(7)
-deque.insertFront(3)
-deque.insertFront(5)
+list.insertFront(7)
+list.insertFront(3)
+list.insertFront(5)
 
-print(deque.count) // output: 3
+print(list.count) // output: 3
 
-var x: Int = deque.removeFront()
-var y: Int = deque.removeFront()
+var x: Int = list.removeFront()
+var y: Int = list.removeFront()
 
-print(deque.count) // output: 1
+print(list.count) // output: 1
 
 print(x) // output: 5
 print(y) // output: 3
@@ -61,42 +61,42 @@ print(y) // output: 3
 
 ### Insert Back
 
-The insertBack method inserts new values at the back of the Deque.
+The insertBack method inserts new values at the back of the List.
 
 ```swift
-deque.insertBack(1)
-deque.insertBack(2)
-deque.insertBack(3)
+list.insertBack(1)
+list.insertBack(2)
+list.insertBack(3)
 ```
 
 ### Back
 
-The back property returns the value at the back of the Deque. Unlike the removeBack method, the back property does not remove the item from the Deque. 
+The back property returns the value at the back of the List. Unlike the removeBack method, the back property does not remove the item from the List. 
 
 ```swift
-deque.insertBack(88)
-deque.insertBack(5)
-deque.insertBack(3)
+list.insertBack(88)
+list.insertBack(5)
+list.insertBack(3)
 
-var x: Int = deque.back
+var x: Int = list.back
 print(x) // output: 3
 ```
 
 ### Remove Back
 
-The removeBack method returns the item at the back and removes that item from the Deque. 
+The removeBack method returns the item at the back and removes that item from the List. 
 
 ```swift
-deque.insertBack(7)
-deque.insertBack(3)
-deque.insertBack(5)
+list.insertBack(7)
+list.insertBack(3)
+list.insertBack(5)
 
-print(deque.count) // output: 3
+print(list.count) // output: 3
 
-var x: Int = deque.removeBack()
-var y: Int = deque.removeBack()
+var x: Int = list.removeBack()
+var y: Int = list.removeBack()
 
-print(deque.count) // output: 1
+print(list.count) // output: 1
 
 print(x) // output: 5
 print(y) // output: 3
@@ -104,37 +104,37 @@ print(y) // output: 3
 
 ### Count
 
-The count property returns the total number of items in the Deque.
+The count property returns the total number of items in the List.
 
 ```swift
-deque.insertFront(3)
-deque.insertBack(5)
+list.insertFront(3)
+list.insertBack(5)
 
-print(deque.count) // output: 2
+print(list.count) // output: 2
 ```
 
 ### Empty
 
-The empty property is a boolean check if any items are in the Deque.
+The empty property is a boolean check if any items are in the List.
 
 ```swift
-deque.insertBack(3)
-deque.insertBack(5)
+list.insertBack(3)
+list.insertBack(5)
 
-print(deque.empty) // output: false
+print(list.empty) // output: false
 ```
 
 ### Remove All
 
-The removeAll method clears the Deque of all the items it holds. 
+The removeAll method clears the List of all the items it holds. 
 
 ```swift
-deque.insertFront(3)
-deque.insertBack(7)
+list.insertFront(3)
+list.insertBack(7)
 
-print(deque.count) // output: 2
+print(list.count) // output: 2
 
 deque.removeAll()
 
-print(deque.count) // output: 0
+print(list.count) // output: 0
 ```
