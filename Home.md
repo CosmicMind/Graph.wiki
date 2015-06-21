@@ -1,8 +1,8 @@
 ## Elementary Data Structures
 * [Stack](https://github.com/GraphKit/GraphKit/wiki/Stack)
-* [Stack](https://github.com/GraphKit/GraphKit/wiki/Queue)
-* [Stack](https://github.com/GraphKit/GraphKit/wiki/Deque)
-* [Stack](https://github.com/GraphKit/GraphKit/wiki/List)
+* [Queue](https://github.com/GraphKit/GraphKit/wiki/Queue)
+* [Deque](https://github.com/GraphKit/GraphKit/wiki/Deque)
+* [List](https://github.com/GraphKit/GraphKit/wiki/List)
 
 ## Advanced Data Structures
 * [Red-Black Tree](https://github.com/GraphKit/GraphKit/wiki/Red-Black-Tree)
