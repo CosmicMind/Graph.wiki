@@ -16,42 +16,42 @@ Deque<T>
 let deque: Deque<Int> = Deque<Int>()
 ```
 
-### Insert Front
+### Insert At Front
 
-The insertFront method inserts new values at the front of the Deque.
+The insertAtFront method inserts new values at the front of the Deque.
 
 ```swift
-deque.insertFront(1)
-deque.insertFront(2)
-deque.insertFront(3)
+deque.insertAtFront(1)
+deque.insertAtFront(2)
+deque.insertAtFront(3)
 ```
 
 ### Front
 
-The front property returns the value at the front of the Deque. Unlike the removeFront method, the front property does not remove the item from the Deque. 
+The front property returns the value at the front of the Deque. Unlike the removeAtFront method, the front property does not remove the item from the Deque. 
 
 ```swift
-deque.insertFront(88)
-deque.insertFront(5)
-deque.insertFront(3)
+deque.insertAtFront(88)
+deque.insertAtFront(5)
+deque.insertAtFront(3)
 
 var x: Int? = deque.front
 print(x) // output: 3
 ```
 
-### Remove Front
+### Remove At Front
 
-The removeFront method returns the item at the front and removes that item from the Deque. 
+The removeAtFront method returns the item at the front and removes that item from the Deque. 
 
 ```swift
-deque.insertFront(7)
-deque.insertFront(3)
-deque.insertFront(5)
+deque.insertAtFront(7)
+deque.insertAtFront(3)
+deque.insertAtFront(5)
 
 print(deque.count) // output: 3
 
-var x: Int? = deque.removeFront()
-var y: Int? = deque.removeFront()
+var x: Int? = deque.removeAtFront()
+var y: Int? = deque.removeAtFront()
 
 print(deque.count) // output: 1
 
@@ -59,42 +59,42 @@ print(x) // output: 5
 print(y) // output: 3
 ```
 
-### Insert Back
+### Insert At Back
 
-The insertBack method inserts new values at the back of the Deque.
+The insertAtBack method inserts new values at the back of the Deque.
 
 ```swift
-deque.insertBack(1)
-deque.insertBack(2)
-deque.insertBack(3)
+deque.insertAtBack(1)
+deque.insertAtBack(2)
+deque.insertAtBack(3)
 ```
 
 ### Back
 
-The back property returns the value at the back of the Deque. Unlike the removeBack method, the back property does not remove the item from the Deque. 
+The back property returns the value at the back of the Deque. Unlike the removeAtBack method, the back property does not remove the item from the Deque. 
 
 ```swift
-deque.insertBack(88)
-deque.insertBack(5)
-deque.insertBack(3)
+deque.insertAtBack(88)
+deque.insertAtBack(5)
+deque.insertAtBack(3)
 
 var x: Int? = deque.back
 print(x) // output: 3
 ```
 
-### Remove Back
+### Remove At Back
 
-The removeBack method returns the item at the back and removes that item from the Deque. 
+The removeAtBack method returns the item at the back and removes that item from the Deque. 
 
 ```swift
-deque.insertBack(7)
-deque.insertBack(3)
-deque.insertBack(5)
+deque.insertAtBack(7)
+deque.insertAtBack(3)
+deque.insertAtBack(5)
 
 print(deque.count) // output: 3
 
-var x: Int? = deque.removeBack()
-var y: Int? = deque.removeBack()
+var x: Int? = deque.removeAtBack()
+var y: Int? = deque.removeAtBack()
 
 print(deque.count) // output: 1
 
@@ -107,8 +107,8 @@ print(y) // output: 3
 The count property returns the total number of items in the Deque.
 
 ```swift
-deque.insertFront(3)
-deque.insertBack(5)
+deque.insertAtFront(3)
+deque.insertAtBack(5)
 
 print(deque.count) // output: 2
 ```
@@ -118,8 +118,8 @@ print(deque.count) // output: 2
 The empty property is a boolean check if any items are in the Deque.
 
 ```swift
-deque.insertBack(3)
-deque.insertBack(5)
+deque.insertAtBack(3)
+deque.insertAtBack(5)
 
 print(deque.empty) // output: false
 ```
@@ -129,8 +129,8 @@ print(deque.empty) // output: false
 The removeAll method clears the Deque of all the items it holds. 
 
 ```swift
-deque.insertFront(3)
-deque.insertBack(7)
+deque.insertAtFront(3)
+deque.insertAtBack(7)
 
 print(deque.count) // output: 2
 
