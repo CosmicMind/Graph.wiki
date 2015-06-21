@@ -59,42 +59,42 @@ print(x) // output: 5
 print(y) // output: 3
 ```
 
-### pushFront
+### pushBack
 
-The pushFront method inserts new values at the front of the Deque.
+The pushBack method inserts new values at the back of the Deque.
 
 ```swift
-deque.pushFront(1)
-deque.pushFront(2)
-deque.pushFront(3)
+deque.pushBack(1)
+deque.pushBack(2)
+deque.pushBack(3)
 ```
 
-### Front
+### Back
 
-The front property returns the value at the front of the Deque. Unlike the popFront method, the front property does not remove the item from the Deque. 
+The back property returns the value at the back of the Deque. Unlike the popBack method, the back property does not remove the item from the Deque. 
 
 ```swift
-deque.pushFront(88)
-deque.pushFront(5)
-deque.pushFront(3)
+deque.pushBack(88)
+deque.pushBack(5)
+deque.pushBack(3)
 
-var x: Int = deque.front
+var x: Int = deque.back
 print(x) // output: 3
 ```
 
-### popFront
+### popBack
 
-The popFront method returns the item at the front and removes that item from the Deque. 
+The popBack method returns the item at the back and removes that item from the Deque. 
 
 ```swift
-deque.pushFront(7)
-deque.pushFront(3)
-deque.pushFront(5)
+deque.pushBack(7)
+deque.pushBack(3)
+deque.pushBack(5)
 
 print(deque.count) // output: 3
 
-var x: Int = deque.popFront()
-var y: Int = deque.popFront()
+var x: Int = deque.popBack()
+var y: Int = deque.popBack()
 
 print(deque.count) // output: 1
 
