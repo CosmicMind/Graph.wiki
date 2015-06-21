@@ -4,7 +4,7 @@ A **queue** is a container of objects that are inserted and removed based on the
 
 ### Generics
 
-A queue uses generics, which allows it to store any data type.
+A Queue uses generics, which allows it to store any data type.
 
 ```swift
 Queue<T>
