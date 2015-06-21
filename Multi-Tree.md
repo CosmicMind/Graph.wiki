@@ -50,7 +50,7 @@ tree.insert("daniel", value: ["age": 32])
 
 For non-unique keys, the insert method ensures the key / pair is not overwritten. If the dictionary subscript is used, then it will update the first key match in the MultiTree.
 
-## Update
+### Update
 
 To update a key / value pairin a MultiTree, use the update method. 
 
