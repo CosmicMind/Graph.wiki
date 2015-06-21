@@ -54,6 +54,7 @@ var x: Int = stack.pop()
 var y: Int = stack.pop()
 
 print(stack.count) // output: 1
+
 print(x) // output: 5
 print(y) // output: 3
 ```
