@@ -24,8 +24,10 @@ let graph: Graph = Graph()
 
 > Pro Tip
 >
-> let g1: Graph = Graph()
-> let g2: Graph = Graph()
-> let g3: Graph = Graph()
+```swift
+let g1: Graph = Graph()
+let g2: Graph = Graph()
+let g3: Graph = Graph()
+```
 > 
 > All share the same data even though they are accessed and managed individually.  
