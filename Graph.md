@@ -61,4 +61,6 @@ graph.save { (success: Bool, error: NSError?) in
 }
 ```
 
-The entire change to Graph is safely stored and reliable all information in intact.
+That's it. The single **graph.save** call saved everything, from the user and book entities to the actionable information that Eve read the book. The transaction says that either everything was saved or nothing, so in this case, your application may reliable search for the above information knowing that all parts are intact. 
+
+### Watching the Graph
