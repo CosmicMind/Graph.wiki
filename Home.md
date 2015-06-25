@@ -4,6 +4,9 @@ GraphKit is a framework for data completely written in Swift that allows you to 
 
 
 ### Elementary Data Structures
+
+GraphKit is a robust data framework and to get you started the following are some introductory data structures. These structures pack a punch when used effectively on their own and when combined with the Graph persistence layer they take on a whole new form. Graph is not discussed in the following sections, so if you are interested in jumping ahead, take a look at **Introduction to Persistence with Graph**. 
+
 * [Stack](https://github.com/GraphKit/GraphKit/wiki/Stack)
 * [Queue](https://github.com/GraphKit/GraphKit/wiki/Queue)
 * [Deque](https://github.com/GraphKit/GraphKit/wiki/Deque)
@@ -13,6 +16,12 @@ GraphKit is a framework for data completely written in Swift that allows you to 
 * [RedBlackTree](https://github.com/GraphKit/GraphKit/wiki/RedBlackTree)
 * [Tree](https://github.com/GraphKit/GraphKit/wiki/Tree)
 * [MultiTree](https://github.com/GraphKit/GraphKit/wiki/MultiTree)
+
+### Introduction to Persistence with Graph
+* [Entity](https://github.com/GraphKit/GraphKit/wiki/Entity)
+* [Bond](https://github.com/GraphKit/GraphKit/wiki/Bond)
+* [Action](https://github.com/GraphKit/GraphKit/wiki/Action)
+* [Graph](https://github.com/GraphKit/GraphKit/wiki/Graph)
 
 ### License 
 [AGPLv3](http://choosealicense.com/licenses/agpl-3.0/) 
