@@ -64,3 +64,5 @@ graph.save { (success: Bool, error: NSError?) in
 That's it. The single **graph.save** call saved everything, from the user and book entities to the actionable information that Eve read the book. The transaction says that either everything was saved or nothing, so in this case, your application may reliable search for the above information knowing that all parts are intact. 
 
 ### Watching the Graph
+
+A save completion block is nice and useful for letting us know that graph has finished its business and all data is where it should be. As much of a convenience the save completion block provides, it is limiting that all subsequent logic exist in the block, or follows the the line of code where graph calls save. This is normal and usually satisfies most projects. Graph expands on this further by providing a watching facility that allows for changes in the Graph to be observed anywhere within your application. 
