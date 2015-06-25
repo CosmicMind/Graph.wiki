@@ -10,7 +10,7 @@ Some of the immediate **benefits to using Graph** are:
 
 * Time saved from setting up simple and complex CoreData models
 * The ability to quickly prototype very complex data relationships
-* GraphKit can store practically anything 
+* Graph can store practically anything 
 
 ### Creating a Graph
 
