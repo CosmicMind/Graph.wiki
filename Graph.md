@@ -39,3 +39,26 @@ Graph expands its features through the nodes it stores. Rather than bloating a s
 * [Entity](https://github.com/GraphKit/GraphKit/wiki/Entity)
 * [Bond](https://github.com/GraphKit/GraphKit/wiki/Bond)
 * [Action](https://github.com/GraphKit/GraphKit/wiki/Action)
+
+### Saving to the Graph
+
+A save to the graph is in the form of a transaction. Either all data in a single save is stored, or none. This is crucial when working with reliable and sensitive information. The process is very simple -- create, modify, or delete any node and then call the save method that has an optional completion block. If you have not read on the different node classes, it is not necessary to understand what is happening below. 
+
+```swift
+let user: Entity = Entity(type: "User")
+user["name"] = "Eve"
+
+let book: Entity = Entity(type: "Book")
+book["title"] = "The Holographic Universe"
+book.addGroup("physics")
+
+let read: Action = Action(type: "Read")
+read.addSubject(user)
+read.addObject(book)
+
+graph.save { (success: Bool, error: NSError?) in
+	// do something
+}
+```
+
+The entire change to Graph is safely stored and reliable all information in intact.
