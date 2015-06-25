@@ -6,7 +6,11 @@ Welcome to Graph. The power house of GraphKit. To take full advantage of the Gra
 
 Graph is an API written on top of Apple's CoreData that allows for flexible data persistence and requires no premeditated planning, schemas, configurations, or anything that is typical when working with information on iOS and OS X. It is **thread-safe** and completely **data-driven**. Some of this may sound cryptic to beginners and to pros very enticing. 
 
-Some of the immediate benefits to using Graph are: time saved from setting up simple and complex CoreData models, the ability to quickly prototype very complex data relationships, and Graph can store practically anything. 
+Some of the immediate **benefits to using Graph** are: 
+
+* Time saved from setting up simple and complex CoreData models
+* The ability to quickly prototype very complex data relationships
+* GraphKit can store practically anything 
 
 ### Creating a Graph
 
