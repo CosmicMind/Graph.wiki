@@ -21,3 +21,5 @@ When creating an instance of Graph, you are guaranteed to have access to any pie
 ```swift
 let graph: Graph = Graph()
 ```
+
+> Pro Tip
