@@ -4,7 +4,11 @@ GraphKit is a framework for data completely written in Swift that allows you to 
 
 As GraphKit grows, many articles and tutorials will be written to aid in learning how to use this framework efficiently and effectively. Enjoy and we love feedback, so please feel free to share with us your thoughts, future feature desires, and constructive criticisms. 
 
-Some of the immediate benefits to using GraphKit are: time saved from setting up simple and complex CoreData models, the ability to quickly prototype very complex data relationships, and Graph can store practically anything.
+Some of the immediate benefits to using GraphKit are: 
+
+* Time saved from setting up simple and complex CoreData models
+* The ability to quickly prototype very complex data relationships
+* GraphKit can store practically anything
 
 ### Elementary Data Structures
 
