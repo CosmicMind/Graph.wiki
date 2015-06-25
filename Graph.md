@@ -10,7 +10,7 @@ Some of the immediate benefits to using Graph are: time saved from setting up si
 
 ### Creating a Graph
 
-One of the key design requirements to Graph was that an instance may be created in any line of code that lives in any view controller, delegate, class ... anywhere, with the mandate that all information be accessible and connected. Typically frameworks allows this type of structure through Singletons, which require maintenance of a single instance to coordinate such connectivity. Singletons are wonderful, but create many complications that may be avoided.
+One of the key design requirements to Graph was that an instance may be created in any line of code that lives in any view controller, delegate, class ... anywhere, with the mandate that all information be accessible and connected. Typically frameworks allow this type of structure through Singletons, which require maintenance of a single instance to coordinate such connectivity. Singletons are wonderful, but create many complications that may be avoided.
 
 When creating an instance of Graph, you are guaranteed to have access to any piece of information that any Graph instance created, thus your application may be written compactly in a decoupled form with data driving the entire experience. 
 
