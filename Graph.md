@@ -4,4 +4,4 @@ Welcome to Graph. The power house of GraphKit. To take full advantage of the Gra
 
 ### What is Graph?
 
-Graph is an API written on top of Apple's CoreData that allows for flexible data persistence that requires no pre-meditated planning, schemas, configurations, or anything that is typical when working with information on iOS and OS X. It is **thread-safe** and completely **data-driven**. Now some of this may sounds cryptic to beginners and to pros, this may sound enticing. 
+Graph is an API written on top of Apple's CoreData that allows for flexible data persistence and requires no pre-meditated planning, schemas, configurations, or anything that is typical when working with information on iOS and OS X. It is **thread-safe** and completely **data-driven**. Now some of this may sounds cryptic to beginners and to pros, this may sound enticing. 
