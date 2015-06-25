@@ -1,11 +1,12 @@
 ## GraphKit
 
-GraphKit is a framework for data completely written in Swift that allows you to take advantage of powerful data manipulation in a fraction of the time. GraphKit data structures may be used on their own, or combined with the power of Graph, which is a Graph data store built on CoreData.
+GraphKit is a framework for data completely written in Swift that allows you to take advantage of powerful data manipulation in a fraction of the time. GraphKit data structures may be used on their own, or combined with the power of Graph, which is a Graph data store built on CoreData. 
 
+As GraphKit grows, many articles and tutorials will be written to aid in learning how to use this framework efficiently and effectively. Enjoy and we love feedback, so please feel free to share with us your thoughts, future feature desires, and constructive criticisms. 
 
 ### Elementary Data Structures
 
-GraphKit is a robust data framework and to get you started the following are some introductory data structures. These structures pack a punch when used effectively on their own and when combined with the Graph persistence layer they take on a whole new form. Graph is not discussed in the following sections, so if you are interested in jumping ahead, take a look at **Introduction to Persistence with Graph**. 
+GraphKit is a robust data framework and to get you started the following are some introductory data structures. These structures pack a punch when used effectively on their own, and when combined with the Graph persistence layer, they take on a whole new form. Graph is not discussed in the following sections, so if you are interested in jumping ahead, take a look at **Introduction to Persistence with Graph**. 
 
 * [Stack](https://github.com/GraphKit/GraphKit/wiki/Stack)
 * [Queue](https://github.com/GraphKit/GraphKit/wiki/Queue)
@@ -13,6 +14,9 @@ GraphKit is a robust data framework and to get you started the following are som
 * [List](https://github.com/GraphKit/GraphKit/wiki/List)
 
 ### Advanced Data Structures
+
+Advanced data structures introduces the core flow of information in GraphKit. MultiTrees and Trees are used extensively in Graph, primarily to expand search and movement of information that create the foundation for predictive analytics, machine learning, and robust application data models. 
+
 * [RedBlackTree](https://github.com/GraphKit/GraphKit/wiki/RedBlackTree)
 * [Tree](https://github.com/GraphKit/GraphKit/wiki/Tree)
 * [MultiTree](https://github.com/GraphKit/GraphKit/wiki/MultiTree)
