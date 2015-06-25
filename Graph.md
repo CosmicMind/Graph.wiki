@@ -31,3 +31,11 @@ let g3: Graph = Graph()
 ```
 > 
 > All share the same data even though they are accessed and managed individually.  
+
+### How Graph Expands Functionality
+
+Graph expands its features through the nodes it stores. Rather than bloating a single API, node objects offer different features that may be used alone or together to form rich relationships and robust data sets. There are currently three node classes: 
+
+* [Entity](https://github.com/GraphKit/GraphKit/wiki/Entity)
+* [Bond](https://github.com/GraphKit/GraphKit/wiki/Bond)
+* [Action](https://github.com/GraphKit/GraphKit/wiki/Action)
