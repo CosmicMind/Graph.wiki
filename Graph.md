@@ -65,7 +65,7 @@ That's it. The single **graph.save** call saved everything, from the user and bo
 
 ### Watching the Graph
 
-A save completion block is nice and useful for letting us know that graph has finished its business and all data is where it should be. As much of a convenience the save completion block provides, it is limiting that all subsequent logic exist in the block, or follows the the line of code where graph calls save. This is normal and usually satisfies most projects. Graph expands on this further by providing a watching facility that allows for changes in the Graph to be observed anywhere within your application. 
+A save completion block is nice and useful for letting us know that Graph has finished its business and all data is where it should be. As much of a convenience the save completion block provides, it is limiting that all subsequent logic exist in the block, or follows the the line of code where graph calls save. This is normal and usually satisfies most projects. Graph expands on this further by providing a watching facility that allows for changes in the Graph to be observed anywhere within your application. 
 
 By adding the **GraphDelegate** Protocol to a class the **graph.watch** API methods come to life. Below extends on the above example, where we watch for when a user reads a book and then can react with a recommendation of a new book to read, or some other reactive behaviour. 
 
