@@ -142,3 +142,13 @@ Graph offers an extensive search API that is extended by the data structures it 
 
 Example # 1 
 
+Searching for a type of Entity, Action, or Bond. 
+
+```swift
+let users: MultiTree<String, Entity> = graph.search(Entity: "User")
+
+let friends: MultiTree<String, Bond> = graph.search(Entity: "Friend")
+
+let reads: MultiTree<String, Action> = graph.search(Entity: "Read")
+```
+
