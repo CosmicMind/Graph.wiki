@@ -30,7 +30,7 @@ let g2: Graph = Graph()
 let g3: Graph = Graph()
 ```
 > 
-> All instances of Graph share the same data even though they are accessed and managed seperately.  
+> All instances of Graph share the same data even though they are accessed and managed separately.  
 
 ### How Graph Expands Functionality
 
