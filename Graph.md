@@ -113,7 +113,7 @@ func watch(BondGroup name: String!)
 func watch(BondProperty name: String!)
 ```
 
-The following is a list of the current delegation methods that GraphDelegate offers when triggered by a graph.watch event: 
+The following is a list of the current delegation methods that **GraphDelegate** offers when triggered by a graph.watch event: 
 
 ```swift
 optional func graph(graph: Graph, didInsertEntity entity: Entity)
