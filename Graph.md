@@ -70,7 +70,7 @@ A save completion block is nice and useful for letting us know that graph has fi
 By adding the **GraphDelegate** Protocol to a class the **graph.watch** API methods come to life. Below extends on the above example, where we watch for when a user reads a book and then can react with a recommendation of a new book to read, or some other reactive behaviour. 
 
 ```swift
-class ViewController: GraphDelegate
+class ViewController: GraphDelegate {
 
 ...
 
@@ -95,4 +95,43 @@ func graph(graph: Graph, didInsertAction action: Action) {
 
 ```
 
+That's it. Letting graph know that it should watch for "Read" Action types triggers the appropriate delegation method. The incredible part that hopefully one sees is that the delegation method does not need to exist in the same controller that executed the graph.save method, as well, the graph.watch call does not even need to be the same Graph instance. This is the ultimate form of decoupling. For example, a view controller may have two child view controllers that each have their own instance of Graph. Both child view controllers may watch to changes in the graph, and the parent or even child view controllers may alter the data that Graph manages, and instantly triggers the watcher delegation methods in the child controllers. The beautiful part is that the data that is passed in the delegation method is reliably in the persistence layer, safely stored in CoreData.
 
+The following is a list of the current graph.watch API methods available: 
+
+```swift
+func watch(Entity type: String!)
+func watch(EntityGroup name: String!)
+func watch(EntityProperty name: String!)
+
+func watch(Action type: String!)
+func watch(ActionGroup name: String!)
+func watch(ActionProperty name: String!)
+
+func watch(Bond type: String!)
+func watch(BondGroup name: String!)
+func watch(BondProperty name: String!)
+```
+
+The following is a list of the current delegation methods that GraphDelegate offers when triggered by a graph.watch event: 
+
+```swift
+optional func graph(graph: Graph, didInsertEntity entity: Entity)
+optional func graph(graph: Graph, didDeleteEntity entity: Entity)
+optional func graph(graph: Graph, didInsertEntity entity: Entity, group: String!)
+optional func graph(graph: Graph, didInsertEntity entity: Entity, property: String, value: AnyObject)
+optional func graph(graph: Graph, didUpdateEntity entity: Entity, property: String, value: AnyObject)
+	
+optional func graph(graph: Graph, didInsertAction action: Action)
+optional func graph(graph: Graph, didUpdateAction action: Action)
+optional func graph(graph: Graph, didDeleteAction action: Action)
+optional func graph(graph: Graph, didInsertAction action: Action, group: String)
+optional func graph(graph: Graph, didInsertAction entity: Action, property: String, value: AnyObject)
+optional func graph(graph: Graph, didUpdateAction entity: Action, property: String, value: AnyObject)
+	
+optional func graph(graph: Graph, didInsertBond bond: Bond)
+optional func graph(graph: Graph, didDeleteBond bond: Bond)
+optional func graph(graph: Graph, didInsertBond bond: Bond, group: String)
+optional func graph(graph: Graph, didInsertBond entity: Bond, property: String, value: AnyObject)
+optional func graph(graph: Graph, didUpdateBond entity: Bond, property: String, value: AnyObject)
+```
