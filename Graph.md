@@ -157,7 +157,7 @@ The above code demonstrates how to search for different node classes based on th
 By perspective, it is possible to search where a principal node becomes the perspective. For example: You have an active user signed into your application, and that user is globally known as the active user. In order to mark this user as the active user, you give them a property value of "active". So let's get all the user's friends. The below code shows one way to accomplish this. 
 
 ```swift
-let user: Entity? = graph.search(EntityProperty: "active").last
+var user: Entity? = graph.search(EntityProperty: "active").last
 
 if nil != user {
 	for friend in user!.bonds.search("Friend") {
