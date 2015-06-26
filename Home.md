@@ -2,7 +2,7 @@
 
 GraphKit is a framework for data completely written in Swift that allows you to take advantage of powerful data manipulation in a fraction of the time. GraphKit data structures may be used on their own, or combined with the power of Graph, which is a Graph data store built on CoreData. 
 
-As GraphKit grows, many articles and tutorials will be written to aid in learning how to use this framework efficiently and effectively. Enjoy and we love feedback, so please feel free to share with us your thoughts, future feature desires, and constructive criticisms. 
+As GraphKit grows, many articles and tutorials will be written to aid in learning how to use this framework efficiently and effectively. 
 
 Some of the immediate **benefits to using GraphKit** are: 
 
@@ -37,7 +37,9 @@ Welcome to the core of GraphKit -- Graph. This is where the magic happens and if
 * [Action](https://github.com/GraphKit/GraphKit/wiki/Action)
 
 ### License 
+
 [AGPLv3](http://choosealicense.com/licenses/agpl-3.0/) 
 
 ### Contributors 
+
 [Daniel Dahan](https://github.com/danieldahan)  
