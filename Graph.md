@@ -40,7 +40,7 @@ Graph expands its features through the nodes it stores. Rather than bloating a s
 * [Bond](https://github.com/GraphKit/GraphKit/wiki/Bond)
 * [Action](https://github.com/GraphKit/GraphKit/wiki/Action)
 
-### Saving to the Graph
+### Saving to Graph
 
 A save to the graph is in the form of a transaction. Either all data in a single save is stored, or none. This is crucial when working with reliable and sensitive information. The process is very simple -- create, modify, or delete any node and then call the save method that has an optional completion block. If you have not read on the different node classes, it is not necessary to understand what is happening below. 
 
@@ -63,7 +63,7 @@ graph.save { (success: Bool, error: NSError?) in
 
 That's it. The single **graph.save** call saved everything, from the user and book entities to the actionable information that Eve read the book. The transaction says that either everything was saved or nothing, so in this case, your application may reliable search for the above information knowing that all parts are intact. 
 
-### Watching the Graph
+### Watching Graph
 
 A save completion block is nice and useful for letting us know that Graph has finished its business and all data is where it should be. As much of a convenience the save completion block provides, it is limiting that all subsequent logic exist in the block, or follows the the line of code where graph calls save. This is normal and usually satisfies most projects. Graph expands on this further by providing a watching facility that allows for changes in the Graph to be observed anywhere within your application. 
 
@@ -135,3 +135,10 @@ optional func graph(graph: Graph, didInsertBond bond: Bond, group: String)
 optional func graph(graph: Graph, didInsertBond entity: Bond, property: String, value: AnyObject)
 optional func graph(graph: Graph, didUpdateBond entity: Bond, property: String, value: AnyObject)
 ```
+
+### Searching Graph
+
+Graph offers an extensive search API that is extended by the data structures it returns. Further more, it offers search through the relationships of the nodes it stores. A few examples should help to shed light on how search works. Reading on the different node classes would help in understanding how to fully leverage search, but is not necessary to get the examples below: 
+
+Example # 1 
+
