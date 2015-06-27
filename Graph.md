@@ -166,3 +166,18 @@ Now that we have a user object, all searches may happen at the user's perspectiv
 let friends = user.bonds.search("Friend")
 ```
 
+The **user.bonds** result is a MultiTree, which has an internal search method that returns a subtree based on the search parameters. We may extend the search to return not only the user's friends, but also their family members. For example: 
+
+```swift
+let bonds = user.bonds;
+let friends = user.search("Friend")
+let family = user.search("Family")
+```
+
+or, to combine the search in a single call, it is possible to do the following:
+
+```swift
+let relationships = user.bonds.search("Friend", "Family")
+```
+
+Now the relationships variable holds both friends and family. Every search that we have done was from the user's perspective, simplifying our queries. 
