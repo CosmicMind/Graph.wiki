@@ -170,8 +170,8 @@ The **user.bonds** result is a MultiTree, which has an internal search method th
 
 ```swift
 let bonds = user.bonds;
-let friends = user.search("Friend")
-let family = user.search("Family")
+let friends = bonds.search("Friend")
+let family = bonds.search("Family")
 ```
 
 or, to combine the search in a single call, it is possible to do the following:
