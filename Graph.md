@@ -157,7 +157,7 @@ The above code demonstrates how to search for different node classes based on th
 By perspective, it is possible to search where a principal node becomes the perspective. For example: You have an active user signed into your application, and that user is globally known as the active user. One method of marking a user active is to add them to the "active" group of nodes. Graph may then search the active group for a "User" type. The following code demonstrates this.
 
 ```swift
-var user = graph.search(EntityGroup: "active").search("User").last!
+let user = graph.search(EntityGroup: "active").search("User").last!
 ```
 
 Now that we have a user object, all searches may happen at the user's perspective. For example, let's search for all the user's friends. 
