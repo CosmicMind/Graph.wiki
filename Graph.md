@@ -145,14 +145,14 @@ Example # 1
 Searching for a type of Entity, Action, or Bond. 
 
 ```swift
-let users: Tree<String, Entity> = graph.search(Entity: "User")
+let users = graph.search(Entity: "User")
 
-let friends: Tree<String, Bond> = graph.search(Bond: "Friend")
+let friends = graph.search(Bond: "Friend")
 
-let reads: Tree<String, Action> = graph.search(Action: "Read")
+let reads = graph.search(Action: "Read")
 ```
 
-The above code demonstrates how to search for different node classes based on their type. This is pretty strait forward, and before I expand on this example it is important to note that the key to search is from the perspective of the search. The above code searches from a global view point, which is how most data stores work. A collection is retrieved and a result is returned. In this case, a Tree structure is returned where the internal ID property values for the node class is the key and the actual node itself is the value. Finding a user's friends would require some iterative relationship mapping that would be a bit tricky and may even be inaccurate if not written correctly.
+The above code demonstrates how to search for different node classes based on their type. This is pretty strait forward, and before I expand on this example it is important to note that the key to search is from the perspective of the search. The above code searches from a global view point, which is how most data stores work. A collection is requested and a result is returned. Finding a user's friends would require some iterative relationship mapping that would be a bit tricky and may even be inaccurate if not written correctly.
 
 By perspective, it is possible to search where a principal node becomes the perspective. For example: You have an active user signed into your application, and that user is globally known as the active user. One method of marking a user active is to add them to the "active" group of nodes. Graph may then search the active group for a "User" type. The following code demonstrates this.
 
