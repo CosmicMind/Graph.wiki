@@ -40,7 +40,7 @@ Graph expands its features through the nodes it stores. Rather than bloating a s
 * [Bond](https://github.com/GraphKit/GraphKit/wiki/Bond)
 * [Action](https://github.com/GraphKit/GraphKit/wiki/Action)
 
-### Saving to Graph
+### Saving Graph
 
 A save to the graph is in the form of a transaction. Either all data in a single save is stored, or none. This is crucial when working with reliable and sensitive information. The process is very simple -- create, modify, or delete any node and then call the save method that has an optional completion block. If you have not read on the different node classes, it is not necessary to understand what is happening below. 
 
