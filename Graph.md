@@ -180,4 +180,4 @@ or, to combine the search in a single call, it is possible to do the following:
 let relationships = user.bonds.search("Friend", "Family")
 ```
 
-Now the relationships variable holds both friends and family. Every search that we have done was from the user's perspective, simplifying our queries. 
+Now the relationships variable holds both friends and family. When searching from the user's perspective, queries are simplified and optimal.  
