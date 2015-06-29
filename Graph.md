@@ -157,27 +157,27 @@ The above code demonstrates how to search for different node classes based on th
 By perspective, it is possible to search where a principal node becomes the perspective. For example: You have an active user signed into your application, and that user is globally known as the active user. One method of marking a user active is to add them to the "active" group of nodes. Graph may then search the active group for a "User" type. The following code demonstrates this.
 
 ```swift
-let user = graph.search(EntityGroup: "active").search("User").last!
+let user: Entity = graph.search(EntityGroup: "active").search("User").last!
 ```
 
 Now that we have a user object, all searches may happen at the user's perspective. For example, let's search for all the user's friends. 
 
 ```swift
-let friends = user.bonds.search("Friend")
+let friends: MultiTree<String, Bond> = user.bonds.search("Friend")
 ```
 
 The **user.bonds** result is a MultiTree, which has an internal search method that returns a subtree based on the search parameters. We may extend the search to return not only the user's friends, but also their family members. For example: 
 
 ```swift
-let bonds = user.bonds;
-let friends = bonds.search("Friend")
-let family = bonds.search("Family")
+let bonds: MultiTree<String, Bond> = user.bonds;
+let friends: MultiTree<String, Bond> = bonds.search("Friend")
+let family: MultiTree<String, Bond> = bonds.search("Family")
 ```
 
 or, to combine the search in a single call, it is possible to do the following:
 
 ```swift
-let relationships = user.bonds.search("Friend", "Family")
+let relationships: MultiTree<String, Bond> = user.bonds.search("Friend", "Family")
 ```
 
 Now the relationships variable holds both friends and family. When searching from the user's perspective, queries are simplified and optimal.  
