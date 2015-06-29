@@ -43,3 +43,15 @@ if 21 < properties.find("age") as! Int {
 	// do something
 }
 ```
+
+Let's persist the Entity with Graph. 
+
+```swift
+let graph: Graph = Graph()
+
+graph.save { (success: Bool, error: NSError?) in 
+	// do something
+}
+```
+
+Saved. Now the Entity is persisted in CoreData and may be retrieved using Graph. [Graph](https://github.com/GraphKit/wiki/Graph) is a very powerful API and should be read to understand its feature set. It is beyond the scope of this section, so it will not be further discussed here. 
