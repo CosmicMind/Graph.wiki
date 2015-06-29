@@ -54,4 +54,4 @@ graph.save { (success: Bool, error: NSError?) in
 }
 ```
 
-Saved. Now the Entity is persisted in CoreData and may be retrieved using Graph. [Graph](https://github.com/GraphKit/wiki/Graph) is a very powerful API and should be read to understand its feature set. It is beyond the scope of this section, so it will not be further discussed here. 
+Saved, the Entity is persisted in CoreData and may be retrieved using Graph. [Graph](https://github.com/GraphKit/wiki/Graph) is a very powerful API and should be read to understand its feature set. It is beyond the scope of this section, so it will not be further discussed here. 
