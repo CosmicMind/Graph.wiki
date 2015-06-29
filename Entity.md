@@ -8,6 +8,8 @@ An Entity is typically the most used object as it will represent the different e
 let user: Entity = Entity(type: "User")
 ```
 
+### Properties
+
 The User Entity, which is now referenced by the the user variable is uniquely referenced internally through Graph. It is not yet persisted, as that would require a **save** call by Graph. Before we save our Entity object, let's add some properties to it. 
 
 ```swift
@@ -18,4 +20,26 @@ let photo = NSBundle.mainBundle().pathForResource("profile", ofType: "jpg")!
 user["photo"] = UIImage(contentsOfFile: photo)
 ```
 
-The above code demonstrates how easy it is to store any property key / value pair, which is not limited to primitive types, such as Strings and Ints, and may include Images and other binary data. 
+The above code demonstrates how easy it is to store any property key / value pair, which is not limited to primitive types, such as Strings and Ints, and may include Images and other types of data. To use the property values, there are two approaches: directly accessing the property key / value pairs, or extracting the properties to an external variable through the **properties** property. 
+
+```swift
+println(user["name"])
+
+if 21 < user["age"] as! Int {
+	// do something
+}
+```
+
+or, using the properties property: 
+
+```swift
+let properties: Tree<String, AnyObject> = user.properties
+
+for value in properties {
+	println("value: \(value)")
+}
+
+if 21 < properties.find("age") as! Int {
+	// do something
+}
+```
