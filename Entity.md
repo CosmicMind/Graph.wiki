@@ -7,3 +7,15 @@ An Entity is typically the most used object as it will represent the different e
 ```swift
 let user: Entity = Entity(type: "User")
 ```
+
+The User Entity, which is now referenced by the the user variable is uniquely referenced internally through Graph. It is not yet persisted, as that would require a **save** call by Graph. Before we save our Entity object, let's add some properties to it. 
+
+```swift
+user["name"] = "Eve"
+user["age"] = 27
+
+let photo = NSBundle.mainBundle().pathForResource("profile", ofType: "jpg")!
+user["photo"] = UIImage(contentsOfFile: photo)
+```
+
+The above code demonstrates how easy it is to store any property key / value pair, which is not limited to primitive types, such as Strings and Ints, and may include Images and other binary data. 
