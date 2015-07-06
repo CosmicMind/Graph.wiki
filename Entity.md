@@ -74,4 +74,43 @@ let b2: Entity = Entity(type: "Book")
 let b3: Entity = Entity(type: "Book")
 ```
 
-Your application offers a feature where a user may place items into a Favourites group. It is possible to set a property value of *favourite*
+Your application offers a feature where a user may place items into a Favorites group. It is possible to set a property value of *favorite*, although this is not the best design. So how do we make it better? An Entity may be added to a group and then later with Graph, it would be an easy search to get the entities that exist in that group.
+
+```swift
+v1.addGroup("Favorite")
+p2.addGroup("Favorite")
+b3.addGroup("Favorite")
+
+graph.save(nil)
+```
+
+Internally the Entity nodes are now apart of the Favorite group, and when needed may be retrieved using the following code: 
+
+```swift
+let favorites: MultiTree<String, Entity> = graph.search(EntityGroup: "Favorite")
+```
+
+Now that we have a favorites MultiTree, we can further search or use the favorites list as is. 
+
+```swift
+let favoriteVideos: MultiTree<String, Entity> = favorites.search("Video")
+
+let favoritePhotos: MultiTree<String, Entity> = favorites.search("Photo")
+
+let favoriteBooks: MultiTree<String, Entity> = favorites.search("Book")
+```
+
+To remove an Entity from a Group, use the **removeGroup** method. 
+
+```swift
+v1.removeGroup("Favorite")
+```
+
+To check whether an Entity exists in a Group, use the **hasGroup** method.
+
+```swift
+if v1.hasGroup("Favorite") {
+	// do something
+}
+```
+
