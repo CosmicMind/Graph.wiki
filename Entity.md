@@ -55,3 +55,23 @@ graph.save { (success: Bool, error: NSError?) in
 ```
 
 Saved, the Entity is persisted in CoreData and may be retrieved using Graph. [Graph](https://github.com/GraphKit/swift/wiki/Graph) is a very powerful API and should be read to understand its feature set. It is beyond the scope of this section, so it will not be further discussed here. 
+
+### Groups
+
+In some cases it would be necessary to organize entities of different types into their own group, or set. For example, your application allows a user to store photos, videos, and books. Let's create some instances of these types to highlight the Group concept. 
+
+```swift
+let v1: Entity = Entity(type: "Video")
+let v2: Entity = Entity(type: "Video")
+let v3: Entity = Entity(type: "Video")
+
+let p1: Entity = Entity(type: "Photo")
+let p2: Entity = Entity(type: "Photo")
+let p3: Entity = Entity(type: "Photo")
+
+let b1: Entity = Entity(type: "Book")
+let b2: Entity = Entity(type: "Book")
+let b3: Entity = Entity(type: "Book")
+```
+
+Your application offers a feature where a user may place items into a Favourites group. It is possible to set a property value of *favourite*
