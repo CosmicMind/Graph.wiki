@@ -28,10 +28,10 @@ Retrieves the date the Model Object was created.
 ```swift
 public var createdDate: NSDate
 ```
-### properties
-Allows for Dictionary style coding, which maps to the wrapped Model Object property values.
+### groups
+Retrieves the Groups the Action is a part of.
 ```swift
-public subscript(name: String) -> AnyObject?
+public var groups: OrderedSet<String>
 ```
 ### addGroup
 Adds a Group name to the list of Groups if it does not exist.
@@ -48,15 +48,15 @@ Removes a Group name from the list of Groups if it exists.
 ```swift
 public func removeGroup(name: String) -> Bool
 ```
-### groups
-Retrieves the Groups the Action is a part of.
-```swift
-public var groups: OrderedSet<String>
-```
 ### properties
 Retrieves the Properties the Node is a part of.
 ```swift
 public var properties: Tree<String, AnyObject>
+```
+### properties
+Allows for Dictionary style coding, which maps to the wrapped Model Object property values.
+```swift
+public subscript(name: String) -> AnyObject?
 ```
 ### subjects
 Retrieves a MultiTree of Entity Objects. Where the key is the type
