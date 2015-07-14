@@ -33,7 +33,7 @@ Retrieves the date the Model Object was created.
 ```swift
 public var createdDate: NSDate
 ```
-### properties[ ]
+### properties
 Allows for Dictionary style coding, which maps to the wrapped Model Object property values.
 ```swift
 public func addGroup(name: String) -> Bool
@@ -51,23 +51,23 @@ public func removeGroup(name: String) -> Bool
 ### removeGroup
 Removes a Group name from the list of Groups if it exists.
 ```swift
-public var groups: OrderedSet
+public var groups: OrderedSet<String>
 ```
 ### groups
 Retrieves the Groups the Action is a part of.
 ```swift
-public var properties: Tree
+public var properties: Tree<String, AnyObject>
 ```
 ### properties
 Retrieves the Properties the Node is a part of.
 ```swift
-public var subjects: MultiTree
+public var subjects: MultiTree<String, Entity>
 ```
 ### subjects
 Retrieves a MultiTree of Entity Objects. Where the key is the type
 		of Entity, and the value is the Entity instance.
 ```swift
-public var objects: MultiTree
+public var objects: MultiTree<String, Entity>
 ```
 ### objects
 Retrieves a MultiTree of Entity Objects. Where the key is the type
