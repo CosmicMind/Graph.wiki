@@ -1,251 +1,115 @@
-### Overview
-
-A **list** is the underlying data structure used to implement GraphKit's [Stack](https://github.com/GraphKit/GraphKit/wiki/Stack), [Queue](https://github.com/GraphKit/GraphKit/wiki/Queue), and [Deque](https://github.com/GraphKit/GraphKit/wiki/Deque) data structures. This implementation of a List uses a **doubly-linked list**, which is an advancement of the fundamental **linked-list** data structure. The advantage to a List compared to a Stack, Queue, or Deque, is that with a List it is possible to insert and remove items at a **cursor** position that points to different items in the List.
-
-### Generics
-
-A List uses generics, which allows it to store any data type.
-
+### internalDescription
+Returns a String with only the node data for all nodes in the List.
 ```swift
-List<T>
+internal var internalDescription: String
 ```
-
-### Creating a List
-
+### description
+Conforms to Printable Protocol.
 ```swift
-let list: List<Int> = List<Int>()
+public var description: String
 ```
-
-### Insert At Front
-
-The insertAtFront method inserts new values at the front of the List.
-
+### front
+Retrieves the data at first node of the List.
 ```swift
-list.insertAtFront(1)
-list.insertAtFront(2)
-list.insertAtFront(3)
+public var front: Element?
 ```
-
-### Front
-
-The front property returns the value at the front of the List. Unlike the removeAtFront method, the front property does not remove the item from the List. 
-
+### back
+Retrieves the element at the back node of teh List.
 ```swift
-list.insertAtFront(88)
-list.insertAtFront(5)
-list.insertAtFront(3)
-
-var x: Int? = list.front
-print(x) // output: 3
+public var back: Element?
 ```
-
-### Remove At Front
-
-The removeAtFront method returns the item at the front and removes that item from the List. 
-
+### cursor
+Retrieves the element at the current iterator position in the List.
 ```swift
-list.insertAtFront(7)
-list.insertAtFront(3)
-list.insertAtFront(5)
-
-print(list.count) // output: 3
-
-var x: Int? = list.removeAtFront()
-var y: Int? = list.removeAtFront()
-
-print(list.count) // output: 1
-
-print(x) // output: 5
-print(y) // output: 3
+public var cursor: Element?
 ```
-
-### Insert At Back
-
-The insertAtBack method inserts new values at the back of the List.
-
+### next
+Retrieves the element at the poistion after the current cursor poistion. Also moves the cursor to that node.
 ```swift
-list.insertAtBack(1)
-list.insertAtBack(2)
-list.insertAtBack(3)
+public var next: Element?
 ```
-
-### Back
-
-The back property returns the value at the back of the List. Unlike the removeAtBack method, the back property does not remove the item from the List. 
-
+### previous
+Retrieves the element at the poistion before the current cursor poistion. Also moves the cursor to that node.
 ```swift
-list.insertAtBack(88)
-list.insertAtBack(5)
-list.insertAtBack(3)
-
-var x: Int? = list.back
-print(x) // output: 3
+public var previous: Element?
 ```
-
-### Remove At Back
-
-The removeAtBack method returns the item at the back and removes that item from the List. 
-
+### isEmpty
+A boolean of whether the List is empty.
 ```swift
-list.insertAtBack(7)
-list.insertAtBack(3)
-list.insertAtBack(5)
-
-print(list.count) // output: 3
-
-var x: Int? = list.removeAtBack()
-var y: Int? = list.removeAtBack()
-
-print(list.count) // output: 1
-
-print(x) // output: 5
-print(y) // output: 3
+public var isEmpty: Bool
 ```
-
-### Cursor
-
-The cursor property returns the item at its current position in the List. The default position is at the front of the List.
-
+### cursorAtBack
+A boolean of whether the cursor has reached the back of the List.
 ```swift
-var x: Int? = list.cursor
-
-### Cursor to Front
-
-The cursorToFront method moves the cursor to the front position of the List.
-
-```swift
-list.insertAtFront(15)
-list.insertAtBack(10)
-
-list.cursorToFront()
-
-var x: Int? = list.cursor
-
-print(x) // output: 15
+public var cursorAtBack: Bool
 ```
-
-### Cursor to Back
-
-The cursorToBack method moves the cursor to the back position of the List.
-
+### cursorAtFront
+A boolean of whether the cursor has reached the front of the List.
 ```swift
-list.insertAtFront(15)
-list.insertAtBack(10)
-
-list.cursorToBack()
-
-var x: Int? = list.cursor
-
-print(x) // output: 10
+public var cursorAtFront: Bool
 ```
-
-### Next
-
-The next property returns the item after the cursor and moves the cursor to that position in the List.
-
+### init
+Constructor.
 ```swift
-list.insertAtFront(30)
-list.insertAtFront(20)
-list.insertAtFront(10)
-
-list.cursorToFront()
-
-print(list.cursor) // output: 10
-print(list.next) // output: 20
-print(list.cursor) // output: 20
+public init()
 ```
-
-### Previous
-
-The previous property returns the item before the cursor and moves the cursor to that position in the List.
-
+### generate
+Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes.
 ```swift
-list.insertAtFront(30)
-list.insertAtFront(20)
-list.insertAtFront(10)
-
-list.cursorToBack()
-
-print(list.cursor) // output: 30
-print(list.previous) // output: 20
-print(list.cursor) // output: 20
+public func generate() -> Generator
 ```
-
-### Insert Before Cursor
-
-The insertBeforeCursor method inserts a new item before the current cursor position. If the cursor is at the front, then the insertBeforeCursor is effectively the same as insertAtFront.
-
+### removeAll
+Removes all nodes from the List.
 ```swift
-list.insertBeforeCursor(22)
+public func removeAll()
 ```
-
-### Insert After Cursor
-
-The insertAfterCursor method inserts a new item after the current cursor position. If the cursor is at the back, then the insertAfterCursor is effectively the same as insertAtBack.
-
+### insertAtFront
+Insert a new element at the front of the List.
 ```swift
-list.insertAfterCursor(33)
+public func insertAtFront(element: Element?)
 ```
-
-### Remove At Cursor
-
-The removeAtCursor method returns the item at the cursor and removes that item from the List. 
-
+### removeAtFront
+Remove the element at the front of the List and return the element at the poistion.
 ```swift
-list.removeAtCursor()
-``` 
-
-### Cursor At Front
-
-The cursorAtFront is a boolean check whether the cursor is at the front position or not. 
-
-```swift
-list.cursorToFront()
-print(list.cursorAtFront) // output: true
+public func removeAtFront() -> Element?
 ```
-
-### Cursor At Back
-
-The cursorAtBack is a boolean check whether the cursor is at the back position or not. 
-
+### insertAtBack
+Insert a new element at the back of the List.
 ```swift
-list.cursorToBack()
-print(list.cursorAtBack) // output: true
+public func insertAtBack(element: Element?)
 ```
-
-### Count
-
-The count property returns the total number of items in the List.
-
+### removeAtBack
+Remove the element at the back of the List and return the element at the poistion.
 ```swift
-list.insertAtFront(3)
-list.insertAtBack(5)
-
-print(list.count) // output: 2
+public func removeAtBack() -> Element?
 ```
-
-### Empty
-
-The empty property is a boolean check if any items are in the List.
-
+### cursorToFront
+Move the cursor to the front of the List.
 ```swift
-list.insertAtBack(3)
-list.insertAtBack(5)
-
-print(list.empty) // output: false
+public func cursorToFront()
 ```
-
-### Remove All
-
-The removeAll method clears the List of all the items it holds. 
-
+### cursorToBack
+Move the cursor to the back of the List.
 ```swift
-list.insertAtFront(3)
-list.insertAtBack(7)
-
-print(list.count) // output: 2
-
-list.removeAll()
-
-print(list.count) // output: 0
+public func cursorToBack()
+```
+### insertBeforeCursor
+Insert a new element before the cursor position.
+```swift
+public func insertBeforeCursor(element: Element?)
+```
+### insertAfterCursor
+Insert a new element after the cursor position.
+```swift
+public func insertAfterCursor(element: Element?)
+```
+### removeAtCursor
+Removes the element at the cursor position.
+```swift
+public func removeAtCursor() -> Element?
+```
+### reset
+Reinitializes pointers to sentinel value.
+```swift
+private func reset()
 ```
