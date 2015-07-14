@@ -3,6 +3,8 @@ public class Action: NSObject
 ```
 ```swift
 internal let node: ManagedAction
+
+
 ```
 ```swift
 public var nodeClass: String
@@ -23,41 +25,44 @@ public func addGroup(name: String) -> Bool
 public func hasGroup(name: String) -> Bool
 ```
 ```swift
-public func removeGroup(name: String!) -> Bool
+public func removeGroup(name: String) -> Bool
 ```
 ```swift
-public var groups: OrderedSet
+public var groups: OrderedSet<String>
 ```
 ```swift
-public var properties: Tree
+public var properties: Tree<String, AnyObject>
 ```
 ```swift
-public var subjects: MultiTree
+public var subjects: MultiTree<String, Entity>
 ```
 ```swift
-public var objects: MultiTree
+public var objects: MultiTree<String, Entity>
 ```
 ```swift
-public func addSubject(entity: Entity!) -> Bool
+public func addSubject(entity: Entity) -> Bool
 ```
 ```swift
-public func removeSubject(entity: Entity!) -> Bool
+public func removeSubject(entity: Entity) -> Bool
 ```
 ```swift
-public func hasSubject(entity: Entity!) -> Bool
+public func hasSubject(entity: Entity) -> Bool
 ```
 ```swift
-public func addObject(entity: Entity!) -> Bool
+public func addObject(entity: Entity) -> Bool
 ```
 ```swift
-public func removeObject(entity: Entity!) -> Bool
+public func removeObject(entity: Entity) -> Bool
 ```
 ```swift
-public func hasObject(entity: Entity!) -> Bool
+public func hasObject(entity: Entity) -> Bool
 ```
 ```swift
 public func delete()
 ```
 ```swift
 public var description: String
+```
+```swift
+public func ==(lhs: Action, rhs: Action) -> Bool
 ```
