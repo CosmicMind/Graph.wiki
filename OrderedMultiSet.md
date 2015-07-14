@@ -1,3 +1,8 @@
+### description
+Conforms to the Printable Protocol. Outputs the data in the OrderedMultiSet in a readable format.
+```swift
+public var description: String
+```
 ### first
 Get the first node value in the tree, this is the first node based on the order of keys where k1 <= k2 <= K3 ... <= Kn
 ```swift
@@ -49,7 +54,7 @@ Allows array like access of the index. Items are kept in order, so when iteratin
 public subscript(index: Int) -> Element
 ```
 ### countOf
-Conforms to _ProbabilityType protocol.
+Conforms to ProbabilityType protocol.
 ```swift
 public override func countOf(members: Element...) -> Int
 ```
