@@ -1,94 +1,45 @@
-### Overview
-
-A **stack** is a container of objects that are inserted and removed based on the **first-in** **last-out** principal. Objects may be inserted at anytime, but only the most recent object, last inserted, may be removed at anytime. The following Stack implementation is backed by a [List](https://github.com/GraphKit/GraphKit/wiki/List) data structure.
-
-### Generics
-
-A Stack uses generics, which allows it to store any data type.
-
+### count
+Total number of items in the Stack.
 ```swift
-Stack<T>
+public var count: Int
 ```
-
-### Creating a Stack
-
+### top
+Get the latest element at the top of the Stack and do not remove it.
 ```swift
-let stack: Stack<Int> = Stack<Int>()
+public var top: Element?
 ```
-
-### Push
-
-The push method inserts new values at the top of the Stack.
-
+### isEmpty
+A boolean of whether the Stack is empty.
 ```swift
-stack.push(1)
-stack.push(2)
-stack.push(3)
+public var isEmpty: Bool
 ```
-
-### Top
-
-The top property returns the value at the top, or latest item, in the Stack. Unlike the pop method, the top property does not remove the item from the Stack. 
-
+### description
+Conforms to the Printable Protocol.
 ```swift
-stack.push(88)
-stack.push(5)
-stack.push(3)
-
-var x: Int? = stack.top
-print(x) // output: 3
+public var description: String
 ```
-
-### Pop
-
-The pop method returns the item at the top and removes that item from the Stack. 
-
+### init
+Constructor
 ```swift
-stack.push(7)
-stack.push(3)
-stack.push(5)
-
-print(stack.count) // output: 3
-
-var x: Int? = stack.pop()
-var y: Int? = stack.pop()
-
-print(stack.count) // output: 1
-
-print(x) // output: 5
-print(y) // output: 3
+public init()
 ```
-
-### Count
-
-The count property returns the total number of items in the Stack.
-
+### generate
+Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes.
 ```swift
-stack.push(3)
-
-print(stack.count) // output: 1
+public func generate() -> Generator
 ```
-
-### Empty
-
-The empty property is a boolean check if any items are in the Stack.
-
+### push
+Insert a new element at the top of the Stack.
 ```swift
-stack.push(3)
-
-print(stack.empty) // output: false
+public func push(element: Element?)
 ```
-
-### Remove All
-
-The removeAll method clears the Stack of all the items it holds. 
-
+### pop
+Get the latest element at the top of the Stack and remove it from the Stack.
 ```swift
-stack.push(3)
-
-print(stack.count) // output: 1
-
-stack.removeAll()
-
-print(stack.count) // output: 0
+public func pop() -> Element?
+```
+### removeAll
+Remove all elements from the Stack.
+```swift
+public func removeAll()
 ```
