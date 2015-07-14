@@ -1,94 +1,45 @@
-### Overview
-
-A **queue** is a container of objects that are inserted and removed based on the **first-in** **first-out** principal. Objects may be inserted at anytime, but only the oldest object, first inserted, may be removed at anytime. The following Queue implementation is backed by a [List](https://github.com/GraphKit/GraphKit/wiki/List) data structure.
-
-### Generics
-
-A Queue uses generics, which allows it to store any data type.
-
+### count
+Total number of items in the Queue.
 ```swift
-Queue<T>
+public var count: Int
 ```
-
-### Creating a Queue
-
+### peek
+Get the element at the front of the Queue, and do not remove it.
 ```swift
-let queue: Queue<Int> = Queue<Int>()
+public var peek: Element?
 ```
-
-### Enqueue
-
-The enqueue method inserts new values at the back of the Queue.
-
+### isEmpty
+A boolean of whether the Queue is empty.
 ```swift
-queue.enqueue(1)
-queue.enqueue(2)
-queue.enqueue(3)
+public var isEmpty: Bool
 ```
-
-### Peek
-
-The peek property returns the value at the front, or oldest item, in the Queue. Unlike the dequeue method, the peek property does not remove the item from the Queue. 
-
+### description
+Conforms to the Printable Protocol.
 ```swift
-queue.enqueue(88)
-queue.enqueue(5)
-queue.enqueue(3)
-
-var x: Int? = queue.peek
-print(x) // output: 88
+public var description: String
 ```
-
-### Dequeue
-
-The dequeue method returns the item at the front and removes that item from the Queue. 
-
+### init
+Constructor
 ```swift
-queue.enqueue(7)
-queue.enqueue(3)
-queue.enqueue(5)
-
-print(queue.count) // output: 3
-
-var x: Int? = queue.dequeue()
-var y: Int? = stack.dequeue()
-
-print(queue.count) // output: 1
-
-print(x) // output: 7
-print(y) // output: 3
+public init()
 ```
-
-### Count
-
-The count property returns the total number of items in the Queue.
-
+### generate
+Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes.
 ```swift
-queue.enqueue(3)
-
-print(queue.count) // output: 1
+public func generate() -> Generator
 ```
-
-### Empty
-
-The empty property is a boolean check if any items are in the Queue.
-
+### enqueue
+Insert a new element at the back of the Queue.
 ```swift
-queue.enqueue(3)
-
-print(queue.empty) // output: false
+public func enqueue(element: Element?)
 ```
-
-### Remove All
-
-The removeAll method clears the Queue of all the items it holds. 
-
+### dequeue
+Get and remove the element at the front of the Queue.
 ```swift
-queue.enqueue(3)
-
-print(queue.count) // output: 1
-
-queue.removeAll()
-
-print(queue.count) // output: 0
+public func dequeue() -> Element?
+```
+### removeAll
+Remove all elements from the Queue.
+```swift
+public func removeAll()
 ```
