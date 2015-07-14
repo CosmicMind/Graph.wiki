@@ -26,6 +26,8 @@ Advanced data structures introduces the core flow of information in GraphKit. Mu
 * [RedBlackTree](https://github.com/GraphKit/GraphKit/wiki/RedBlackTree)
 * [Tree](https://github.com/GraphKit/GraphKit/wiki/Tree)
 * [MultiTree](https://github.com/GraphKit/GraphKit/wiki/MultiTree)
+* [OrderedSet](https://github.com/GraphKit/GraphKit/wiki/OrderedSet)
+* [OrderedMultiSet](https://github.com/GraphKit/GraphKit/wiki/OrderedMultiSet)
 
 ### Introduction to Persistence with Graph
 
