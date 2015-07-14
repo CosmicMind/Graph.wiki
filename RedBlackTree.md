@@ -1,122 +1,160 @@
-### Overview
-
-A **red-black tree** is a Binary Search Tree that uses a color property, which can either be **red** or **black**, to ensure the internal storage is **approximately balanced** in order to guarantee that basic dynamic-set operations take O(logn) time in the worst case.
-
-GraphKit augments the red-black tree to include an **order statistic**, which allows for **contiguous** index access like an Array data structure. Contiguous indices allow for a known key-set when node keys may be completely sparse.
-
-### Generics
-
-A RedBlackTree uses generics, which allows for dynamic key-type and value-type. 
-
+### internalDescription
+Returns a String with only the node data for all nodes in the Tree.
 ```swift
-RedBlackTree<Key, Value>
+internal var internalDescription: String
 ```
-
-### Creating a Red-Black Tree
-
-There are two initializers for a red-black tree, one offers unique key values, the other allows for duplicate key values within the tree. By default, the key values are not unique. Below is an example of a RedBlackTree that has a key-type of Int and a value-type of String. 
-
+### description
+Conforms to the Printable Protocol. Outputs the data in the Tree in a readable format.
 ```swift
-let rb1: RedBlackTree<Int, String> = RedBlackTree<Int, String>()
-
-let rb2: RedBlackTree<Int, String> = RedBlackTree<Int, String>(unique: true) 
+public var description: String
 ```
-
-### Insert a New Red-Black Node
-
-A **red-black node** is inserted in the tree using a key / value pair. A **key** may be any type. For example:
-
+### first
+Get the first node value in the tree, this is the first node based on the order of keys where k1 <= k2 <= Key3 ... <= Keyn
 ```swift
-rbtree.insert(123, value: "daniel")
+public var first: Value?
 ```
-
-Different key types allow for insertion in different ways. When a String key type is used, the insert method or dictionary style insertion is possible:
-
+### last
+Get the last node value in the tree, this is the last node based on the order of keys where k1 <= k2 <= Key3 ... <= Keyn
 ```swift
-rbtree.insert("daniel", value: 123)
-
-rbtree["daniel"] = 123
+public var last: Value?
 ```
-
-If the RedBlackTree.unique boolean is false, then additional objects with the same key may be inserted. 
-
+### isEmpty
+A boolean of whether the RedBlackTree is empty.
 ```swift
-rbtree.insert("daniel", value: ["username": "dan88", "age": 32])
-
-rbtree.insert("daniel", value: ["username": "gizooow", "age": 25])
+public var isEmpty: Bool
 ```
-
-### Remove a Red-Black Node
-
-To remove a node, use the remove method and pass in the key to remove.
-
+### startIndex
+Conforms to the CollectionType Protocol.
 ```swift
-rbtree.remove(123)
-
-rbtree.remove("daniel")
+public var startIndex: Int
 ```
-
-If the RedBlackTree.unique boolean is false, then all keys with the same value are removed. 
-
-### Find a Red-Black Node
-
-The find method returns the first key match in a unique and non-unique key set. 
-
+### endIndex
+Conforms to the CollectionType Protocol.
 ```swift
-var u3: User? = rbtree.find(123)
+public var endIndex: Int
 ```
-
-For more advanced search features, there are two subclasses of the RedBlackTree: [Tree](https://github.com/GraphKit/GraphKit/wiki/Tree) and [MultiTree](https://github.com/GraphKit/GraphKit/wiki/MultiTree).
-
-### Remove All
-
-The removeAll method removes all stored key / value pairs from the RedBlackTree.
-
+### init
+Constructor where the tree is guaranteed to store non-unique keys.
 ```swift
-rbtree.removeAll()
+public override init()
 ```
-
-### First
-
-The first property always points to the value where the key property is lowest from all keys in the RedBlackTree.
-
+### init
+Constructor where the tree is optionally allowed to store uniqe or non-unique keys.
 ```swift
-rbtree.insert(21, value: "orange")
-rbtree.insert(7, value: "banana")
-rbtree.insert(15, value: "pear")
-
-println(rbtree.first) // output: "banana"
+public init(unique: Bool)
 ```
-
-### Last
-
-The last property always points to the value where the key property is highest from all keys in the RedBlackTree.
-
+### generate
+Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes using index values [0...n-1].
 ```swift
-rbtree.insert(21, value: "orange")
-rbtree.insert(7, value: "banana")
-rbtree.insert(15, value: "pear")
-
-println(rbtree.last) // output: "orange"
+public func generate() -> Generator
 ```
-
-### Empty
-
-The empty property is a boolean check of whether the RedBlackTree has any nodes or not. 
-
+### countOf
+Conforms to ProbabilityType protocol.
 ```swift
-rbtree.insert(21, value: "orange")
-println(rbtree.empty) // output: false
+public override func countOf(keys: Key...) -> Int
 ```
-
-### Count
-
-The count property is the total number of nodes in a RedBlackTree.
-
+### countOf
+Conforms to ProbabilityType protocol.
 ```swift
-rbtree.insert(21, value: "orange")
-rbtree.insert(7, value: "banana")
-rbtree.insert(15, value: "pear")
-
-println(rbtree.count) // output: 3
+public override func countOf(keys: Array<Key>) -> Int
+```
+### insert
+Insert a node in the tree.
+```swift
+public func insert(key: Key, value: Value?) -> Bool
+```
+### remove
+Removes a node from the tree based on the key value given. If the tree allows non-unique keys, then all keys matching the given key value will be removed.
+```swift
+public func remove(key: Key) -> Bool
+```
+### removeAll
+Remove all nodes from the tree.
+```swift
+public func removeAll()
+```
+### update
+Updates a node for the given key value. If the tree allows non-unique keys, then all keys matching the given key value will be updated.
+```swift
+public func update(key: Key, value: Value?) -> Bool
+```
+### find
+Finds the first instance in a non-unique tree and only instance in unique tree of a given keyed node.
+```swift
+public func find(key: Key) -> Value?
+```
+### operator [0...count - 1]
+Allows array like access of the index. Items are kept in order, so when iterating through the items, they are returned in their ordered form.
+```swift
+public subscript(index: Int) -> Element
+```
+### operator ["key 1"..."key 2"]
+Property key mapping. If the key type is a String, this feature allows access like a Dictionary.
+```swift
+public subscript(name: String) -> Value?
+```
+### select
+Searches for a node based on the order statistic value.
+```swift
+internal func select(x: NodeType, order: Int) -> NodeType
+```
+### internalInsert
+Insert a new node with the given key and value.
+```swift
+private func internalInsert(key: Key, value: Value?) -> NodeType
+```
+### insertCleanUp
+The clean up procedure needed to maintain the RedBlackTree balance.
+```swift
+private func insertCleanUp(var z: NodeType)
+```
+### internalRemove
+Removes a node with the given key value and returns that node. If the value does not exist, the sentinel is returned.
+```swift
+private func internalRemove(key: Key) -> NodeType
+```
+### removeCleanUp
+After a successful removal of a node, the RedBlackTree is rebalanced by this method.
+```swift
+private func removeCleanUp(var x: NodeType)
+```
+### minimum
+Finds the minimum keyed node.
+```swift
+private func minimum(var x: NodeType) -> NodeType
+```
+### transplant
+Swaps two subtrees in the tree.
+```swift
+private func transplant(u: NodeType, v: NodeType)
+```
+### leftRotate
+Rotates the nodes to satisfy the RedBlackTree balance property.
+```swift
+private func leftRotate(x: NodeType)
+```
+### rightRotate
+Rotates the nodes to satisfy the RedBlackTree balance property.
+```swift
+private func rightRotate(y: NodeType)
+```
+### internalFindByKey
+Finds a node with a given key value.
+```swift
+private func internalFindByKey(key: Key) -> NodeType
+```
+### internalSelect
+Internally searches for a node by the order statistic value.
+```swift
+private func internalSelect(x: NodeType, order: Int) -> NodeType
+```
+### internalCount
+Traverses the Tree while counting number of times a key appears.
+```swift
+private func internalCount(key: Key, node: NodeType, inout count: Int)
+```
+### isIndexValid
+Checks the validation of the index being within range of 0...n-1.
+```swift
+private func isIndexValid(index: Int) -> Bool
 ```
