@@ -1,116 +1,122 @@
-### Overview
-
-An **Entity** is a node class that represents a **person**, **place**, or **thing** -- noun, which is used in conjunction with other node classes -- [Action](https://github.com/GraphKit/swift/wiki/Action) and [Bond](https://github.com/GraphKit/swift/wiki/Bond) -- and the persistent layer [Graph](https://github.com/GraphKit/swift/wiki/Graph). Each node class serves a different purpose that expands the functionality of GraphKit when working with persisted data. 
-
-An Entity is typically the most used object as it will represent the different elements of your application and environment. For example, if you would like to make a User Entity, it is done through specifying a type in the Entity constructor. 
+### init
+		An initializer for the wrapped Model Object with a given type.
 
 ```swift
-let user: Entity = Entity(type: "User")
+public convenience init(type: String)
 ```
-
-### Properties
-
-The User Entity, which is now referenced by the the user variable is uniquely referenced internally through Graph. It is not yet persisted, as that would require a **save** call by Graph. Before we save our Entity object, let's add some properties to it. 
+### nodeClass
+		Retrieves the nodeClass for the Model Object that is wrapped internally.
 
 ```swift
-user["name"] = "Eve"
-user["age"] = 27
-
-let photo = NSBundle.mainBundle().pathForResource("profile", ofType: "jpg")!
-user["photo"] = UIImage(contentsOfFile: photo)
+public var nodeClass: String
 ```
-
-The above code demonstrates how easy it is to store any property key / value pair, which is not limited to primitive types, such as Strings and Ints, and may include Images and other types of data. To use the property values, there are two approaches: directly accessing the property key / value pairs, or extracting the properties to an external variable through the **properties** property. 
+### type
+		Retrieves the type for the Model Object that is wrapped internally.
 
 ```swift
-println(user["name"])
-
-if 21 < user["age"] as! Int {
-	// do something
-}
+public var type: String
 ```
-
-or, using the properties property: 
+### id
+		Retrieves the ID for the Model Object that is wrapped internally.
 
 ```swift
-let properties: Tree<String, AnyObject> = user.properties
-
-for value in properties {
-	println("value: \(value)")
-}
-
-if 21 < properties.find("age") as! Int {
-	// do something
-}
+public var id: String
 ```
-
-Let's persist the Entity with Graph. 
+### createdDate
+		Retrieves the date the Model Object was created.
 
 ```swift
-let graph: Graph = Graph()
-
-graph.save { (success: Bool, error: NSError?) in 
-	// do something
-}
+public var createdDate: NSDate
 ```
-
-Saved, the Entity is persisted in CoreData and may be retrieved using Graph. [Graph](https://github.com/GraphKit/swift/wiki/Graph) is a very powerful API and should be read to understand its feature set. It is beyond the scope of this section, so it will not be further discussed here. 
-
-### Groups
-
-In some cases it would be necessary to organize entities of different types into their own group, or set. For example, your application allows a user to store photos, videos, and books. Let's create some instances of these types to highlight the Group concept. 
+### properties
+		Allows for Dictionary style coding, which maps to the wrapped Model Object property values.
 
 ```swift
-let v1: Entity = Entity(type: "Video")
-let v2: Entity = Entity(type: "Video")
-let v3: Entity = Entity(type: "Video")
-
-let p1: Entity = Entity(type: "Photo")
-let p2: Entity = Entity(type: "Photo")
-let p3: Entity = Entity(type: "Photo")
-
-let b1: Entity = Entity(type: "Book")
-let b2: Entity = Entity(type: "Book")
-let b3: Entity = Entity(type: "Book")
+public subscript(name: String) -> AnyObject?
 ```
-
-Your application offers a feature where a user may place items into a Favorites group. It is possible to set a property value of *favorite*, although this is not the best design. So how do we make it better? An Entity may be added to a group and then later with Graph, it would be an easy search to get the entities that exist in that group.
+### addGroup
+		Adds a Group name to the list of Groups if it does not exist.
 
 ```swift
-v1.addGroup("Favorite")
-p2.addGroup("Favorite")
-b3.addGroup("Favorite")
-
-graph.save(nil)
+public func addGroup(name: String) -> Bool
 ```
-
-Internally the Entity nodes are now apart of the Favorite group, and when needed may be retrieved using the following code: 
+### hasGroup
+		Checks whether the Node is a part of the Group name passed or not.
 
 ```swift
-let favorites: MultiTree<String, Entity> = graph.search(EntityGroup: "Favorite")
+public func hasGroup(name: String) -> Bool
 ```
-
-Now that we have a favorites MultiTree, we can further search or use the favorites list as is. 
+### removeGroup
+		Removes a Group name from the list of Groups if it exists.
 
 ```swift
-let favoriteVideos: MultiTree<String, Entity> = favorites.search("Video")
-
-let favoritePhotos: MultiTree<String, Entity> = favorites.search("Photo")
-
-let favoriteBooks: MultiTree<String, Entity> = favorites.search("Book")
+public func removeGroup(name: String) -> Bool
 ```
-
-To remove an Entity from a Group, use the **removeGroup** method. 
+### groups
+		Retrieves the Groups the Entity is a part of.
 
 ```swift
-v1.removeGroup("Favorite")
+public var groups: OrderedSet<String>
 ```
-
-To check whether an Entity exists in a Group, use the **hasGroup** method.
+### properties
+		Retrieves the Properties the Node is a part of.
 
 ```swift
-if v1.hasGroup("Favorite") {
-	// do something
-}
+public var properties: Tree<String, AnyObject>
 ```
+### actions
+    	Retrieves a MultiTree of Action objects. Where the key
+	* is the type of Action and the value is the Action instance.
 
+```swift
+public var actions: MultiTree<String, Action>
+```
+### actionsWhenSubject
+		Retrieves a MultiTree of Action objects. Where the key
+		is the type of Action and the value is the Action instance.
+		The Actions included are those when the Entity is the subject of
+		the Action.
+
+```swift
+public var actionsWhenSubject: MultiTree<String, Action>
+```
+### actionsWhenObject
+		Retrieves a MultiTree of Action objects. Where the key
+		is the type of Action and the value is the Action instance.
+		The Actions included are those when the Entity is the object of
+		the Action.
+
+```swift
+public var actionsWhenObject: MultiTree<String, Action>
+```
+### bonds
+		Retrieves a MultiTree of Bond objects. Where the key
+		is the type of Bond and the value is the Bond instance.
+
+```swift
+public var bonds: MultiTree<String, Bond>
+```
+### bondsWhenSubject
+		Retrieves a MultiTree of Bond objects. Where the key
+		is the type of Bond and the value is the Bond instance.
+		The Bonds included are those when the Entity is the subject of
+		the Bond.
+
+```swift
+public var bondsWhenSubject: MultiTree<String, Bond>
+```
+### bondsWhenObject
+		Retrieves a MultiTree of Bond objects. Where the key
+		is the type of Bond and the value is the Bond instance.
+		The Bonds included are those when the Entity is the object of
+		the Bond.
+
+```swift
+public var bondsWhenObject: MultiTree<String, Bond>
+```
+### delete
+    	Marks the Model Object to be deleted from the Graph.
+
+```swift
+public func delete()
+```
