@@ -1,140 +1,60 @@
-### Overview
-
-A **deque**, usually pronounced "deck", is a [Queue](https://github.com/GraphKit/GraphKit/wiki/Queue) like data structure that supports insertion and deletion of items from both the front and back of the queue, also known as a **double-ended queue**. The following Deque, implementation is backed by a [List](https://github.com/GraphKit/GraphKit/wiki/List) data structure.
-
-### Generics
-
-A Deque uses generics, which allows it to store any data type.
-
+### count
+Total number of items in the Deque.
 ```swift
-Deque<T>
+public var count: Int
 ```
-
-### Creating a Deque
-
+### front
+Get the element at the front of the Deque and do not remove it.
 ```swift
-let deque: Deque<Int> = Deque<Int>()
+public var front: Element?
 ```
-
-### Insert At Front
-
-The insertAtFront method inserts new values at the front of the Deque.
-
+### back
+Get the element at the back of the Deque and do not remove it.
 ```swift
-deque.insertAtFront(1)
-deque.insertAtFront(2)
-deque.insertAtFront(3)
+public var back: Element?
 ```
-
-### Front
-
-The front property returns the value at the front of the Deque. Unlike the removeAtFront method, the front property does not remove the item from the Deque. 
-
+### isEmpty
+A boolean of whether the Deque is empty.
 ```swift
-deque.insertAtFront(88)
-deque.insertAtFront(5)
-deque.insertAtFront(3)
-
-var x: Int? = deque.front
-print(x) // output: 3
+public var isEmpty: Bool
 ```
-
-### Remove At Front
-
-The removeAtFront method returns the item at the front and removes that item from the Deque. 
-
+### description
+Conforms to the Printable Protocol.
 ```swift
-deque.insertAtFront(7)
-deque.insertAtFront(3)
-deque.insertAtFront(5)
-
-print(deque.count) // output: 3
-
-var x: Int? = deque.removeAtFront()
-var y: Int? = deque.removeAtFront()
-
-print(deque.count) // output: 1
-
-print(x) // output: 5
-print(y) // output: 3
+public var description: String
 ```
-
-### Insert At Back
-
-The insertAtBack method inserts new values at the back of the Deque.
-
+### init
+Constructor.
 ```swift
-deque.insertAtBack(1)
-deque.insertAtBack(2)
-deque.insertAtBack(3)
+public init()
 ```
-
-### Back
-
-The back property returns the value at the back of the Deque. Unlike the removeAtBack method, the back property does not remove the item from the Deque. 
-
+### generate
+Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes.
 ```swift
-deque.insertAtBack(88)
-deque.insertAtBack(5)
-deque.insertAtBack(3)
-
-var x: Int? = deque.back
-print(x) // output: 3
+public func generate() -> Generator
 ```
-
-### Remove At Back
-
-The removeAtBack method returns the item at the back and removes that item from the Deque. 
-
+### insertAtFront
+Insert a new element at the front of the Deque.
 ```swift
-deque.insertAtBack(7)
-deque.insertAtBack(3)
-deque.insertAtBack(5)
-
-print(deque.count) // output: 3
-
-var x: Int? = deque.removeAtBack()
-var y: Int? = deque.removeAtBack()
-
-print(deque.count) // output: 1
-
-print(x) // output: 5
-print(y) // output: 3
+public func insertAtFront(element: Element?)
 ```
-
-### Count
-
-The count property returns the total number of items in the Deque.
-
+### removeAtFront
+Get the element at the front of the Deque and remove it.
 ```swift
-deque.insertAtFront(3)
-deque.insertAtBack(5)
-
-print(deque.count) // output: 2
+public func removeAtFront() -> Element?
 ```
-
-### Empty
-
-The empty property is a boolean check if any items are in the Deque.
-
+### insertAtBack
+Insert a new element at the back of the Deque.
 ```swift
-deque.insertAtBack(3)
-deque.insertAtBack(5)
-
-print(deque.empty) // output: false
+public func insertAtBack(element: Element?)
 ```
-
-### Remove All
-
-The removeAll method clears the Deque of all the items it holds. 
-
+### Get the element at the back of the Deque
+and remove it.
 ```swift
-deque.insertAtFront(3)
-deque.insertAtBack(7)
-
-print(deque.count) // output: 2
-
-deque.removeAll()
-
-print(deque.count) // output: 0
+public func removeAtBack() -> Element?
+```
+### removeAll
+Remove all elements from the Deque.
+```swift
+public func removeAll()
 ```
