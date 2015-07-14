@@ -1,9 +1,4 @@
 ### init
-Initializes Action with a given ManagedAction.
-```swift
-internal init(action: ManagedAction!)
-```
-### init
 An initializer for the wrapped Model Object with a given type.
 ```swift
 public convenience init(type: String)
@@ -59,14 +54,12 @@ Allows for Dictionary style coding, which maps to the wrapped Model Object prope
 public subscript(name: String) -> AnyObject?
 ```
 ### subjects
-Retrieves a MultiTree of Entity Objects. Where the key is the type
-		of Entity, and the value is the Entity instance.
+Retrieves a MultiTree of Entity Objects. Where the key is the type of Entity, and the value is the Entity instance.
 ```swift
 public var subjects: MultiTree<String, Entity>
 ```
 ### objects
-Retrieves a MultiTree of Entity Objects. Where the key is the type
-		of Entity, and the value is the Entity instance.
+Retrieves a MultiTree of Entity Objects. Where the key is the type of Entity, and the value is the Entity instance.
 ```swift
 public var objects: MultiTree<String, Entity>
 ```
