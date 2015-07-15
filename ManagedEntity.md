@@ -78,3 +78,13 @@ Removes the Property to the propertySet for the Entity.
 ```swift
 func removePropertySetObject(value: EntityProperty)
 ```
+### addGroupSetObject
+Adds the Group to the groupSet for the Entity. 
+```swift
+func addGroupSetObject(value: EntityGroup)
+```
+### removeGroupSetObject
+Removes the Group to the groupSet for the Entity. 
+```swift
+func removeGroupSetObject(value: EntityGroup)
+```

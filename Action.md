@@ -93,3 +93,13 @@ Removes a Entity Model Object from the Object Set.
 ```swift
 public func removeObject(entity: Entity!) -> Bool
 ```
+### hasObject
+Checks if a Entity exists in the Objects Set. 
+```swift
+public func hasObject(entity: Entity!) -> Bool
+```
+### delete
+Marks the Model Object to be deleted from the Graph. 
+```swift
+public func delete()
+```

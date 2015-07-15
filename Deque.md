@@ -53,3 +53,13 @@ Insert a new element at the back of the Deque.
 ```swift
 public func insertAtBack(element: Element?)
 ```
+### Get the element at the back of the Deque
+and remove it. 
+```swift
+public func removeAtBack() -> Element?
+```
+### removeAll
+Remove all elements from the Deque. 
+```swift
+public func removeAll()
+```

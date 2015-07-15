@@ -108,3 +108,13 @@ Insert a new element after the cursor position.
 ```swift
 public func insertAfterCursor(element: Element?)
 ```
+### removeAtCursor
+Removes the element at the cursor position. 
+```swift
+public func removeAtCursor() -> Element?
+```
+### reset
+Reinitializes pointers to sentinel value. 
+```swift
+private func reset()
+```
