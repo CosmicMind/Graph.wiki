@@ -2,39 +2,48 @@
 
 ```swift
 public class Queue<Element> : Printable, SequenceType
-```### count
+```
+### count
 
 ```swift
 public var count: Int
-```### peek
+```
+### peek
 
 ```swift
 public var peek: Element?
-```### isEmpty
+```
+### isEmpty
 
 ```swift
 public var isEmpty: Bool
-```### description
+```
+### description
 
 ```swift
 public var description: String
-```### init
+```
+### init
 
 ```swift
 public init()
-```### generate
+```
+### generate
 
 ```swift
 public func generate() -> Generator
-```### enqueue
+```
+### enqueue
 
 ```swift
 public func enqueue(element: Element?)
-```### dequeue
+```
+### dequeue
 
 ```swift
 public func dequeue() -> Element?
-```### removeAll
+```
+### removeAll
 
 ```swift
 public func removeAll()

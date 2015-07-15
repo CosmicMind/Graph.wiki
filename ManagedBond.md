@@ -2,39 +2,48 @@
 
 ```swift
 convenience internal init(type: String!)
-```### properties
+```
+### properties
 
 ```swift
 internal subscript(name: String) -> AnyObject?
-```### addGroup
+```
+### addGroup
 
 ```swift
 internal func addGroup(name: String!) -> Bool
-```### hasGroup
+```
+### hasGroup
 
 ```swift
 internal func hasGroup(name: String!) -> Bool
-```### removeGroup
+```
+### removeGroup
 
 ```swift
 internal func removeGroup(name: String!) -> Bool
-```### delete
+```
+### delete
 
 ```swift
 internal func delete()
-```### addPropertySetObject
+```
+### addPropertySetObject
 
 ```swift
 func addPropertySetObject(value: BondProperty)
-```### removePropertySetObject
+```
+### removePropertySetObject
 
 ```swift
 func removePropertySetObject(value: BondProperty)
-```### addGroupSetObject
+```
+### addGroupSetObject
 
 ```swift
 func addGroupSetObject(value: BondGroup)
-```### removeGroupSetObject
+```
+### removeGroupSetObject
 
 ```swift
 func removeGroupSetObject(value: BondGroup)

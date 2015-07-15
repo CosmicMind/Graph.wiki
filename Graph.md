@@ -2,159 +2,198 @@
 
 ```swift
 private struct GraphPersistentStoreCoordinator
-```### init
+```
+### init
 
 ```swift
 override public init()
-```### deinit
+```
+### deinit
 
 ```swift
 deinit
-```### save
+```
+### save
 
 ```swift
 public func save()
-```### save
+```
+### save
 
 ```swift
 public func save(completion: ((success: Bool, error: NSError?) -> ())?)
-```### watch(Entity)
+```
+### watch(Entity)
 
 ```swift
 public func watch(Entity type: String!)
-```### watch(EntityGroup)
+```
+### watch(EntityGroup)
 
 ```swift
 public func watch(EntityGroup name: String!)
-```### watch(EntityProperty)
+```
+### watch(EntityProperty)
 
 ```swift
 public func watch(EntityProperty name: String!)
-```### watch(Action)
+```
+### watch(Action)
 
 ```swift
 public func watch(Action type: String!)
-```### watch(ActionGroup)
+```
+### watch(ActionGroup)
 
 ```swift
 public func watch(ActionGroup name: String!)
-```### watch(ActionProperty)
+```
+### watch(ActionProperty)
 
 ```swift
 public func watch(ActionProperty name: String!)
-```### watch(Bond)
+```
+### watch(Bond)
 
 ```swift
 public func watch(Bond type: String!)
-```### watch(BondGroup)
+```
+### watch(BondGroup)
 
 ```swift
 public func watch(BondGroup name: String!)
-```### watch(BondProperty)
+```
+### watch(BondProperty)
 
 ```swift
 public func watch(BondProperty name: String!)
-```### search(Entity)
+```
+### search(Entity)
 
 ```swift
 public func search(Entity type: String) -> Tree<String, Entity>
-```### search(EntityGroup)
+```
+### search(EntityGroup)
 
 ```swift
 public func search(EntityGroup name: String) -> MultiTree<String, Entity>
-```### search(EntityGroupMap)
+```
+### search(EntityGroupMap)
 
 ```swift
 public func search(EntityGroupMap name: String) -> Tree<String, MultiTree<String, Entity>>
-```### search(EntityProperty)
+```
+### search(EntityProperty)
 
 ```swift
 public func search(EntityProperty name: String) -> MultiTree<String, Entity>
-```### search(EntityProperty)
+```
+### search(EntityProperty)
 
 ```swift
 public func search(EntityProperty name: String, value: String) -> MultiTree<String, Entity>
-```### search(EntityProperty)
+```
+### search(EntityProperty)
 
 ```swift
 public func search(EntityProperty name: String, value: Int) -> MultiTree<String, Entity>
-```### search(Action)
+```
+### search(Action)
 
 ```swift
 public func search(Action type: String) -> Tree<String, Action>
-```### search(ActionGroup)
+```
+### search(ActionGroup)
 
 ```swift
 public func search(ActionGroup name: String) -> MultiTree<String, Action>
-```### search(ActionGroupMap)
+```
+### search(ActionGroupMap)
 
 ```swift
 public func search(ActionGroupMap name: String) -> Tree<String, MultiTree<String, Action>>
-```### search(ActionProperty)
+```
+### search(ActionProperty)
 
 ```swift
 public func search(ActionProperty name: String) -> MultiTree<String, Action>
-```### search(ActionProperty)
+```
+### search(ActionProperty)
 
 ```swift
 public func search(ActionProperty name: String, value: String) -> MultiTree<String, Action>
-```### search(ActionProperty)
+```
+### search(ActionProperty)
 
 ```swift
 public func search(ActionProperty name: String, value: Int) -> MultiTree<String, Action>
-```### search(Bond)
+```
+### search(Bond)
 
 ```swift
 public func search(Bond type: String) -> Tree<String, Bond>
-```### search(BondGroup)
+```
+### search(BondGroup)
 
 ```swift
 public func search(BondGroup name: String) -> MultiTree<String, Bond>
-```### search(BondGroupMap)
+```
+### search(BondGroupMap)
 
 ```swift
 public func search(BondGroupMap name: String) -> Tree<String, MultiTree<String, Bond>>
-```### search(BondProperty)
+```
+### search(BondProperty)
 
 ```swift
 public func search(BondProperty name: String) -> MultiTree<String, Bond>
-```### search(BondProperty)
+```
+### search(BondProperty)
 
 ```swift
 public func search(BondProperty name: String, value: String) -> MultiTree<String, Bond>
-```### search(BondProperty)
+```
+### search(BondProperty)
 
 ```swift
 public func search(BondProperty name: String, value: Int) -> MultiTree<String, Bond>
-```### managedObjectContextDidSave
+```
+### managedObjectContextDidSave
 
 ```swift
 public func managedObjectContextDidSave(notification: NSNotification)
-```### worker
+```
+### worker
 
 ```swift
 internal var worker: NSManagedObjectContext?
-```### prepareForObservation
+```
+### prepareForObservation
 
 ```swift
 private func prepareForObservation()
-```### addPredicateToContextWatcher
+```
+### addPredicateToContextWatcher
 
 ```swift
 private func addPredicateToContextWatcher(entityDescription: NSEntityDescription!, predicate: NSPredicate!)
-```### ensureWatching
+```
+### ensureWatching
 
 ```swift
 private func ensureWatching(key: String!, index: String!) -> Bool
-```### addWatcher
+```
+### addWatcher
 
 ```swift
 internal func addWatcher(key: String!, value: String!, index: String!, entityDescriptionName: String!, managedObjectClassName: String!)
-```### search
+```
+### search
 
 ```swift
 private func search(entityDescriptorName: NSString!, predicate: NSPredicate!) -> Array<AnyObject>!
-```### search
+```
+### search
 
 ```swift
 private func search(entityDescriptorName: NSString!, predicate: NSPredicate!, sort: Array<NSSortDescriptor>?) -> Array<AnyObject>!

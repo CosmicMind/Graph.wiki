@@ -2,59 +2,73 @@
 
 ```swift
 internal init(bond: ManagedBond!)
-```### init
+```
+### init
 
 ```swift
 public convenience init(type: String)
-```### nodeClass
+```
+### nodeClass
 
 ```swift
 public var nodeClass: String
-```### type
+```
+### type
 
 ```swift
 public var type: String
-```### id
+```
+### id
 
 ```swift
 public var id: String
-```### createdDate
+```
+### createdDate
 
 ```swift
 public var createdDate: NSDate
-```### groups
+```
+### groups
 
 ```swift
 public var groups: OrderedSet<String>
-```### addGroup
+```
+### addGroup
 
 ```swift
 public func addGroup(name: String) -> Bool
-```### hasGroup
+```
+### hasGroup
 
 ```swift
 public func hasGroup(name: String) -> Bool
-```### removeGroup
+```
+### removeGroup
 
 ```swift
 public func removeGroup(name: String) -> Bool
-```### properties
+```
+### properties
 
 ```swift
 public subscript(name: String) -> AnyObject?
-```### properties
+```
+### properties
 
 ```swift
 public var properties: Tree<String, AnyObject>
-```### subject
+```
+### subject
 
 ```swift
 public var subject: Entity?
-```### object
+```
+### object
 
 ```swift
 public var object: Entity?
-```### delete
+```
+### delete
 
 ```swift
 public func delete()

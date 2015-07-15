@@ -2,23 +2,28 @@
 
 ```swift
 public class Tree<Key : Comparable, Value> : RedBlackTree<Key, Value>
-```### description
+```
+### description
 
 ```swift
 public override var description: String
-```### init
+```
+### init
 
 ```swift
 public override init()
-```### search
+```
+### search
 
 ```swift
 public func search(keys: Key...) -> TreeType
-```### search
+```
+### search
 
 ```swift
 public func search(array: Array<Key>) -> TreeType
-```### subtree
+```
+### subtree
 
 ```swift
 internal func subtree(key: Key, node: NodeType, inout tree: TreeType)

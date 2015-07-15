@@ -2,11 +2,13 @@
 
 ```swift
 internal class ListNode<Element> : Printable
-```### description
+```
+### description
 
 ```swift
 internal var description: String
-```### init
+```
+### init
 
 ```swift
 internal init(next: NodeType?, previous: NodeType?, element: Element?)

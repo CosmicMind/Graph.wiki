@@ -2,83 +2,103 @@
 
 ```swift
 internal init(action: ManagedAction!)
-```### init
+```
+### init
 
 ```swift
 public convenience init(type: String)
-```### nodeClass
+```
+### nodeClass
 
 ```swift
 public var nodeClass: String
-```### type
+```
+### type
 
 ```swift
 public var type: String
-```### id
+```
+### id
 
 ```swift
 public var id: String
-```### createdDate
+```
+### createdDate
 
 ```swift
 public var createdDate: NSDate
-```### groups
+```
+### groups
 
 ```swift
 public var groups: OrderedSet<String>
-```### addGroup
+```
+### addGroup
 
 ```swift
 public func addGroup(name: String) -> Bool
-```### hasGroup
+```
+### hasGroup
 
 ```swift
 public func hasGroup(name: String) -> Bool
-```### removeGroup
+```
+### removeGroup
 
 ```swift
 public func removeGroup(name: String) -> Bool
-```### properties
+```
+### properties
 
 ```swift
 public var properties: Tree<String, AnyObject>
-```### properties
+```
+### properties
 
 ```swift
 public subscript(name: String) -> AnyObject?
-```### subjects
+```
+### subjects
 
 ```swift
 public var subjects: MultiTree<String, Entity>
-```### objects
+```
+### objects
 
 ```swift
 public var objects: MultiTree<String, Entity>
-```### addSubject
+```
+### addSubject
 
 ```swift
 public func addSubject(entity: Entity!) -> Bool
-```### removeSubject
+```
+### removeSubject
 
 ```swift
 public func removeSubject(entity: Entity!) -> Bool
-```### hasSubject
+```
+### hasSubject
 
 ```swift
 public func hasSubject(entity: Entity!) -> Bool
-```### addObject
+```
+### addObject
 
 ```swift
 public func addObject(entity: Entity!) -> Bool
-```### removeObject
+```
+### removeObject
 
 ```swift
 public func removeObject(entity: Entity!) -> Bool
-```### hasObject
+```
+### hasObject
 
 ```swift
 public func hasObject(entity: Entity!) -> Bool
-```### delete
+```
+### delete
 
 ```swift
 public func delete()

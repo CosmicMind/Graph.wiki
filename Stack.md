@@ -2,39 +2,48 @@
 
 ```swift
 public class Stack<Element> : Printable, SequenceType
-```### count
+```
+### count
 
 ```swift
 public var count: Int
-```### top
+```
+### top
 
 ```swift
 public var top: Element?
-```### isEmpty
+```
+### isEmpty
 
 ```swift
 public var isEmpty: Bool
-```### description
+```
+### description
 
 ```swift
 public var description: String
-```### init
+```
+### init
 
 ```swift
 public init()
-```### generate
+```
+### generate
 
 ```swift
 public func generate() -> Generator
-```### push
+```
+### push
 
 ```swift
 public func push(element: Element?)
-```### pop
+```
+### pop
 
 ```swift
 public func pop() -> Element?
-```### removeAll
+```
+### removeAll
 
 ```swift
 public func removeAll()

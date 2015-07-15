@@ -2,7 +2,8 @@
 
 ```swift
 extension Sort
-```### An implementation of the popular Insertion Sort algorithm.
+```
+### An implementation of the popular Insertion Sort algorithm.
 
 ```swift
 static public func insertion<Element : Comparable>(inout elements: Array<Element>)

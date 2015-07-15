@@ -2,51 +2,63 @@
 
 ```swift
 public class Deque<Element> : Printable, SequenceType
-```### count
+```
+### count
 
 ```swift
 public var count: Int
-```### front
+```
+### front
 
 ```swift
 public var front: Element?
-```### back
+```
+### back
 
 ```swift
 public var back: Element?
-```### isEmpty
+```
+### isEmpty
 
 ```swift
 public var isEmpty: Bool
-```### description
+```
+### description
 
 ```swift
 public var description: String
-```### init
+```
+### init
 
 ```swift
 public init()
-```### generate
+```
+### generate
 
 ```swift
 public func generate() -> Generator
-```### insertAtFront
+```
+### insertAtFront
 
 ```swift
 public func insertAtFront(element: Element?)
-```### removeAtFront
+```
+### removeAtFront
 
 ```swift
 public func removeAtFront() -> Element?
-```### insertAtBack
+```
+### insertAtBack
 
 ```swift
 public func insertAtBack(element: Element?)
-```### Get the element at the back of the Deque
+```
+### Get the element at the back of the Deque
 
 ```swift
 public func removeAtBack() -> Element?
-```### removeAll
+```
+### removeAll
 
 ```swift
 public func removeAll()

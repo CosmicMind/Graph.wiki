@@ -2,131 +2,163 @@
 
 ```swift
 public class RedBlackTree<Key : Comparable, Value> : Probability<Key>, CollectionType, Printable
-```### internalDescription
+```
+### internalDescription
 
 ```swift
 internal var internalDescription: String
-```### description
+```
+### description
 
 ```swift
 public var description: String
-```### first
+```
+### first
 
 ```swift
 public var first: Value?
-```### last
+```
+### last
 
 ```swift
 public var last: Value?
-```### isEmpty
+```
+### isEmpty
 
 ```swift
 public var isEmpty: Bool
-```### startIndex
+```
+### startIndex
 
 ```swift
 public var startIndex: Int
-```### endIndex
+```
+### endIndex
 
 ```swift
 public var endIndex: Int
-```### init
+```
+### init
 
 ```swift
 public override init()
-```### init
+```
+### init
 
 ```swift
 public init(unique: Bool)
-```### generate
+```
+### generate
 
 ```swift
 public func generate() -> Generator
-```### countOf
+```
+### countOf
 
 ```swift
 public override func countOf(keys: Key...) -> Int
-```### countOf
+```
+### countOf
 
 ```swift
 public override func countOf(keys: Array<Key>) -> Int
-```### insert
+```
+### insert
 
 ```swift
 public func insert(key: Key, value: Value?) -> Bool
-```### remove
+```
+### remove
 
 ```swift
 public func remove(key: Key) -> Bool
-```### removeAll
+```
+### removeAll
 
 ```swift
 public func removeAll()
-```### update
+```
+### update
 
 ```swift
 public func update(key: Key, value: Value?) -> Bool
-```### find
+```
+### find
 
 ```swift
 public func find(key: Key) -> Value?
-```### operator [0...count - 1]
+```
+### operator [0...count - 1]
 
 ```swift
 public subscript(index: Int) -> Element
-```### operator ["key 1"..."key 2"]
+```
+### operator ["key 1"..."key 2"]
 
 ```swift
 public subscript(name: String) -> Value?
-```### select
+```
+### select
 
 ```swift
 internal func select(x: NodeType, order: Int) -> NodeType
-```### internalInsert
+```
+### internalInsert
 
 ```swift
 private func internalInsert(key: Key, value: Value?) -> NodeType
-```### insertCleanUp
+```
+### insertCleanUp
 
 ```swift
 private func insertCleanUp(var z: NodeType)
-```### internalRemove
+```
+### internalRemove
 
 ```swift
 private func internalRemove(key: Key) -> NodeType
-```### removeCleanUp
+```
+### removeCleanUp
 
 ```swift
 private func removeCleanUp(var x: NodeType)
-```### minimum
+```
+### minimum
 
 ```swift
 private func minimum(var x: NodeType) -> NodeType
-```### transplant
+```
+### transplant
 
 ```swift
 private func transplant(u: NodeType, v: NodeType)
-```### leftRotate
+```
+### leftRotate
 
 ```swift
 private func leftRotate(x: NodeType)
-```### rightRotate
+```
+### rightRotate
 
 ```swift
 private func rightRotate(y: NodeType)
-```### internalFindByKey
+```
+### internalFindByKey
 
 ```swift
 private func internalFindByKey(key: Key) -> NodeType
-```### internalSelect
+```
+### internalSelect
 
 ```swift
 private func internalSelect(x: NodeType, order: Int) -> NodeType
-```### internalCount
+```
+### internalCount
 
 ```swift
 private func internalCount(key: Key, node: NodeType, inout count: Int)
-```### isIndexValid
+```
+### isIndexValid
 
 ```swift
 private func isIndexValid(index: Int) -> Bool

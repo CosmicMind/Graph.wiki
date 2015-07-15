@@ -2,71 +2,88 @@
 
 ```swift
 convenience internal init(type: String!)
-```### properties
+```
+### properties
 
 ```swift
 internal subscript(name: String) -> AnyObject?
-```### addGroup
+```
+### addGroup
 
 ```swift
 internal func addGroup(name: String!) -> Bool
-```### hasGroup
+```
+### hasGroup
 
 ```swift
 internal func hasGroup(name: String!) -> Bool
-```### removeGroup
+```
+### removeGroup
 
 ```swift
 internal func removeGroup(name: String!) -> Bool
-```### delete
+```
+### delete
 
 ```swift
 internal func delete()
-```### addActionSubjectSetObject
+```
+### addActionSubjectSetObject
 
 ```swift
 func addActionSubjectSetObject(value: ManagedAction)
-```### removeActionSubjectSetObject
+```
+### removeActionSubjectSetObject
 
 ```swift
 func removeActionSubjectSetObject(value: ManagedAction)
-```### addActionObjectSetObject
+```
+### addActionObjectSetObject
 
 ```swift
 func addActionObjectSetObject(value: ManagedAction)
-```### removeActionObjectSetObject
+```
+### removeActionObjectSetObject
 
 ```swift
 func removeActionObjectSetObject(value: ManagedAction)
-```### addBondSubjectSetObject
+```
+### addBondSubjectSetObject
 
 ```swift
 func addBondSubjectSetObject(value: ManagedBond)
-```### removeBondSubjectSetObject
+```
+### removeBondSubjectSetObject
 
 ```swift
 func removeBondSubjectSetObject(value: ManagedBond)
-```### addBondObjectSetObject
+```
+### addBondObjectSetObject
 
 ```swift
 func addBondObjectSetObject(value: ManagedBond)
-```### removeBondObjectSetObject
+```
+### removeBondObjectSetObject
 
 ```swift
 func removeBondObjectSetObject(value: ManagedBond)
-```### addPropertySetObject
+```
+### addPropertySetObject
 
 ```swift
 func addPropertySetObject(value: EntityProperty)
-```### removePropertySetObject
+```
+### removePropertySetObject
 
 ```swift
 func removePropertySetObject(value: EntityProperty)
-```### addGroupSetObject
+```
+### addGroupSetObject
 
 ```swift
 func addGroupSetObject(value: EntityGroup)
-```### removeGroupSetObject
+```
+### removeGroupSetObject
 
 ```swift
 func removeGroupSetObject(value: EntityGroup)

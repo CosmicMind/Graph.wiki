@@ -2,7 +2,8 @@
 
 ```swift
 convenience init(name: String!, value: AnyObject!)
-```### delete
+```
+### delete
 
 ```swift
 internal func delete()

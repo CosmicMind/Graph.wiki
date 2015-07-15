@@ -2,147 +2,183 @@
 
 ```swift
 public class OrderedSet<Element : Comparable> : Probability<Element>, CollectionType, Comparable, Equatable, Printable
-```### description
+```
+### description
 
 ```swift
 public var description: String
-```### first
+```
+### first
 
 ```swift
 public var first: Element?
-```### last
+```
+### last
 
 ```swift
 public var last: Element?
-```### isEmpty
+```
+### isEmpty
 
 ```swift
 public var isEmpty: Bool
-```### startIndex
+```
+### startIndex
 
 ```swift
 public var startIndex: Int
-```### endIndex
+```
+### endIndex
 
 ```swift
 public var endIndex: Int
-```### init
+```
+### init
 
 ```swift
 public override init()
-```### init
+```
+### init
 
 ```swift
 public convenience init(members: Element...)
-```### init
+```
+### init
 
 ```swift
 public convenience init(members: Array<Element>)
-```### generate
+```
+### generate
 
 ```swift
 public func generate() -> Generator
-```### operator [0...count - 1]
+```
+### operator [0...count - 1]
 
 ```swift
 public subscript(index: Int) -> Element
-```### countOf
+```
+### countOf
 
 ```swift
 public override func countOf(members: Element...) -> Int
-```### countOf
+```
+### countOf
 
 ```swift
 public override func countOf(members: Array<Element>) -> Int
-```### insert
+```
+### insert
 
 ```swift
 public func insert(members: Element...)
-```### insert
+```
+### insert
 
 ```swift
 public func insert(members: Array<Element>)
-```### remove
+```
+### remove
 
 ```swift
 public func remove(members: Element...)
-```### remove
+```
+### remove
 
 ```swift
 public func remove(members: Array<Element>)
-```### removeAll
+```
+### removeAll
 
 ```swift
 public func removeAll()
-```### isDisjointWith
+```
+### isDisjointWith
 
 ```swift
 public func isDisjointWith(sets: SetType...) -> Bool
-```### isDisjointWith
+```
+### isDisjointWith
 
 ```swift
 public func isDisjointWith(sets: Array<SetType>) -> Bool
-```### subtract
+```
+### subtract
 
 ```swift
 public func subtract(sets: SetType...) -> SetType
-```### subtract
+```
+### subtract
 
 ```swift
 public func subtract(sets: Array<SetType>) -> SetType
-```### subtractInPlace
+```
+### subtractInPlace
 
 ```swift
 public func subtractInPlace(sets: SetType...)
-```### subtractInPlace
+```
+### subtractInPlace
 
 ```swift
 public func subtractInPlace(sets: Array<SetType>)
-```### intersect
+```
+### intersect
 
 ```swift
 public func intersect(sets: SetType...) -> SetType
-```### intersect
+```
+### intersect
 
 ```swift
 public func intersect(sets: Array<SetType>) -> SetType
-```### intersectInPlace
+```
+### intersectInPlace
 
 ```swift
 public func intersectInPlace(sets: SetType...)
-```### intersectInPlace
+```
+### intersectInPlace
 
 ```swift
 public func intersectInPlace(sets: Array<SetType>)
-```### union
+```
+### union
 
 ```swift
 public func union(sets: SetType...) -> SetType
-```### union
+```
+### union
 
 ```swift
 public func union(sets: Array<SetType>) -> SetType
-```### unionInPlace
+```
+### unionInPlace
 
 ```swift
 public func unionInPlace(sets: SetType...)
-```### unionInPlace
+```
+### unionInPlace
 
 ```swift
 public func unionInPlace(sets: Array<SetType>)
-```### isSubsetOf
+```
+### isSubsetOf
 
 ```swift
 public func isSubsetOf(set: SetType) -> Bool
-```### isSupersetOf
+```
+### isSupersetOf
 
 ```swift
 public func isSupersetOf(set: SetType) -> Bool
-```### isStrictSubsetOf
+```
+### isStrictSubsetOf
 
 ```swift
 public func isStrictSubsetOf(set: SetType) -> Bool
-```### isStrictSupersetOf
+```
+### isStrictSupersetOf
 
 ```swift
 public func isStrictSupersetOf(set: SetType) -> Bool

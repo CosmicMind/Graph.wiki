@@ -2,95 +2,118 @@
 
 ```swift
 public class List<Element> : Printable, SequenceType
-```### internalDescription
+```
+### internalDescription
 
 ```swift
 internal var internalDescription: String
-```### description
+```
+### description
 
 ```swift
 public var description: String
-```### front
+```
+### front
 
 ```swift
 public var front: Element?
-```### back
+```
+### back
 
 ```swift
 public var back: Element?
-```### cursor
+```
+### cursor
 
 ```swift
 public var cursor: Element?
-```### next
+```
+### next
 
 ```swift
 public var next: Element?
-```### previous
+```
+### previous
 
 ```swift
 public var previous: Element?
-```### isEmpty
+```
+### isEmpty
 
 ```swift
 public var isEmpty: Bool
-```### cursorAtBack
+```
+### cursorAtBack
 
 ```swift
 public var cursorAtBack: Bool
-```### cursorAtFront
+```
+### cursorAtFront
 
 ```swift
 public var cursorAtFront: Bool
-```### init
+```
+### init
 
 ```swift
 public init()
-```### generate
+```
+### generate
 
 ```swift
 public func generate() -> Generator
-```### removeAll
+```
+### removeAll
 
 ```swift
 public func removeAll()
-```### insertAtFront
+```
+### insertAtFront
 
 ```swift
 public func insertAtFront(element: Element?)
-```### removeAtFront
+```
+### removeAtFront
 
 ```swift
 public func removeAtFront() -> Element?
-```### insertAtBack
+```
+### insertAtBack
 
 ```swift
 public func insertAtBack(element: Element?)
-```### removeAtBack
+```
+### removeAtBack
 
 ```swift
 public func removeAtBack() -> Element?
-```### cursorToFront
+```
+### cursorToFront
 
 ```swift
 public func cursorToFront()
-```### cursorToBack
+```
+### cursorToBack
 
 ```swift
 public func cursorToBack()
-```### insertBeforeCursor
+```
+### insertBeforeCursor
 
 ```swift
 public func insertBeforeCursor(element: Element?)
-```### insertAfterCursor
+```
+### insertAfterCursor
 
 ```swift
 public func insertAfterCursor(element: Element?)
-```### removeAtCursor
+```
+### removeAtCursor
 
 ```swift
 public func removeAtCursor() -> Element?
-```### reset
+```
+### reset
 
 ```swift
 private func reset()

@@ -2,15 +2,18 @@
 
 ```swift
 internal class RedBlackNode<Key : Comparable, Value> : Comparable, Equatable, Printable
-```### description
+```
+### description
 
 ```swift
 internal var description: String
-```### init
+```
+### init
 
 ```swift
 internal init()
-```### init
+```
+### init
 
 ```swift
 internal init(parent: NodeType, sentinel: NodeType, key: Key, value: Value?)
