@@ -158,8 +158,3 @@ Traverses the Tree while counting number of times a key appears.
 ```swift
 private func internalCount(key: Key, node: NodeType, inout count: Int)
 ```
-### isIndexValid
-Checks the validation of the index being within range of 0...n-1. 
-```swift
-private func isIndexValid(index: Int) -> Bool
-```

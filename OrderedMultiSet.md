@@ -178,8 +178,3 @@ Returns true if the set is a subset of a finite sequence as a Set but not equal.
 ```swift
 public func isStrictSubsetOf(set: SetType) -> Bool
 ```
-### isStrictSupersetOf
-Returns true if the set is a superset of a finite sequence as a Set but not equal. 
-```swift
-public func isStrictSupersetOf(set: SetType) -> Bool
-```

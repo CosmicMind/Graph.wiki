@@ -63,8 +63,3 @@ Adds the Group to the groupSet for the Action.
 ```swift
 func addGroupSetObject(value: ActionGroup)
 ```
-### removeGroupSetObject
-Removes the Group to the groupSet for the Action. 
-```swift
-func removeGroupSetObject(value: ActionGroup)
-```

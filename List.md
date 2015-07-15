@@ -113,8 +113,3 @@ Removes the element at the cursor position.
 ```swift
 public func removeAtCursor() -> Element?
 ```
-### reset
-Reinitializes pointers to sentinel value. 
-```swift
-private func reset()
-```

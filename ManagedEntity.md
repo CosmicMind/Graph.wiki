@@ -83,8 +83,3 @@ Adds the Group to the groupSet for the Entity.
 ```swift
 func addGroupSetObject(value: EntityGroup)
 ```
-### removeGroupSetObject
-Removes the Group to the groupSet for the Entity. 
-```swift
-func removeGroupSetObject(value: EntityGroup)
-```

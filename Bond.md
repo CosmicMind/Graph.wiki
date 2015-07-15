@@ -68,8 +68,3 @@ Retrieves an Entity Object.
 ```swift
 public var object: Entity?
 ```
-### delete
-Marks the Model Object to be deleted from the Graph. 
-```swift
-public func delete()
-```

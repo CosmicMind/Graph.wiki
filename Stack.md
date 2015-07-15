@@ -43,8 +43,3 @@ Get the latest element at the top of the Stack and remove it from the Stack.
 ```swift
 public func pop() -> Element?
 ```
-### removeAll
-Remove all elements from the Stack. 
-```swift
-public func removeAll()
-```

@@ -23,8 +23,3 @@ Accepts an array of keys and returns a subset Tree with the indicated values if 
 ```swift
 public func search(array: Array<Key>) -> TreeType
 ```
-### subtree
-Traverses the Tree and looking for a key value. This is used for internal search. 
-```swift
-internal func subtree(key: Key, node: NodeType, inout tree: TreeType)
-```

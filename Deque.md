@@ -58,8 +58,3 @@ and remove it.
 ```swift
 public func removeAtBack() -> Element?
 ```
-### removeAll
-Remove all elements from the Deque. 
-```swift
-public func removeAll()
-```

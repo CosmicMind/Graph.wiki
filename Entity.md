@@ -88,8 +88,3 @@ Retrieves a MultiTree of Bond objects. Where the key is the type of Bond and the
 ```swift
 public var bondsWhenObject: MultiTree<String, Bond>
 ```
-### delete
-Marks the Model Object to be deleted from the Graph. 
-```swift
-public func delete()
-```

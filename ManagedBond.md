@@ -43,8 +43,3 @@ Adds the Group to the groupSet for the Bond.
 ```swift
 func addGroupSetObject(value: BondGroup)
 ```
-### removeGroupSetObject
-Removes the Group to the groupSet for the Bond. 
-```swift
-func removeGroupSetObject(value: BondGroup)
-```

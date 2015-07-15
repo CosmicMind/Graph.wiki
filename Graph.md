@@ -188,8 +188,3 @@ Executes a search through CoreData.
 ```swift
 private func search(entityDescriptorName: NSString!, predicate: NSPredicate!) -> Array<AnyObject>!
 ```
-### search
-Executes a search through CoreData. 
-```swift
-private func search(entityDescriptorName: NSString!, predicate: NSPredicate!, sort: Array<NSSortDescriptor>?) -> Array<AnyObject>!
-```
