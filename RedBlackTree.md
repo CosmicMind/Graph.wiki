@@ -1,8 +1,3 @@
-### * Copyright (C) 2015 GraphKit, Inc. <http://graphkit.io> and other GraphKit contributors.
-* * This program is free software: you can redistribute it and/or modify * it under the terms of the GNU Affero General Public License as published * by the Free Software Foundation, either version 3 of the License, or * (at your option) any later version. * * This program is distributed in the hope that it will be useful, * but WITHOUT ANY WARRANTY; without even the implied warranty of * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the * GNU Affero General Public License for more details. * * You should have received a copy of the GNU Affero General Public License * along with this program located at the root of the software package * in a file called LICENSE.  If not, see <http://www.gnu.org/licenses/>.  
-```swift
-public class RedBlackTree<Key : Comparable, Value> : Probability<Key>, CollectionType, Printable
-```
 ### internalDescription
 Returns a String with only the node data for all nodes in the Tree. 
 ```swift
@@ -157,4 +152,9 @@ private func internalSelect(x: NodeType, order: Int) -> NodeType
 Traverses the Tree while counting number of times a key appears. 
 ```swift
 private func internalCount(key: Key, node: NodeType, inout count: Int)
+```
+### isIndexValid
+Checks the validation of the index being within range of 0...n-1. 
+```swift
+private func isIndexValid(index: Int) -> Bool
 ```

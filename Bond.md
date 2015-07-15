@@ -1,9 +1,4 @@
 ### init
-Initializes Bond with a given ManagedBond. 
-```swift
-internal init(bond: ManagedBond!)
-```
-### init
 An initializer for the wrapped Model Object with a given type. 
 ```swift
 public convenience init(type: String)
@@ -67,4 +62,9 @@ public var subject: Entity?
 Retrieves an Entity Object. 
 ```swift
 public var object: Entity?
+```
+### delete
+Marks the Model Object to be deleted from the Graph. 
+```swift
+public func delete()
 ```

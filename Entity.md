@@ -1,9 +1,4 @@
 ### init
-Initializes Entity with a given ManagedEntity. 
-```swift
-internal init(entity: ManagedEntity!)
-```
-### init
 An initializer for the wrapped Model Object with a given type. 
 ```swift
 public convenience init(type: String)
@@ -87,4 +82,9 @@ public var bondsWhenSubject: MultiTree<String, Bond>
 Retrieves a MultiTree of Bond objects. Where the key is the type of Bond and the value is the Bond instance. The Bonds included are those when the Entity is the object of the Bond. 
 ```swift
 public var bondsWhenObject: MultiTree<String, Bond>
+```
+### delete
+Marks the Model Object to be deleted from the Graph. 
+```swift
+public func delete()
 ```

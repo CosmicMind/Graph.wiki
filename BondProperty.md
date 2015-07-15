@@ -1,5 +1,5 @@
-### init
-Initializer for the Model Object. 
+### delete
+Deletes the Object Model. 
 ```swift
-convenience init(name: String!, value: AnyObject!)
+internal func delete()
 ```

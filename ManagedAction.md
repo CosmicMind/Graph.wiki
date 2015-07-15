@@ -1,8 +1,3 @@
-### init
-Initializes the Model Object with e a given type. 
-```swift
-convenience internal init(type: String!)
-```
 ### properties
 Allows for Dictionary style coding, which maps to the internal properties Dictionary. 
 ```swift
@@ -62,4 +57,9 @@ func removePropertySetObject(value: ActionProperty)
 Adds the Group to the groupSet for the Action. 
 ```swift
 func addGroupSetObject(value: ActionGroup)
+```
+### removeGroupSetObject
+Removes the Group to the groupSet for the Action. 
+```swift
+func removeGroupSetObject(value: ActionGroup)
 ```

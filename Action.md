@@ -1,9 +1,4 @@
 ### init
-Initializes Action with a given ManagedAction. 
-```swift
-internal init(action: ManagedAction!)
-```
-### init
 An initializer for the wrapped Model Object with a given type. 
 ```swift
 public convenience init(type: String)
@@ -97,4 +92,9 @@ public func removeObject(entity: Entity!) -> Bool
 Checks if a Entity exists in the Objects Set. 
 ```swift
 public func hasObject(entity: Entity!) -> Bool
+```
+### delete
+Marks the Model Object to be deleted from the Graph. 
+```swift
+public func delete()
 ```

@@ -1,8 +1,3 @@
-### init
-Initializer for the Object. 
-```swift
-override public init()
-```
 ### deinit
 Deinitializes the Object, mainly removing itself as an observer for NSNotifications. 
 ```swift
@@ -187,4 +182,9 @@ internal func addWatcher(key: String!, value: String!, index: String!, entityDes
 Executes a search through CoreData. 
 ```swift
 private func search(entityDescriptorName: NSString!, predicate: NSPredicate!) -> Array<AnyObject>!
+```
+### search
+Executes a search through CoreData. 
+```swift
+private func search(entityDescriptorName: NSString!, predicate: NSPredicate!, sort: Array<NSSortDescriptor>?) -> Array<AnyObject>!
 ```
