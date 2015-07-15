@@ -3,8 +3,3 @@
 ```swift
 internal protocol ProbabilityType
 ```
-### Probability
- 
-```swift
-public class Probability<Element : Comparable> : ProbabilityType
-```

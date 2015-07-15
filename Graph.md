@@ -1,8 +1,3 @@
-### Manages Nodes in the persistent layer, as well as, offers watchers to monitor
-changes in the persistent layer.  
-```swift
-private struct GraphPersistentStoreCoordinator
-```
 ### init
 Initializer for the Object. 
 ```swift

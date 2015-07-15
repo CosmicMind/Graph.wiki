@@ -1,5 +1,5 @@
-### The following is a RedBlackTree implementation with an Order Statistic.
-The power of the Order Statistic allows the RedBlackTree to reliably operate in log(n) time, while maintaining order of the nodes as if in a sorted Array. Also, it is possible to specifiy a unique keyed tree or non-unique keyed tree.  
+### * Copyright (C) 2015 GraphKit, Inc. <http://graphkit.io> and other GraphKit contributors.
+* * This program is free software: you can redistribute it and/or modify * it under the terms of the GNU Affero General Public License as published * by the Free Software Foundation, either version 3 of the License, or * (at your option) any later version. * * This program is distributed in the hope that it will be useful, * but WITHOUT ANY WARRANTY; without even the implied warranty of * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the * GNU Affero General Public License for more details. * * You should have received a copy of the GNU Affero General Public License * along with this program located at the root of the software package * in a file called LICENSE.  If not, see <http://www.gnu.org/licenses/>.  
 ```swift
 public class RedBlackTree<Key : Comparable, Value> : Probability<Key>, CollectionType, Printable
 ```
