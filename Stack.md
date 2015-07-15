@@ -1,5 +1,5 @@
 ### A Stack is a first-in, last-out (FILO) data structure. A Stack is an
-excellent data structure for working with the most current data coming in. The following Stack implementation is backed by a List data structure. 
+excellent data structure for working with the most current data coming in. The following Stack implementation is backed by a List data structure.  
 ```swift
 public class Stack<Element> : Printable, SequenceType
 ```

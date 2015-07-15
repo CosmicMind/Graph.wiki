@@ -1,5 +1,5 @@
 ### A Queue is a first-in, first-out (FIFO) data structure that is excellent for
-incoming data that may need to be temporarily cached and used in the order it entered. The following Queue implementation is backed by a List data structure. 
+incoming data that may need to be temporarily cached and used in the order it entered. The following Queue implementation is backed by a List data structure.  
 ```swift
 public class Queue<Element> : Printable, SequenceType
 ```

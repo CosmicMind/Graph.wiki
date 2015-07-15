@@ -1,5 +1,5 @@
 ### A Deque is a combination between a Stack and Queue. It allows for
-access of the latest and oldest elements, as well as, allows insertion of elements to be placed at the back or front of the structure. The following Deque implementation is backed by a List structure. 
+access of the latest and oldest elements, as well as, allows insertion of elements to be placed at the back or front of the structure. The following Deque implementation is backed by a List structure.  
 ```swift
 public class Deque<Element> : Printable, SequenceType
 ```

@@ -1,5 +1,5 @@
 ### OrderedMultiSet
-
+ 
 ```swift
 public class OrderedMultiSet<Element : Comparable> : Probability<Element>, CollectionType, Comparable, Equatable, Printable
 ```

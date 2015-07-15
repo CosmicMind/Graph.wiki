@@ -1,5 +1,5 @@
 ### A powerful data structure that is backed by a RedBlackTree using an order
-statistic. This allows for manipulation and access of the data as if an array, while maintaining log(n) performance on all operations. All items in a Tree are uniquely keyed. 
+statistic. This allows for manipulation and access of the data as if an array, while maintaining log(n) performance on all operations. All items in a Tree are uniquely keyed.  
 ```swift
 public class Tree<Key : Comparable, Value> : RedBlackTree<Key, Value>
 ```
