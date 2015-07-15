@@ -8,8 +8,3 @@ Conforms to the Printable Protocol.
 ```swift
 internal var description: String
 ```
-### init
-Constructor used for sentinel nodes. 
-```swift
-internal init()
-```

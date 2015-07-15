@@ -18,8 +18,3 @@ Accepts a paramter list of keys and returns a subset Tree with the indicated val
 ```swift
 public func search(keys: Key...) -> TreeType
 ```
-### search
-Accepts an array of keys and returns a subset Tree with the indicated values if they exist. 
-```swift
-public func search(array: Array<Key>) -> TreeType
-```

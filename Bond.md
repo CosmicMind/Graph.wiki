@@ -63,8 +63,3 @@ Retrieves an Entity Object.
 ```swift
 public var subject: Entity?
 ```
-### object
-Retrieves an Entity Object. 
-```swift
-public var object: Entity?
-```

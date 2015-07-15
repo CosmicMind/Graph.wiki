@@ -3,8 +3,3 @@
 ```swift
 internal class ListNode<Element> : Printable
 ```
-### description
-Conforms to the Printable Protocol. 
-```swift
-internal var description: String
-```

@@ -188,8 +188,3 @@ Adds a watcher to the Graph.
 ```swift
 internal func addWatcher(key: String!, value: String!, index: String!, entityDescriptionName: String!, managedObjectClassName: String!)
 ```
-### search
-Executes a search through CoreData. 
-```swift
-private func search(entityDescriptorName: NSString!, predicate: NSPredicate!) -> Array<AnyObject>!
-```

@@ -153,8 +153,3 @@ Internally searches for a node by the order statistic value.
 ```swift
 private func internalSelect(x: NodeType, order: Int) -> NodeType
 ```
-### internalCount
-Traverses the Tree while counting number of times a key appears. 
-```swift
-private func internalCount(key: Key, node: NodeType, inout count: Int)
-```

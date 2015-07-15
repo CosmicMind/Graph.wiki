@@ -93,8 +93,3 @@ Removes a Entity Model Object from the Object Set.
 ```swift
 public func removeObject(entity: Entity!) -> Bool
 ```
-### hasObject
-Checks if a Entity exists in the Objects Set. 
-```swift
-public func hasObject(entity: Entity!) -> Bool
-```

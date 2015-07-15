@@ -38,8 +38,3 @@ Insert a new element at the back of the Queue.
 ```swift
 public func enqueue(element: Element?)
 ```
-### dequeue
-Get and remove the element at the front of the Queue. 
-```swift
-public func dequeue() -> Element?
-```

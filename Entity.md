@@ -83,8 +83,3 @@ Retrieves a MultiTree of Bond objects. Where the key is the type of Bond and the
 ```swift
 public var bondsWhenSubject: MultiTree<String, Bond>
 ```
-### bondsWhenObject
-Retrieves a MultiTree of Bond objects. Where the key is the type of Bond and the value is the Bond instance. The Bonds included are those when the Entity is the object of the Bond. 
-```swift
-public var bondsWhenObject: MultiTree<String, Bond>
-```
