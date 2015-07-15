@@ -1,45 +1,41 @@
-### count
-Total number of items in the Queue.
+### A Queue is a first-in, first-out (FIFO) data structure that is excellent for
+
+```swift
+public class Queue<Element> : Printable, SequenceType
+```### count
+
 ```swift
 public var count: Int
-```
-### peek
-Get the element at the front of the Queue, and do not remove it.
+```### peek
+
 ```swift
 public var peek: Element?
-```
-### isEmpty
-A boolean of whether the Queue is empty.
+```### isEmpty
+
 ```swift
 public var isEmpty: Bool
-```
-### description
-Conforms to the Printable Protocol.
+```### description
+
 ```swift
 public var description: String
-```
-### init
-Constructor
+```### init
+
 ```swift
 public init()
-```
-### generate
-Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes.
+```### generate
+
 ```swift
 public func generate() -> Generator
-```
-### enqueue
-Insert a new element at the back of the Queue.
+```### enqueue
+
 ```swift
 public func enqueue(element: Element?)
-```
-### dequeue
-Get and remove the element at the front of the Queue.
+```### dequeue
+
 ```swift
 public func dequeue() -> Element?
-```
-### removeAll
-Remove all elements from the Queue.
+```### removeAll
+
 ```swift
 public func removeAll()
 ```

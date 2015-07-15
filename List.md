@@ -1,115 +1,97 @@
-### internalDescription
-Returns a String with only the node data for all nodes in the List.
+### * Copyright (C) 2015 GraphKit, Inc. <http://graphkit.io> and other GraphKit contributors.
+
+```swift
+public class List<Element> : Printable, SequenceType
+```### internalDescription
+
 ```swift
 internal var internalDescription: String
-```
-### description
-Conforms to Printable Protocol.
+```### description
+
 ```swift
 public var description: String
-```
-### front
-Retrieves the data at first node of the List.
+```### front
+
 ```swift
 public var front: Element?
-```
-### back
-Retrieves the element at the back node of teh List.
+```### back
+
 ```swift
 public var back: Element?
-```
-### cursor
-Retrieves the element at the current iterator position in the List.
+```### cursor
+
 ```swift
 public var cursor: Element?
-```
-### next
-Retrieves the element at the poistion after the current cursor poistion. Also moves the cursor to that node.
+```### next
+
 ```swift
 public var next: Element?
-```
-### previous
-Retrieves the element at the poistion before the current cursor poistion. Also moves the cursor to that node.
+```### previous
+
 ```swift
 public var previous: Element?
-```
-### isEmpty
-A boolean of whether the List is empty.
+```### isEmpty
+
 ```swift
 public var isEmpty: Bool
-```
-### cursorAtBack
-A boolean of whether the cursor has reached the back of the List.
+```### cursorAtBack
+
 ```swift
 public var cursorAtBack: Bool
-```
-### cursorAtFront
-A boolean of whether the cursor has reached the front of the List.
+```### cursorAtFront
+
 ```swift
 public var cursorAtFront: Bool
-```
-### init
-Constructor.
+```### init
+
 ```swift
 public init()
-```
-### generate
-Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes.
+```### generate
+
 ```swift
 public func generate() -> Generator
-```
-### removeAll
-Removes all nodes from the List.
+```### removeAll
+
 ```swift
 public func removeAll()
-```
-### insertAtFront
-Insert a new element at the front of the List.
+```### insertAtFront
+
 ```swift
 public func insertAtFront(element: Element?)
-```
-### removeAtFront
-Remove the element at the front of the List and return the element at the poistion.
+```### removeAtFront
+
 ```swift
 public func removeAtFront() -> Element?
-```
-### insertAtBack
-Insert a new element at the back of the List.
+```### insertAtBack
+
 ```swift
 public func insertAtBack(element: Element?)
-```
-### removeAtBack
-Remove the element at the back of the List and return the element at the poistion.
+```### removeAtBack
+
 ```swift
 public func removeAtBack() -> Element?
-```
-### cursorToFront
-Move the cursor to the front of the List.
+```### cursorToFront
+
 ```swift
 public func cursorToFront()
-```
-### cursorToBack
-Move the cursor to the back of the List.
+```### cursorToBack
+
 ```swift
 public func cursorToBack()
-```
-### insertBeforeCursor
-Insert a new element before the cursor position.
+```### insertBeforeCursor
+
 ```swift
 public func insertBeforeCursor(element: Element?)
-```
-### insertAfterCursor
-Insert a new element after the cursor position.
+```### insertAfterCursor
+
 ```swift
 public func insertAfterCursor(element: Element?)
-```
-### removeAtCursor
-Removes the element at the cursor position.
+```### removeAtCursor
+
 ```swift
 public func removeAtCursor() -> Element?
-```
-### reset
-Reinitializes pointers to sentinel value.
+```### reset
+
 ```swift
 private func reset()
 ```

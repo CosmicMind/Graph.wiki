@@ -1,45 +1,41 @@
-### count
-Total number of items in the Stack.
+### A Stack is a first-in, last-out (FILO) data structure. A Stack is an
+
+```swift
+public class Stack<Element> : Printable, SequenceType
+```### count
+
 ```swift
 public var count: Int
-```
-### top
-Get the latest element at the top of the Stack and do not remove it.
+```### top
+
 ```swift
 public var top: Element?
-```
-### isEmpty
-A boolean of whether the Stack is empty.
+```### isEmpty
+
 ```swift
 public var isEmpty: Bool
-```
-### description
-Conforms to the Printable Protocol.
+```### description
+
 ```swift
 public var description: String
-```
-### init
-Constructor
+```### init
+
 ```swift
 public init()
-```
-### generate
-Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes.
+```### generate
+
 ```swift
 public func generate() -> Generator
-```
-### push
-Insert a new element at the top of the Stack.
+```### push
+
 ```swift
 public func push(element: Element?)
-```
-### pop
-Get the latest element at the top of the Stack and remove it from the Stack.
+```### pop
+
 ```swift
 public func pop() -> Element?
-```
-### removeAll
-Remove all elements from the Stack.
+```### removeAll
+
 ```swift
 public func removeAll()
 ```

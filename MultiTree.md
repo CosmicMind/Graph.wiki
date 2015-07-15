@@ -1,25 +1,25 @@
-### description
-Conforms to the Printable Protocol. Outputs the data in the MultiTree in a readable format.
+### A powerful data structure that is backed by a RedBlackTree using an order
+
+```swift
+public class MultiTree<Key : Comparable, Value> : RedBlackTree<Key, Value>
+```### description
+
 ```swift
 public override var description: String
-```
-### init
-Constructor
+```### init
+
 ```swift
 public override init()
-```
-### search
-Accepts a paramter list of keys and returns a subset Tree with the indicated values if they exist.
+```### search
+
 ```swift
 public func search(keys: Key...) -> TreeType
-```
-### search
-Accepts an array of keys and returns a subset Tree with the indicated values if they exist.
+```### search
+
 ```swift
 public func search(array: Array<Key>) -> TreeType
-```
-### subtree
-Traverses the Tree and looking for a key value. This is used for internal search.
+```### subtree
+
 ```swift
 internal func subtree(key: Key, node: NodeType, inout tree: TreeType)
 ```

@@ -1,85 +1,73 @@
-### properties
-Allows for Dictionary style coding, which maps to the internal properties Dictionary.
+### init
+
+```swift
+convenience internal init(type: String!)
+```### properties
+
 ```swift
 internal subscript(name: String) -> AnyObject?
-```
-### addGroup
-Adds a Group name to the list of Groups if it does not exist.
+```### addGroup
+
 ```swift
 internal func addGroup(name: String!) -> Bool
-```
-### hasGroup
-Checks whether the Node is a part of the Group name passed or not.
+```### hasGroup
+
 ```swift
 internal func hasGroup(name: String!) -> Bool
-```
-### removeGroup
-Removes a Group name from the list of Groups if it exists.
+```### removeGroup
+
 ```swift
 internal func removeGroup(name: String!) -> Bool
-```
-### delete
-Marks the Model Object to be deleted from the Graph.
+```### delete
+
 ```swift
 internal func delete()
-```
-### addActionSubjectSetObject
-Adds the Action to the actionSubjectSet for the Entity.
+```### addActionSubjectSetObject
+
 ```swift
 func addActionSubjectSetObject(value: ManagedAction)
-```
-### removeActionSubjectSetObject
-Removes the Action to the actionSubjectSet for the Entity.
+```### removeActionSubjectSetObject
+
 ```swift
 func removeActionSubjectSetObject(value: ManagedAction)
-```
-### addActionObjectSetObject
-Adds the Action to the actionObjectSet for the Entity.
+```### addActionObjectSetObject
+
 ```swift
 func addActionObjectSetObject(value: ManagedAction)
-```
-### removeActionObjectSetObject
-Removes the Action to the actionObjectSet for the Entity.
+```### removeActionObjectSetObject
+
 ```swift
 func removeActionObjectSetObject(value: ManagedAction)
-```
-### addBondSubjectSetObject
-Adds the Bond to the bondSubjectSet for the Entity.
+```### addBondSubjectSetObject
+
 ```swift
 func addBondSubjectSetObject(value: ManagedBond)
-```
-### removeBondSubjectSetObject
-Removes the Bond to the bondSubjectSet for the Entity.
+```### removeBondSubjectSetObject
+
 ```swift
 func removeBondSubjectSetObject(value: ManagedBond)
-```
-### addBondObjectSetObject
-Adds the Bond to the bondObjectSet for the Entity.
+```### addBondObjectSetObject
+
 ```swift
 func addBondObjectSetObject(value: ManagedBond)
-```
-### removeBondObjectSetObject
-Removes the Bond to the bondObjectSet for the Entity.
+```### removeBondObjectSetObject
+
 ```swift
 func removeBondObjectSetObject(value: ManagedBond)
-```
-### addPropertySetObject
-Adds the Property to the propertySet for the Entity.
+```### addPropertySetObject
+
 ```swift
 func addPropertySetObject(value: EntityProperty)
-```
-### removePropertySetObject
-Removes the Property to the propertySet for the Entity.
+```### removePropertySetObject
+
 ```swift
 func removePropertySetObject(value: EntityProperty)
-```
-### addGroupSetObject
-Adds the Group to the groupSet for the Entity.
+```### addGroupSetObject
+
 ```swift
 func addGroupSetObject(value: EntityGroup)
-```
-### removeGroupSetObject
-Removes the Group to the groupSet for the Entity.
+```### removeGroupSetObject
+
 ```swift
 func removeGroupSetObject(value: EntityGroup)
 ```

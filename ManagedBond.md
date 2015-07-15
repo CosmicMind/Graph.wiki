@@ -1,45 +1,41 @@
-### properties
-Allows for Dictionary style coding, which maps to the internal properties Dictionary.
+### init
+
+```swift
+convenience internal init(type: String!)
+```### properties
+
 ```swift
 internal subscript(name: String) -> AnyObject?
-```
-### addGroup
-Adds a Group name to the list of Groups if it does not exist.
+```### addGroup
+
 ```swift
 internal func addGroup(name: String!) -> Bool
-```
-### hasGroup
-Checks whether the Node is a part of the Group name passed or not.
+```### hasGroup
+
 ```swift
 internal func hasGroup(name: String!) -> Bool
-```
-### removeGroup
-Removes a Group name from the list of Groups if it exists.
+```### removeGroup
+
 ```swift
 internal func removeGroup(name: String!) -> Bool
-```
-### delete
-Marks the Model Object to be deleted from the Graph.
+```### delete
+
 ```swift
 internal func delete()
-```
-### addPropertySetObject
-Adds the Property to the propertySet for the Bond.
+```### addPropertySetObject
+
 ```swift
 func addPropertySetObject(value: BondProperty)
-```
-### removePropertySetObject
-Removes the Property to the propertySet for the Bond.
+```### removePropertySetObject
+
 ```swift
 func removePropertySetObject(value: BondProperty)
-```
-### addGroupSetObject
-Adds the Group to the groupSet for the Bond.
+```### addGroupSetObject
+
 ```swift
 func addGroupSetObject(value: BondGroup)
-```
-### removeGroupSetObject
-Removes the Group to the groupSet for the Bond.
+```### removeGroupSetObject
+
 ```swift
 func removeGroupSetObject(value: BondGroup)
 ```

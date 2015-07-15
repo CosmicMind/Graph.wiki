@@ -1,60 +1,53 @@
-### count
-Total number of items in the Deque.
+### A Deque is a combination between a Stack and Queue. It allows for
+
+```swift
+public class Deque<Element> : Printable, SequenceType
+```### count
+
 ```swift
 public var count: Int
-```
-### front
-Get the element at the front of the Deque and do not remove it.
+```### front
+
 ```swift
 public var front: Element?
-```
-### back
-Get the element at the back of the Deque and do not remove it.
+```### back
+
 ```swift
 public var back: Element?
-```
-### isEmpty
-A boolean of whether the Deque is empty.
+```### isEmpty
+
 ```swift
 public var isEmpty: Bool
-```
-### description
-Conforms to the Printable Protocol.
+```### description
+
 ```swift
 public var description: String
-```
-### init
-Constructor.
+```### init
+
 ```swift
 public init()
-```
-### generate
-Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes.
+```### generate
+
 ```swift
 public func generate() -> Generator
-```
-### insertAtFront
-Insert a new element at the front of the Deque.
+```### insertAtFront
+
 ```swift
 public func insertAtFront(element: Element?)
-```
-### removeAtFront
-Get the element at the front of the Deque and remove it.
+```### removeAtFront
+
 ```swift
 public func removeAtFront() -> Element?
-```
-### insertAtBack
-Insert a new element at the back of the Deque.
+```### insertAtBack
+
 ```swift
 public func insertAtBack(element: Element?)
-```
-### Get the element at the back of the Deque
-and remove it.
+```### Get the element at the back of the Deque
+
 ```swift
 public func removeAtBack() -> Element?
-```
-### removeAll
-Remove all elements from the Deque.
+```### removeAll
+
 ```swift
 public func removeAll()
 ```
