@@ -38,15 +38,15 @@ A boolean of whether the List is empty.
 ```swift
 public var isEmpty: Bool
 ```
-### cursorAtBack
+### isCursorAtBack
 A boolean of whether the cursor has reached the back of the List. 
 ```swift
-public var cursorAtBack: Bool
+public var isCursorAtBack: Bool
 ```
-### cursorAtFront
+### isCursorAtFront
 A boolean of whether the cursor has reached the front of the List. 
 ```swift
-public var cursorAtFront: Bool
+public var isCursorAtFront: Bool
 ```
 ### init
 Constructor. 

@@ -6,5 +6,5 @@ internal var description: String
 ### init
 Constructor. 
 ```swift
-internal init(next: NodeType?, previous: NodeType?, element: Element?)
+internal init(next: ListNode<Element>?, previous: ListNode<Element>?, element: Element?)
 ```

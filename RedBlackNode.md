@@ -11,5 +11,5 @@ internal init()
 ### init
 Constructor used for nodes that store data. 
 ```swift
-internal init(parent: NodeType, sentinel: NodeType, key: Key, value: Value?)
+internal init(parent: RedBlackNode<Key, Value>, sentinel: RedBlackNode<Key, Value>, key: Key, value: Value?)
 ```

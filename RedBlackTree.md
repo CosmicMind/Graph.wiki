@@ -41,7 +41,7 @@ public override init()
 ### init
 Constructor where the tree is optionally allowed to store uniqe or non-unique keys. 
 ```swift
-public init(unique: Bool)
+public init(uniqueValues: Bool)
 ```
 ### generate
 Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes using index values [0...n-1]. 
@@ -79,12 +79,12 @@ Updates a node for the given key value. If the tree allows non-unique keys, then
 public func update(key: Key, value: Value?) -> Bool
 ```
 ### find
-Finds the first instance in a non-unique tree and only instance in unique tree of a given keyed node. 
+Finds the first instance in a non-unique tree and only instance in isUnique tree of a given keyed node. 
 ```swift
 public func find(key: Key) -> Value?
 ```
 ### operator [0...count - 1]
-Allows array like access of the index. Items are kept in order, so when iterating through the items, they are returned in their ordered form. 
+Allows array like access of the index. Items are kept in order, so when iterating through the items, they are returned in their ordeisRed form. 
 ```swift
 public subscript(index: Int) -> Element
 ```
@@ -96,62 +96,62 @@ public subscript(name: String) -> Value?
 ### select
 Searches for a node based on the order statistic value. 
 ```swift
-internal func select(x: NodeType, order: Int) -> NodeType
+internal func select(x: RedBlackNode<Key, Value>, order: Int) -> RedBlackNode<Key, Value>
 ```
 ### internalInsert
 Insert a new node with the given key and value. 
 ```swift
-private func internalInsert(key: Key, value: Value?) -> NodeType
+private func internalInsert(key: Key, value: Value?) -> RedBlackNode<Key, Value>
 ```
 ### insertCleanUp
 The clean up procedure needed to maintain the RedBlackTree balance. 
 ```swift
-private func insertCleanUp(var z: NodeType)
+private func insertCleanUp(var z: RedBlackNode<Key, Value>)
 ```
 ### internalRemove
 Removes a node with the given key value and returns that node. If the value does not exist, the sentinel is returned. 
 ```swift
-private func internalRemove(key: Key) -> NodeType
+private func internalRemove(key: Key) -> RedBlackNode<Key, Value>
 ```
 ### removeCleanUp
 After a successful removal of a node, the RedBlackTree is rebalanced by this method. 
 ```swift
-private func removeCleanUp(var x: NodeType)
+private func removeCleanUp(var x: RedBlackNode<Key, Value>)
 ```
 ### minimum
 Finds the minimum keyed node. 
 ```swift
-private func minimum(var x: NodeType) -> NodeType
+private func minimum(var x: RedBlackNode<Key, Value>) -> RedBlackNode<Key, Value>
 ```
 ### transplant
 Swaps two subtrees in the tree. 
 ```swift
-private func transplant(u: NodeType, v: NodeType)
+private func transplant(u: RedBlackNode<Key, Value>, v: RedBlackNode<Key, Value>)
 ```
 ### leftRotate
 Rotates the nodes to satisfy the RedBlackTree balance property. 
 ```swift
-private func leftRotate(x: NodeType)
+private func leftRotate(x: RedBlackNode<Key, Value>)
 ```
 ### rightRotate
 Rotates the nodes to satisfy the RedBlackTree balance property. 
 ```swift
-private func rightRotate(y: NodeType)
+private func rightRotate(y: RedBlackNode<Key, Value>)
 ```
 ### internalFindByKey
 Finds a node with a given key value. 
 ```swift
-private func internalFindByKey(key: Key) -> NodeType
+private func internalFindByKey(key: Key) -> RedBlackNode<Key, Value>
 ```
 ### internalSelect
 Internally searches for a node by the order statistic value. 
 ```swift
-private func internalSelect(x: NodeType, order: Int) -> NodeType
+private func internalSelect(x: RedBlackNode<Key, Value>, order: Int) -> RedBlackNode<Key, Value>
 ```
 ### internalCount
 Traverses the Tree while counting number of times a key appears. 
 ```swift
-private func internalCount(key: Key, node: NodeType, inout count: Int)
+private func internalCount(key: Key, node: RedBlackNode<Key, Value>, inout count: Int)
 ```
 ### isIndexValid
 Checks the validation of the index being within range of 0...n-1. 

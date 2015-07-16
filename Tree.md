@@ -11,15 +11,15 @@ public override init()
 ### search
 Accepts a paramter list of keys and returns a subset Tree with the indicated values if they exist. 
 ```swift
-public func search(keys: Key...) -> TreeType
+public func search(keys: Key...) -> Tree<Key, Value>
 ```
 ### search
 Accepts an array of keys and returns a subset Tree with the indicated values if they exist. 
 ```swift
-public func search(array: Array<Key>) -> TreeType
+public func search(array: Array<Key>) -> Tree<Key, Value>
 ```
 ### subtree
 Traverses the Tree and looking for a key value. This is used for internal search. 
 ```swift
-internal func subtree(key: Key, node: NodeType, inout tree: TreeType)
+internal func subtree(key: Key, node: RedBlackNode<Key, Value>, inout tree: Tree<Key, Value>)
 ```

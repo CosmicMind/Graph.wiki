@@ -91,90 +91,90 @@ public func removeAll()
 ### isDisjointWith
 Returns true if no members in the set are in a finite sequence of Sets. 
 ```swift
-public func isDisjointWith(sets: SetType...) -> Bool
+public func isDisjointWith(sets: OrderedSet<Element>...) -> Bool
 ```
 ### isDisjointWith
 Returns true if no members in the set are in a finite sequence of Sets. 
 ```swift
-public func isDisjointWith(sets: Array<SetType>) -> Bool
+public func isDisjointWith(sets: Array<OrderedSet<Element>>) -> Bool
 ```
 ### subtract
 Return a new set with elements in this set that do not occur in a finite sequence of Sets. 
 ```swift
-public func subtract(sets: SetType...) -> SetType
+public func subtract(sets: OrderedSet<Element>...) -> OrderedSet<Element>
 ```
 ### subtract
 Return a new set with elements in this set that do not occur in a finite sequence of Sets. 
 ```swift
-public func subtract(sets: Array<SetType>) -> SetType
+public func subtract(sets: Array<OrderedSet<Element>>) -> OrderedSet<Element>
 ```
 ### subtractInPlace
 Remove all members in the set that occur in a finite sequence of Sets. 
 ```swift
-public func subtractInPlace(sets: SetType...)
+public func subtractInPlace(sets: OrderedSet<Element>...)
 ```
 ### subtractInPlace
 Remove all members in the set that occur in a finite sequence of Sets. 
 ```swift
-public func subtractInPlace(sets: Array<SetType>)
+public func subtractInPlace(sets: Array<OrderedSet<Element>>)
 ```
 ### intersect
 Return a new set with elements common to this set and a finite sequence of Sets. 
 ```swift
-public func intersect(sets: SetType...) -> SetType
+public func intersect(sets: OrderedSet<Element>...) -> OrderedSet<Element>
 ```
 ### intersect
 Return a new set with elements common to this set and a finite sequence of Sets. 
 ```swift
-public func intersect(sets: Array<SetType>) -> SetType
+public func intersect(sets: Array<OrderedSet<Element>>) -> OrderedSet<Element>
 ```
 ### intersectInPlace
 Insert elements of a finite sequence of Sets. 
 ```swift
-public func intersectInPlace(sets: SetType...)
+public func intersectInPlace(sets: OrderedSet<Element>...)
 ```
 ### intersectInPlace
 Remove any members of this set that aren't also in a finite sequence of Sets. 
 ```swift
-public func intersectInPlace(sets: Array<SetType>)
+public func intersectInPlace(sets: Array<OrderedSet<Element>>)
 ```
 ### union
 Return a new Set with items in both this set and a finite sequence of Sets. 
 ```swift
-public func union(sets: SetType...) -> SetType
+public func union(sets: OrderedSet<Element>...) -> OrderedSet<Element>
 ```
 ### union
 Return a new Set with items in both this set and a finite sequence of Sets. 
 ```swift
-public func union(sets: Array<SetType>) -> SetType
+public func union(sets: Array<OrderedSet<Element>>) -> OrderedSet<Element>
 ```
 ### unionInPlace
 Return a new Set with items in both this set and a finite sequence of Sets. 
 ```swift
-public func unionInPlace(sets: SetType...)
+public func unionInPlace(sets: OrderedSet<Element>...)
 ```
 ### unionInPlace
 Insert elements of a finite sequence of Sets. 
 ```swift
-public func unionInPlace(sets: Array<SetType>)
+public func unionInPlace(sets: Array<OrderedSet<Element>>)
 ```
 ### isSubsetOf
 Returns true if the set is a subset of a finite sequence as a Set. 
 ```swift
-public func isSubsetOf(set: SetType) -> Bool
+public func isSubsetOf(set: OrderedSet<Element>) -> Bool
 ```
 ### isSupersetOf
 Returns true if the set is a superset of a finite sequence as a Set. 
 ```swift
-public func isSupersetOf(set: SetType) -> Bool
+public func isSupersetOf(set: OrderedSet<Element>) -> Bool
 ```
 ### isStrictSubsetOf
 Returns true if the set is a subset of a finite sequence as a Set but not equal. 
 ```swift
-public func isStrictSubsetOf(set: SetType) -> Bool
+public func isStrictSubsetOf(set: OrderedSet<Element>) -> Bool
 ```
 ### isStrictSupersetOf
 Returns true if the set is a superset of a finite sequence as a Set but not equal. 
 ```swift
-public func isStrictSupersetOf(set: SetType) -> Bool
+public func isStrictSupersetOf(set: OrderedSet<Element>) -> Bool
 ```

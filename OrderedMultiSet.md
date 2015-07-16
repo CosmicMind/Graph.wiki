@@ -91,90 +91,90 @@ public func removeAll()
 ### isDisjointWith
 Returns true if no members in the set are in a finite sequence of Sets. 
 ```swift
-public func isDisjointWith(sets: SetType...) -> Bool
+public func isDisjointWith(sets: OrderedMultiSet<Element>...) -> Bool
 ```
 ### isDisjointWith
 Returns true if no members in the set are in a finite sequence of Sets. 
 ```swift
-public func isDisjointWith(sets: Array<SetType>) -> Bool
+public func isDisjointWith(sets: Array<OrderedMultiSet<Element>>) -> Bool
 ```
 ### subtract
 Return a new set with elements in this set that do not occur in a finite sequence of Sets. 
 ```swift
-public func subtract(sets: SetType...) -> SetType
+public func subtract(sets: OrderedMultiSet<Element>...) -> OrderedMultiSet<Element>
 ```
 ### subtract
 Return a new set with elements in this set that do not occur in a finite sequence of Sets. 
 ```swift
-public func subtract(sets: Array<SetType>) -> SetType
+public func subtract(sets: Array<OrderedMultiSet<Element>>) -> OrderedMultiSet<Element>
 ```
 ### subtractInPlace
 Remove all members in the set that occur in a finite sequence of Sets. 
 ```swift
-public func subtractInPlace(sets: SetType...)
+public func subtractInPlace(sets: OrderedMultiSet<Element>...)
 ```
 ### subtractInPlace
 Remove all members in the set that occur in a finite sequence of Sets. 
 ```swift
-public func subtractInPlace(sets: Array<SetType>)
+public func subtractInPlace(sets: Array<OrderedMultiSet<Element>>)
 ```
 ### intersect
 Return a new set with elements common to this set and a finite sequence of Sets. 
 ```swift
-public func intersect(sets: SetType...) -> SetType
+public func intersect(sets: OrderedMultiSet<Element>...) -> OrderedMultiSet<Element>
 ```
 ### intersect
 Return a new set with elements common to this set and a finite sequence of Sets. 
 ```swift
-public func intersect(sets: Array<SetType>) -> SetType
+public func intersect(sets: Array<OrderedMultiSet<Element>>) -> OrderedMultiSet<Element>
 ```
 ### intersectInPlace
 Insert elements of a finite sequence of Sets. 
 ```swift
-public func intersectInPlace(sets: SetType...)
+public func intersectInPlace(sets: OrderedMultiSet<Element>...)
 ```
 ### intersectInPlace
 Remove any members of this set that aren't also in a finite sequence of Sets. 
 ```swift
-public func intersectInPlace(sets: Array<SetType>)
+public func intersectInPlace(sets: Array<OrderedMultiSet<Element>>)
 ```
 ### union
 Return a new Set with items in both this set and a finite sequence of Sets. 
 ```swift
-public func union(sets: SetType...) -> SetType
+public func union(sets: OrderedMultiSet<Element>...) -> OrderedMultiSet<Element>
 ```
 ### union
 Return a new Set with items in both this set and a finite sequence of Sets. 
 ```swift
-public func union(sets: Array<SetType>) -> SetType
+public func union(sets: Array<OrderedMultiSet<Element>>) -> OrderedMultiSet<Element>
 ```
 ### unionInPlace
 Return a new Set with items in both this set and a finite sequence of Sets. 
 ```swift
-public func unionInPlace(sets: SetType...)
+public func unionInPlace(sets: OrderedMultiSet<Element>...)
 ```
 ### unionInPlace
 Insert elements of a finite sequence of Sets. 
 ```swift
-public func unionInPlace(sets: Array<SetType>)
+public func unionInPlace(sets: Array<OrderedMultiSet<Element>>)
 ```
 ### isSubsetOf
 Returns true if the set is a subset of a finite sequence as a Set. 
 ```swift
-public func isSubsetOf(set: SetType) -> Bool
+public func isSubsetOf(set: OrderedMultiSet<Element>) -> Bool
 ```
 ### isSupersetOf
 Returns true if the set is a superset of a finite sequence as a Set. 
 ```swift
-public func isSupersetOf(set: SetType) -> Bool
+public func isSupersetOf(set: OrderedMultiSet<Element>) -> Bool
 ```
 ### isStrictSubsetOf
 Returns true if the set is a subset of a finite sequence as a Set but not equal. 
 ```swift
-public func isStrictSubsetOf(set: SetType) -> Bool
+public func isStrictSubsetOf(set: OrderedMultiSet<Element>) -> Bool
 ```
 ### isStrictSupersetOf
 Returns true if the set is a superset of a finite sequence as a Set but not equal. 
 ```swift
-public func isStrictSupersetOf(set: SetType) -> Bool
+public func isStrictSupersetOf(set: OrderedMultiSet<Element>) -> Bool
 ```
