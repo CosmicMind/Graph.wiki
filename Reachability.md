@@ -1,3 +1,8 @@
+### currentFlags
+Holds the current SCNetworkReachabilityFlags value  when the network connectivity changes.  :returns: SCNetworkReachabilityFlags? 
+```swift
+private var currentFlags: SCNetworkReachabilityFlags
+```
 ### queue
 Internal dispatch queue for connectivity watching.  :returns: dispatch_queue_t? 
 ```swift

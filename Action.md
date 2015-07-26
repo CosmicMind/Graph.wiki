@@ -1,4 +1,9 @@
 ### init
+
+```swift
+internal init(action: ManagedAction!)
+```
+### init
 An initializer for the wrapped Model Object with a given type. 
 ```swift
 public convenience init(type: String)

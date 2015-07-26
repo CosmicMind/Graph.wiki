@@ -1,3 +1,8 @@
+### stringValue
+A string representation of  the JSON value.  :returns: String? 
+```swift
+public var stringValue: String?
+```
 ### integerValue
 An integer prepresentation  of the JSON value.  :returns: Int? 
 ```swift

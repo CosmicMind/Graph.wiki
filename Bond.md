@@ -1,4 +1,9 @@
 ### init
+
+```swift
+internal init(bond: ManagedBond!)
+```
+### init
 An initializer for the wrapped Model Object with a given type. 
 ```swift
 public convenience init(type: String)

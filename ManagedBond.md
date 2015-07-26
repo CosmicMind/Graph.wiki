@@ -1,3 +1,8 @@
+### init
+Initializes the Model Object with e a given type. 
+```swift
+convenience internal init(type: String!)
+```
 ### properties
 Allows for Dictionary style coding, which maps to the internal properties Dictionary.    
 ```swift

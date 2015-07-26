@@ -1,3 +1,8 @@
+### init
+Constructor. 
+```swift
+public init()
+```
 ### get
 Sends a GET request.  :param: url NSURL URL destination.  :param: completion (json: JSON?, error: NSError?) -> () An Optional callback. 
 ```swift

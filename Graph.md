@@ -1,3 +1,8 @@
+### init
+Initializer for the Object. 
+```swift
+override public init()
+```
 ### deinit
 Deinitializes the Object, mainly removing itself as an observer for NSNotifications. 
 ```swift

@@ -1,4 +1,9 @@
 ### init
+Initializes Entity with a given ManagedEntity. 
+```swift
+internal init(entity: ManagedEntity!)
+```
+### init
 An initializer for the wrapped Model Object with a given type. 
 ```swift
 public convenience init(type: String)
