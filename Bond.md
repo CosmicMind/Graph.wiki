@@ -51,20 +51,26 @@ public subscript(name: String) -> AnyObject?
 ### properties
 Retrieves the Properties the Node is a part of. 
 ```swift
-public var properties: Tree<String, AnyObject>
+public var properties: OrderedDictionary<String, AnyObject>
 ```
 ### subject
-Retrieves an Entity Object. 
+
 ```swift
-public var subject: Entity?
+Retrieves an Entity Object.
+    
+    public var subject: Entity?
 ```
 ### object
-Retrieves an Entity Object. 
+
 ```swift
-public var object: Entity?
+Retrieves an Entity Object.
+    
+    public var object: Entity?
 ```
 ### delete
-Marks the Model Object to be deleted from the Graph. 
+
 ```swift
-public func delete()
+Marks the Model Object to be deleted from the Graph.
+    
+    public func delete()
 ```

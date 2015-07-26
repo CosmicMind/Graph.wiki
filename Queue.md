@@ -4,7 +4,7 @@ Total number of items in the Queue.
 public var count: Int
 ```
 ### peek
-Get the element at the front of the Queue, and do not remove it. 
+Get the element at the front of  the Queue, and do not remove it. 
 ```swift
 public var peek: Element?
 ```
@@ -19,12 +19,12 @@ Conforms to the Printable Protocol.
 public var description: String
 ```
 ### init
-Constructor 
+Constructor. 
 ```swift
 public init()
 ```
 ### generate
-Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes. 
+Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes. 
 ```swift
 public func generate() -> Generator
 ```
@@ -34,7 +34,7 @@ Insert a new element at the back of the Queue.
 public func enqueue(element: Element?)
 ```
 ### dequeue
-Get and remove the element at the front of the Queue. 
+Get and remove the element at the front  of the Queue. 
 ```swift
 public func dequeue() -> Element?
 ```

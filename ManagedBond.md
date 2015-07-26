@@ -1,22 +1,28 @@
 ### properties
-Allows for Dictionary style coding, which maps to the internal properties Dictionary. 
+Allows for Dictionary style coding, which maps to the internal properties Dictionary.    
 ```swift
 internal subscript(name: String) -> AnyObject?
 ```
 ### addGroup
-Adds a Group name to the list of Groups if it does not exist. 
+
 ```swift
-internal func addGroup(name: String!) -> Bool
+Adds a Group name to the list of Groups if it does not exist.
+    
+    internal func addGroup(name: String!) -> Bool
 ```
 ### hasGroup
-Checks whether the Node is a part of the Group name passed or not. 
+
 ```swift
-internal func hasGroup(name: String!) -> Bool
+Checks whether the Node is a part of the Group name passed or not.
+    
+    internal func hasGroup(name: String!) -> Bool
 ```
 ### removeGroup
-Removes a Group name from the list of Groups if it exists. 
+
 ```swift
-internal func removeGroup(name: String!) -> Bool
+Removes a Group name from the list of Groups if it exists.
+    
+    internal func removeGroup(name: String!) -> Bool
 ```
 ### delete
 Marks the Model Object to be deleted from the Graph. 

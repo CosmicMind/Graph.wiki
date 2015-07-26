@@ -9,92 +9,106 @@ Retrieves the nodeClass for the Model Object that is wrapped internally.
 public var nodeClass: String
 ```
 ### type
-Retrieves the type for the Model Object that is wrapped internally. 
+Specifies the Type the Action belongs too.  :returns: String 
 ```swift
 public var type: String
 ```
 ### id
-Retrieves the ID for the Model Object that is wrapped internally. 
+A unique identifier that is automatically  generated. The identifier represents the Action instance  globally amongst all data in Graph.  :returns: String 
 ```swift
 public var id: String
 ```
 ### createdDate
-Retrieves the date the Model Object was created. 
+Retrieves the date the Model Object was created.  :returns: NSDate 
 ```swift
 public var createdDate: NSDate
 ```
 ### groups
-Retrieves the Groups the Action is a part of. 
+Retrieves the Groups the Action is a part of.  :returns: OrderedSet<Srting> 
 ```swift
 public var groups: OrderedSet<String>
 ```
 ### addGroup
-Adds a Group name to the list of Groups if it does not exist. 
+Adds a Group name to the list of Groups if it does not exist.  :returns: Bool 
 ```swift
 public func addGroup(name: String) -> Bool
 ```
 ### hasGroup
-Checks whether the Node is a part of the Group name passed or not. 
+undefined
 ```swift
 public func hasGroup(name: String) -> Bool
 ```
 ### removeGroup
-Removes a Group name from the list of Groups if it exists. 
+Removes a Group name from the list of Groups if it exists.  :returns: Bool 
 ```swift
 public func removeGroup(name: String) -> Bool
 ```
 ### properties
-Retrieves the Properties the Node is a part of. 
+Retrieves the Properties the Node is a part of.  :returns: Tree<String, AnyObject> 
 ```swift
-public var properties: Tree<String, AnyObject>
+public var properties: OrderedDictionary<String, AnyObject>
 ```
 ### properties
-Allows for Dictionary style coding, which maps to the wrapped Model Object property values. 
+Allows for Dictionary style coding, which maps to the wrapped Model Object property values.  :returns: AnyObject? 
 ```swift
 public subscript(name: String) -> AnyObject?
 ```
 ### subjects
-Retrieves a MultiTree of Entity Objects. Where the key is the type of Entity, and the value is the Entity instance. 
+Retrieves a MultiTree of Entity Objects. Where the key is the type  of Entity, and the value is the Entity instance.  :returns:
 ```swift
-public var subjects: MultiTree<String, Entity>
+MultiTree<String, Entity>
+    
+    public var subjects: MultiTree<String, Entity>
 ```
 ### objects
-Retrieves a MultiTree of Entity Objects. Where the key is the type of Entity, and the value is the Entity instance. 
+Retrieves a MultiTree of Entity Objects. Where the key is the type  of Entity, and the value is the Entity instance.  :returns:
 ```swift
-public var objects: MultiTree<String, Entity>
+MultiTree<String, Entity>
+    
+    public var objects: MultiTree<String, Entity>
 ```
 ### addSubject
-Adds a Entity Model Object to the Subject Set. 
+Adds a Entity Model Object to the Subject Set.  :returns:
 ```swift
-public func addSubject(entity: Entity!) -> Bool
+Bool
+    
+    public func addSubject(entity: Entity!) -> Bool
 ```
 ### removeSubject
-Removes a Entity Model Object from the Subject Set. 
+Removes a Entity Model Object from the Subject Set.  :returns:
 ```swift
-public func removeSubject(entity: Entity!) -> Bool
+Bool
+    
+    public func removeSubject(entity: Entity!) -> Bool
 ```
 ### hasSubject
-Checks if a Entity exists in the Subjects Set. 
+Checks if a Entity exists in the Subjects Set.  :returns: Bool 
 ```swift
 public func hasSubject(entity: Entity!) -> Bool
 ```
 ### addObject
-Adds a Entity Object to the Object Set. 
+Adds a Entity Object to the Object Set.  :returns:
 ```swift
-public func addObject(entity: Entity!) -> Bool
+Bool
+    
+    public func addObject(entity: Entity!) -> Bool
 ```
 ### removeObject
-Removes a Entity Model Object from the Object Set. 
+Removes a Entity Model Object from the Object Set.  :returns:
 ```swift
-public func removeObject(entity: Entity!) -> Bool
+Bool
+    
+    public func removeObject(entity: Entity!) -> Bool
 ```
 ### hasObject
-Checks if a Entity exists in the Objects Set. 
+Checks if a Entity exists in the Objects Set.  :returns: Bool 
 ```swift
 public func hasObject(entity: Entity!) -> Bool
 ```
 ### delete
-Marks the Model Object to be deleted from the Graph. 
+
 ```swift
-public func delete()
+Marks the Model Object to be deleted from the Graph.
+    
+    public func delete()
 ```

@@ -61,92 +61,92 @@ public func watch(BondProperty name: String!)
 ### search(Entity)
 Searches the Graph for Entity Objects with the following type LIKE ?. 
 ```swift
-public func search(Entity type: String) -> Tree<String, Entity>
+public func search(Entity type: String) -> OrderedDictionary<String, Entity>
 ```
 ### search(EntityGroup)
 Searches the Graph for Entity Group Objects with the following name LIKE ?. 
 ```swift
-public func search(EntityGroup name: String) -> MultiTree<String, Entity>
+public func search(EntityGroup name: String) -> OrderedMultiDictionary<String, Entity>
 ```
 ### search(EntityGroupMap)
 Retrieves all the unique Group Names for Entity Nodes with their Entity Objects. 
 ```swift
-public func search(EntityGroupMap name: String) -> Tree<String, MultiTree<String, Entity>>
+public func search(EntityGroupMap name: String) -> OrderedDictionary<String, OrderedMultiDictionary<String, Entity>>
 ```
 ### search(EntityProperty)
 Searches the Graph for Entity Property Objects with the following name LIKE ?. 
 ```swift
-public func search(EntityProperty name: String) -> MultiTree<String, Entity>
+public func search(EntityProperty name: String) -> OrderedMultiDictionary<String, Entity>
 ```
 ### search(EntityProperty)
 Searches the Graph for Entity Property Objects with the following name == ? and value == ?. 
 ```swift
-public func search(EntityProperty name: String, value: String) -> MultiTree<String, Entity>
+public func search(EntityProperty name: String, value: String) -> OrderedMultiDictionary<String, Entity>
 ```
 ### search(EntityProperty)
 Searches the Graph for Entity Property Objects with the following name == ? and value == ?. 
 ```swift
-public func search(EntityProperty name: String, value: Int) -> MultiTree<String, Entity>
+public func search(EntityProperty name: String, value: Int) -> OrderedMultiDictionary<String, Entity>
 ```
 ### search(Action)
 Searches the Graph for Action Objects with the following type LIKE ?. 
 ```swift
-public func search(Action type: String) -> Tree<String, Action>
+public func search(Action type: String) -> OrderedDictionary<String, Action>
 ```
 ### search(ActionGroup)
 Searches the Graph for Action Group Objects with the following name LIKE ?. 
 ```swift
-public func search(ActionGroup name: String) -> MultiTree<String, Action>
+public func search(ActionGroup name: String) -> OrderedMultiDictionary<String, Action>
 ```
 ### search(ActionGroupMap)
 Retrieves all the unique Group Names for Action Nodes with their Action Objects. 
 ```swift
-public func search(ActionGroupMap name: String) -> Tree<String, MultiTree<String, Action>>
+public func search(ActionGroupMap name: String) -> OrderedDictionary<String, OrderedMultiDictionary<String, Action>>
 ```
 ### search(ActionProperty)
 Searches the Graph for Action Property Objects with the following name LIKE ?. 
 ```swift
-public func search(ActionProperty name: String) -> MultiTree<String, Action>
+public func search(ActionProperty name: String) -> OrderedMultiDictionary<String, Action>
 ```
 ### search(ActionProperty)
 Searches the Graph for Action Property Objects with the following name == ? and value == ?. 
 ```swift
-public func search(ActionProperty name: String, value: String) -> MultiTree<String, Action>
+public func search(ActionProperty name: String, value: String) -> OrderedMultiDictionary<String, Action>
 ```
 ### search(ActionProperty)
 Searches the Graph for Action Property Objects with the following name == ? and value == ?. 
 ```swift
-public func search(ActionProperty name: String, value: Int) -> MultiTree<String, Action>
+public func search(ActionProperty name: String, value: Int) -> OrderedMultiDictionary<String, Action>
 ```
 ### search(Bond)
 Searches the Graph for Bond Objects with the following type LIKE ?. 
 ```swift
-public func search(Bond type: String) -> Tree<String, Bond>
+public func search(Bond type: String) -> OrderedDictionary<String, Bond>
 ```
 ### search(BondGroup)
 Searches the Graph for Bond Group Objects with the following name LIKE ?. 
 ```swift
-public func search(BondGroup name: String) -> MultiTree<String, Bond>
+public func search(BondGroup name: String) -> OrderedMultiDictionary<String, Bond>
 ```
 ### search(BondGroupMap)
 Retrieves all the unique Group Names for Bond Nodes with their Bond Objects. 
 ```swift
-public func search(BondGroupMap name: String) -> Tree<String, MultiTree<String, Bond>>
+public func search(BondGroupMap name: String) -> OrderedDictionary<String, OrderedMultiDictionary<String, Bond>>
 ```
 ### search(BondProperty)
 Searches the Graph for Bond Property Objects with the following name LIKE ?. 
 ```swift
-public func search(BondProperty name: String) -> MultiTree<String, Bond>
+public func search(BondProperty name: String) -> OrderedMultiDictionary<String, Bond>
 ```
 ### search(BondProperty)
 Searches the Graph for Bond Property Objects with the following name == ? and value == ?. 
 ```swift
-public func search(BondProperty name: String, value: String) -> MultiTree<String, Bond>
+public func search(BondProperty name: String, value: String) -> OrderedMultiDictionary<String, Bond>
 ```
 ### search(BondProperty)
 Searches the Graph for Bond Property Objects with the following name == ? and value == ?. 
 ```swift
-public func search(BondProperty name: String, value: Int) -> MultiTree<String, Bond>
+public func search(BondProperty name: String, value: Int) -> OrderedMultiDictionary<String, Bond>
 ```
 ### managedObjectContextDidSave
 The callback that NotificationCenter uses when changes occur in the Graph. 
@@ -154,7 +154,7 @@ The callback that NotificationCenter uses when changes occur in the Graph.
 public func managedObjectContextDidSave(notification: NSNotification)
 ```
 ### worker
-A NSManagedObjectContext that is configured to be thread safe for the NSManagedObjects calling on it. 
+A NSManagedObjectContext that is configured to be thread safe  for the NSManagedObjects calling on it. 
 ```swift
 internal var worker: NSManagedObjectContext?
 ```

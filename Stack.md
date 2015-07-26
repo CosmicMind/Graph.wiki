@@ -4,7 +4,7 @@ Total number of items in the Stack.
 public var count: Int
 ```
 ### top
-Get the latest element at the top of the Stack and do not remove it. 
+Get the latest element at the top  of the Stack and do not remove  it. 
 ```swift
 public var top: Element?
 ```
@@ -19,12 +19,12 @@ Conforms to the Printable Protocol.
 public var description: String
 ```
 ### init
-Constructor 
+Constructor. 
 ```swift
 public init()
 ```
 ### generate
-Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes. 
+Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes. 
 ```swift
 public func generate() -> Generator
 ```
@@ -34,7 +34,7 @@ Insert a new element at the top of the Stack.
 public func push(element: Element?)
 ```
 ### pop
-Get the latest element at the top of the Stack and remove it from the Stack. 
+Get the latest element at the top of  the Stack and remove it from the  Stack. 
 ```swift
 public func pop() -> Element?
 ```

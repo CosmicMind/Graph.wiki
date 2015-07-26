@@ -1,42 +1,56 @@
 ### properties
-Allows for Dictionary style coding, which maps to the internal properties Dictionary. 
+Allows for Dictionary style coding, which maps to the internal properties Dictionary.    
 ```swift
 internal subscript(name: String) -> AnyObject?
 ```
 ### addGroup
-Adds a Group name to the list of Groups if it does not exist. 
+
 ```swift
-internal func addGroup(name: String!) -> Bool
+Adds a Group name to the list of Groups if it does not exist.
+    
+    internal func addGroup(name: String!) -> Bool
 ```
 ### hasGroup
-Checks whether the Node is a part of the Group name passed or not. 
+
 ```swift
-internal func hasGroup(name: String!) -> Bool
+Checks whether the Node is a part of the Group name passed or not.
+    
+    internal func hasGroup(name: String!) -> Bool
 ```
 ### removeGroup
-Removes a Group name from the list of Groups if it exists. 
+
 ```swift
-internal func removeGroup(name: String!) -> Bool
+Removes a Group name from the list of Groups if it exists.
+    
+    internal func removeGroup(name: String!) -> Bool
 ```
 ### addSubject
-Adds a ManagedEntity Model Object to the Subject Set. 
+
 ```swift
-internal func addSubject(entity: ManagedEntity!) -> Bool
+Adds a ManagedEntity Model Object to the Subject Set.
+    
+    internal func addSubject(entity: ManagedEntity!) -> Bool
 ```
 ### removeSubject
-Removes a ManagedEntity Model Object from the Subject Set. 
+
 ```swift
-internal func removeSubject(entity: ManagedEntity!) -> Bool
+Removes a ManagedEntity Model Object from the Subject Set.
+    
+    internal func removeSubject(entity: ManagedEntity!) -> Bool
 ```
 ### addObject
-Adds a ManagedEntity Model Object to the Object Set. 
+
 ```swift
-internal func addObject(entity: ManagedEntity!) -> Bool
+Adds a ManagedEntity Model Object to the Object Set.
+    
+    internal func addObject(entity: ManagedEntity!) -> Bool
 ```
 ### removeObject
-Removes a ManagedEntity Model Object from the Object Set. 
+
 ```swift
-internal func removeObject(entity: ManagedEntity!) -> Bool
+Removes a ManagedEntity Model Object from the Object Set.
+    
+    internal func removeObject(entity: ManagedEntity!) -> Bool
 ```
 ### delete
 Marks the Model Object to be deleted from the Graph. 

@@ -1,22 +1,22 @@
 ### internalDescription
-Returns a String with only the node data for all nodes in the Tree. 
+Returns a String with only the node data for all  nodes in the Tree. 
 ```swift
 internal var internalDescription: String
 ```
 ### description
-Conforms to the Printable Protocol. Outputs the data in the Tree in a readable format. 
+Conforms to the Printable Protocol. Outputs the  data in the Tree in a readable format. 
 ```swift
 public var description: String
 ```
 ### first
-Get the first node value in the tree, this is the first node based on the order of keys where k1 <= k2 <= Key3 ... <= Keyn 
+Get the first node value in the tree, this is  the first node based on the order of keys where  k1 <= k2 <= Key3 ... <= Keyn  :returns: (key: Key, value: Value?)? 
 ```swift
-public var first: Value?
+public var first: (key: Key, value: Value?)?
 ```
 ### last
-Get the last node value in the tree, this is the last node based on the order of keys where k1 <= k2 <= Key3 ... <= Keyn 
+Get the last node value in the tree, this is  the last node based on the order of keys where  k1 <= k2 <= Key3 ... <= Keyn  :returns: (key: Key, value: Value?)? 
 ```swift
-public var last: Value?
+public var last: (key: Key, value: Value?)?
 ```
 ### isEmpty
 A boolean of whether the RedBlackTree is empty. 
@@ -33,18 +33,28 @@ Conforms to the CollectionType Protocol.
 ```swift
 public var endIndex: Int
 ```
+### keys
+Returns an array of the key values in ordered.  :returns: Array Key 
+```swift
+public var keys: Array<Key>
+```
+### values
+Returns an array of the values that are ordered based  on the key ordering.  :returns: Array Value 
+```swift
+public var values: Array<Value>
+```
 ### init
-Constructor where the tree is guaranteed to store non-unique keys. 
+Constructor where the tree is guaranteed to store  non-unique keys. 
 ```swift
 public override init()
 ```
 ### init
-Constructor where the tree is optionally allowed to store uniqe or non-unique keys. 
+Constructor where the tree is optionally allowed  to store uniqe or non-unique keys.  :param: uniqueKeys Bool Set the keys to be unique. 
 ```swift
-public init(uniqueValues: Bool)
+public init(uniqueKeys: Bool)
 ```
 ### generate
-Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes using index values [0...n-1]. 
+Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes using  index values [0...n-1]. 
 ```swift
 public func generate() -> Generator
 ```
@@ -63,35 +73,45 @@ Insert a node in the tree.
 ```swift
 public func insert(key: Key, value: Value?) -> Bool
 ```
-### remove
-Removes a node from the tree based on the key value given. If the tree allows non-unique keys, then all keys matching the given key value will be removed. 
+### insert
+Inserts a list of (Key, Value?) pairs.  :param: nodes (Key, Value?)... Elements to insert. 
 ```swift
-public func remove(key: Key) -> Bool
+public func insert(nodes: (Key, Value?)...)
+```
+### insert
+Inserts an array of (Key, Value?) pairs.  :param: nodes Array<(Key, Value?)> Elements to insert. 
+```swift
+public func insert(nodes: Array<(Key, Value?)>)
+```
+### removeValueForKey
+Removes a node from the tree based on the key value given.  If the tree allows non-unique keys, then all keys matching  the given key value will be removed.  :returns: Value?  :TODO: Think about return callback. Not all removed values are returned in a   Multi type structure. 
+```swift
+public func removeValueForKey(key: Key) -> Value?
 ```
 ### removeAll
 Remove all nodes from the tree. 
 ```swift
 public func removeAll()
 ```
-### update
-Updates a node for the given key value. If the tree allows non-unique keys, then all keys matching the given key value will be updated. 
+### updateValue
+Updates a node for the given key value.  If the tree allows non-unique keys, then all keys matching  the given key value will be updated. 
 ```swift
-public func update(key: Key, value: Value?) -> Bool
+public func updateValue(value: Value?, forKey: Key) -> Bool
 ```
-### find
-Finds the first instance in a non-unique tree and only instance in isUnique tree of a given keyed node. 
+### findValueForKey
+Finds the first instance in a non-unique tree and only instance  in isUniquelyKeyed tree of a given keyed node. 
 ```swift
-public func find(key: Key) -> Value?
+public func findValueForKey(key: Key) -> Value?
 ```
 ### operator [0...count - 1]
-Allows array like access of the index. Items are kept in order, so when iterating through the items, they are returned in their ordeisRed form. 
+Allows array like access of the index.  Items are kept in order, so when iterating  through the items, they are returned in their  ordeisRed form. 
 ```swift
-public subscript(index: Int) -> Element
+public subscript(index: Int) -> (key: Key, value: Value?)
 ```
-### operator ["key 1"..."key 2"]
-Property key mapping. If the key type is a String, this feature allows access like a Dictionary. 
+### operator ["key1"..."keyN"]
+Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 
 ```swift
-public subscript(name: String) -> Value?
+public subscript(key: Key) -> Value?
 ```
 ### select
 Searches for a node based on the order statistic value. 
@@ -108,13 +128,13 @@ The clean up procedure needed to maintain the RedBlackTree balance.
 ```swift
 private func insertCleanUp(var z: RedBlackNode<Key, Value>)
 ```
-### internalRemove
-Removes a node with the given key value and returns that node. If the value does not exist, the sentinel is returned. 
+### internalRemoveValueForKey
+Removes a node with the given key value and returns that  node. If the value does not exist, the sentinel is returned. 
 ```swift
-private func internalRemove(key: Key) -> RedBlackNode<Key, Value>
+private func internalRemoveValueForKey(key: Key) -> RedBlackNode<Key, Value>
 ```
 ### removeCleanUp
-After a successful removal of a node, the RedBlackTree is rebalanced by this method. 
+After a successful removal of a node, the RedBlackTree  is rebalanced by this method. 
 ```swift
 private func removeCleanUp(var x: RedBlackNode<Key, Value>)
 ```
@@ -124,24 +144,24 @@ Finds the minimum keyed node.
 private func minimum(var x: RedBlackNode<Key, Value>) -> RedBlackNode<Key, Value>
 ```
 ### transplant
-Swaps two subtrees in the tree. 
+Swaps two subTrees in the tree. 
 ```swift
 private func transplant(u: RedBlackNode<Key, Value>, v: RedBlackNode<Key, Value>)
 ```
 ### leftRotate
-Rotates the nodes to satisfy the RedBlackTree balance property. 
+Rotates the nodes to satisfy the RedBlackTree  balance property. 
 ```swift
 private func leftRotate(x: RedBlackNode<Key, Value>)
 ```
 ### rightRotate
-Rotates the nodes to satisfy the RedBlackTree balance property. 
+Rotates the nodes to satisfy the RedBlackTree  balance property. 
 ```swift
 private func rightRotate(y: RedBlackNode<Key, Value>)
 ```
-### internalFindByKey
+### internalFindValueForKey
 Finds a node with a given key value. 
 ```swift
-private func internalFindByKey(key: Key) -> RedBlackNode<Key, Value>
+private func internalFindValueForKey(key: Key) -> RedBlackNode<Key, Value>
 ```
 ### internalSelect
 Internally searches for a node by the order statistic value. 

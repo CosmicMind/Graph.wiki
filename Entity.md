@@ -51,40 +51,50 @@ public subscript(name: String) -> AnyObject?
 ### properties
 Retrieves the Properties the Node is a part of. 
 ```swift
-public var properties: Tree<String, AnyObject>
+public var properties: OrderedDictionary<String, AnyObject>
 ```
 ### actions
-Retrieves a MultiTree of Action objects. Where the key * is the type of Action and the value is the Action instance. 
+Retrieves a MultiTree of Action objects. Where the key 
 ```swift
-public var actions: MultiTree<String, Action>
+is the type of Action and the value is the Action instance.
+    
+    public var actions: MultiTree<String, Action>
 ```
 ### actionsWhenSubject
-Retrieves a MultiTree of Action objects. Where the key is the type of Action and the value is the Action instance. The Actions included are those when the Entity is the subject of the Action. 
+Retrieves a MultiTree of Action objects. Where the key  is the type of Action and the value is the Action instance.  The Actions included are those when the Entity is the subject of 
 ```swift
-public var actionsWhenSubject: MultiTree<String, Action>
+the Action.
+    
+    public var actionsWhenSubject: MultiTree<String, Action>
 ```
 ### actionsWhenObject
-Retrieves a MultiTree of Action objects. Where the key is the type of Action and the value is the Action instance. The Actions included are those when the Entity is the object of the Action. 
+Retrieves a MultiTree of Action objects. Where the key  is the type of Action and the value is the Action instance.  The Actions included are those when the Entity is the object of  the Action.
 ```swift
-public var actionsWhenObject: MultiTree<String, Action>
+
+    public var actionsWhenObject: MultiTree<String, Action>
 ```
 ### bonds
-Retrieves a MultiTree of Bond objects. Where the key is the type of Bond and the value is the Bond instance. 
+Retrieves a MultiTree of Bond objects. Where the key  is the type of Bond and the value is the Bond instance.
 ```swift
-public var bonds: MultiTree<String, Bond>
+
+    public var bonds: MultiTree<String, Bond>
 ```
 ### bondsWhenSubject
-Retrieves a MultiTree of Bond objects. Where the key is the type of Bond and the value is the Bond instance. The Bonds included are those when the Entity is the subject of the Bond. 
+Retrieves a MultiTree of Bond objects. Where the key  is the type of Bond and the value is the Bond instance.  The Bonds included are those when the Entity is the subject of  the Bond.
 ```swift
-public var bondsWhenSubject: MultiTree<String, Bond>
+
+    public var bondsWhenSubject: MultiTree<String, Bond>
 ```
 ### bondsWhenObject
-Retrieves a MultiTree of Bond objects. Where the key is the type of Bond and the value is the Bond instance. The Bonds included are those when the Entity is the object of the Bond. 
+Retrieves a MultiTree of Bond objects. Where the key  is the type of Bond and the value is the Bond instance.  The Bonds included are those when the Entity is the object of  the Bond.
 ```swift
-public var bondsWhenObject: MultiTree<String, Bond>
+
+    public var bondsWhenObject: MultiTree<String, Bond>
 ```
 ### delete
-Marks the Model Object to be deleted from the Graph. 
+
 ```swift
-public func delete()
+Marks the Model Object to be deleted from the Graph.
+    
+    public func delete()
 ```

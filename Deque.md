@@ -4,12 +4,12 @@ Total number of items in the Deque.
 public var count: Int
 ```
 ### front
-Get the element at the front of the Deque and do not remove it. 
+Get the element at the front of the Deque  and do not remove it. 
 ```swift
 public var front: Element?
 ```
 ### back
-Get the element at the back of the Deque and do not remove it. 
+Get the element at the back of the Deque  and do not remove it. 
 ```swift
 public var back: Element?
 ```
@@ -29,7 +29,7 @@ Constructor.
 public init()
 ```
 ### generate
-Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes. 
+Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes. 
 ```swift
 public func generate() -> Generator
 ```
@@ -39,7 +39,7 @@ Insert a new element at the front of the Deque.
 public func insertAtFront(element: Element?)
 ```
 ### removeAtFront
-Get the element at the front of the Deque and remove it. 
+Get the element at the front of the Deque  and remove it. 
 ```swift
 public func removeAtFront() -> Element?
 ```
@@ -48,8 +48,8 @@ Insert a new element at the back of the Deque.
 ```swift
 public func insertAtBack(element: Element?)
 ```
-### Get the element at the back of the Deque
-and remove it. 
+### removeAtBack
+Get the element at the back of the Deque  and remove it. 
 ```swift
 public func removeAtBack() -> Element?
 ```

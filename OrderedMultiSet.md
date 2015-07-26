@@ -1,15 +1,15 @@
 ### description
-Conforms to the Printable Protocol. Outputs the data in the OrderedMultiSet in a readable format. 
+Conforms to the Printable Protocol. Outputs the  data in the OrderedMultiSet in a readable format. 
 ```swift
 public var description: String
 ```
 ### first
-Get the first node value in the tree, this is the first node based on the order of keys where k1 <= k2 <= K3 ... <= Kn 
+Get the first node value in the tree, this is  the first node based on the order of keys where  k1 <= k2 <= K3 ... <= Kn 
 ```swift
 public var first: Element?
 ```
 ### last
-Get the last node value in the tree, this is the last node based on the order of keys where k1 <= k2 <= K3 ... <= Kn 
+Get the last node value in the tree, this is  the last node based on the order of keys where  k1 <= k2 <= K3 ... <= Kn 
 ```swift
 public var last: Element?
 ```
@@ -44,12 +44,12 @@ Constructor
 public convenience init(members: Array<Element>)
 ```
 ### generate
-Conforms to the SequenceType Protocol. Returns the next value in the sequence of nodes using index values [0...n-1]. 
+Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes using  index values [0...n-1]. 
 ```swift
 public func generate() -> Generator
 ```
 ### operator [0...count - 1]
-Allows array like access of the index. Items are kept in order, so when iterating through the items, they are returned in their ordered form. 
+Allows array like access of the index.  Items are kept in order, so when iterating  through the items, they are returned in their  ordered form. 
 ```swift
 public subscript(index: Int) -> Element
 ```
