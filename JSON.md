@@ -16,27 +16,27 @@ public var dataValue: NSData?
 ### parse
 Parse a JSON block. 
 ```swift
-public class func parse(data: NSData!, inout error: NSError?) -> JSON?
+public class func parse(data: NSData, inout error: NSError?) -> JSON?
 ```
 ### parse
 Parse a JSON block. 
 ```swift
-public class func parse(json: String!, inout error: NSError?) -> JSON?
+public class func parse(json: String, inout error: NSError?) -> JSON?
 ```
 ### serialize
 Serialize an object. 
 ```swift
-public class func serialize(object: AnyObject!, inout error: NSError?) -> NSData?
+public class func serialize(object: AnyObject, inout error: NSError?) -> NSData?
 ```
 ### stringify
 Stringify an object. 
 ```swift
-public class func stringify(object: AnyObject!, inout error: NSError?) -> String?
+public class func stringify(object: AnyObject, inout error: NSError?) -> String?
 ```
 ### init
 Constructor. 
 ```swift
-public init(value: AnyObject!)
+public init(value: AnyObject)
 ```
 ### description
 Conforms to the Printable Protocol. Outputs the  data in the OrderedSet in a readable format. 

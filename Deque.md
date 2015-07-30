@@ -36,7 +36,7 @@ public func generate() -> Generator
 ### insertAtFront
 Insert a new element at the front of the Deque. 
 ```swift
-public func insertAtFront(element: Element?)
+public func insertAtFront(element: Element)
 ```
 ### removeAtFront
 Get the element at the front of the Deque  and remove it. 
@@ -46,7 +46,7 @@ public func removeAtFront() -> Element?
 ### insertAtBack
 Insert a new element at the back of the Deque. 
 ```swift
-public func insertAtBack(element: Element?)
+public func insertAtBack(element: Element)
 ```
 ### removeAtBack
 Get the element at the back of the Deque  and remove it. 

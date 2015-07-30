@@ -66,7 +66,7 @@ public func removeAll()
 ### insertAtFront
 Insert a new element at the front  of the List. 
 ```swift
-public func insertAtFront(element: Element?)
+public func insertAtFront(element: Element)
 ```
 ### removeAtFront
 Remove the element at the front of the List  and return the element at the poistion. 
@@ -76,7 +76,7 @@ public func removeAtFront() -> Element?
 ### insertAtBack
 Insert a new element at the back  of the List. 
 ```swift
-public func insertAtBack(element: Element?)
+public func insertAtBack(element: Element)
 ```
 ### removeAtBack
 Remove the element at the back of the List  and return the element at the poistion. 
@@ -96,12 +96,12 @@ public func cursorToBack()
 ### insertBeforeCursor
 Insert a new element before the cursor position. 
 ```swift
-public func insertBeforeCursor(element: Element?)
+public func insertBeforeCursor(element: Element)
 ```
 ### insertAfterCursor
 Insert a new element after the cursor position. 
 ```swift
-public func insertAfterCursor(element: Element?)
+public func insertAfterCursor(element: Element)
 ```
 ### removeAtCursor
 Removes the element at the cursor position. 

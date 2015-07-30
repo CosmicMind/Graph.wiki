@@ -31,7 +31,7 @@ public func generate() -> Generator
 ### push
 Insert a new element at the top of the Stack. 
 ```swift
-public func push(element: Element?)
+public func push(element: Element)
 ```
 ### pop
 Get the latest element at the top of  the Stack and remove it from the  Stack. 
