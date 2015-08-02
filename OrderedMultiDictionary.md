@@ -29,12 +29,12 @@ Conforms to the CollectionType Protocol.
 public var endIndex: Int
 ```
 ### keys
-Returns an array of the key values in ordered.  :returns: Array Key 
+Returns an array of the key values in ordered.  :returns: OrderedMultiSet<Key> 
 ```swift
-public var keys: Array<Key>
+public var keys: OrderedMultiSet<Key>
 ```
 ### values
-Returns an array of the values that are ordered based  on the key ordering.  :returns: Array Value 
+Returns an array of the values that are ordered based  on the key ordering.  :returns: Array<Value> 
 ```swift
 public var values: Array<Value>
 ```

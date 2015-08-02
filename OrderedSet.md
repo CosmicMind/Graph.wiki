@@ -53,6 +53,16 @@ Allows array like access of the index.  Items are kept in order, so when iterati
 ```swift
 public subscript(index: Int) -> Element
 ```
+### contains
+A boolean check if values exists   in the set. 
+```swift
+public func contains(members: Element...) -> Bool
+```
+### contains
+A boolean check if an array of values exist   in the set. 
+```swift
+public func contains(members: Array<Element>) -> Bool
+```
 ### countOf
 Conforms to ProbabilityType protocol. 
 ```swift
