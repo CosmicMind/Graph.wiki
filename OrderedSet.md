@@ -98,36 +98,6 @@ Remove all nodes from the tree.
 ```swift
 public func removeAll()
 ```
-### isDisjointWith
-Returns true if no members in the set are in a finite sequence of Sets. 
-```swift
-public func isDisjointWith(sets: OrderedSet<Element>...) -> Bool
-```
-### isDisjointWith
-Returns true if no members in the set are in a finite sequence of Sets. 
-```swift
-public func isDisjointWith(sets: Array<OrderedSet<Element>>) -> Bool
-```
-### subtract
-Return a new set with elements in this set that do not occur in a finite sequence of Sets. 
-```swift
-public func subtract(sets: OrderedSet<Element>...) -> OrderedSet<Element>
-```
-### subtract
-Return a new set with elements in this set that do not occur in a finite sequence of Sets. 
-```swift
-public func subtract(sets: Array<OrderedSet<Element>>) -> OrderedSet<Element>
-```
-### subtractInPlace
-Remove all members in the set that occur in a finite sequence of Sets. 
-```swift
-public func subtractInPlace(sets: OrderedSet<Element>...)
-```
-### subtractInPlace
-Remove all members in the set that occur in a finite sequence of Sets. 
-```swift
-public func subtractInPlace(sets: Array<OrderedSet<Element>>)
-```
 ### intersect
 Return a new set with elements common to this set and a finite sequence of Sets. 
 ```swift
@@ -168,20 +138,50 @@ Insert elements of a finite sequence of Sets.
 ```swift
 public func unionInPlace(sets: Array<OrderedSet<Element>>)
 ```
+### subtract
+Return a new set with elements in this set that do not occur in a finite sequence of Sets. 
+```swift
+public func subtract(sets: OrderedSet<Element>...) -> OrderedSet<Element>
+```
+### subtract
+Return a new set with elements in this set that do not occur in a finite sequence of Sets. 
+```swift
+public func subtract(sets: Array<OrderedSet<Element>>) -> OrderedSet<Element>
+```
+### subtractInPlace
+Remove all members in the set that occur in a finite sequence of Sets. 
+```swift
+public func subtractInPlace(sets: OrderedSet<Element>...)
+```
+### subtractInPlace
+Remove all members in the set that occur in a finite sequence of Sets. 
+```swift
+public func subtractInPlace(sets: Array<OrderedSet<Element>>)
+```
+### isDisjointWith
+Returns true if no members in the set are in a finite sequence of Sets. 
+```swift
+public func isDisjointWith(sets: OrderedSet<Element>...) -> Bool
+```
+### isDisjointWith
+Returns true if no members in the set are in a finite sequence of Sets. 
+```swift
+public func isDisjointWith(sets: Array<OrderedSet<Element>>) -> Bool
+```
 ### isSubsetOf
 Returns true if the set is a subset of a finite sequence as a Set. 
 ```swift
 public func isSubsetOf(set: OrderedSet<Element>) -> Bool
 ```
-### isSupersetOf
-Returns true if the set is a superset of a finite sequence as a Set. 
-```swift
-public func isSupersetOf(set: OrderedSet<Element>) -> Bool
-```
 ### isStrictSubsetOf
 Returns true if the set is a subset of a finite sequence as a Set but not equal. 
 ```swift
 public func isStrictSubsetOf(set: OrderedSet<Element>) -> Bool
+```
+### isSupersetOf
+Returns true if the set is a superset of a finite sequence as a Set. 
+```swift
+public func isSupersetOf(set: OrderedSet<Element>) -> Bool
 ```
 ### isStrictSupersetOf
 Returns true if the set is a superset of a finite sequence as a Set but not equal. 
