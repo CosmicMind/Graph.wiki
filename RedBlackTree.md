@@ -88,6 +88,11 @@ Removes a node from the tree based on the key value given.  If the tree allows n
 ```swift
 public func removeValueForKey(key: Key) -> Value?
 ```
+### removeInstanceOfValueForKey
+Removes a single instance of a value for a key. This is  important when using non-unique keys. One a single instance of the key  is removed reather than all.  :returns: Value? 
+```swift
+public func removeInstanceOfValueForKey(key: Key) -> Value?
+```
 ### removeAll
 Remove all nodes from the tree. 
 ```swift
@@ -96,7 +101,7 @@ public func removeAll()
 ### updateValue
 Updates a node for the given key value.  If the tree allows non-unique keys, then all keys matching  the given key value will be updated. 
 ```swift
-public func updateValue(value: Value?, forKey: Key) -> Bool
+public func updateValue(value: Value?, forKey: Key)
 ```
 ### findValueForKey
 Finds the first instance in a non-unique tree and only instance  in isUniquelyKeyed tree of a given keyed node. 
@@ -112,11 +117,6 @@ public subscript(index: Int) -> (key: Key, value: Value?)
 Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 
 ```swift
 public subscript(key: Key) -> Value?
-```
-### select
-Searches for a node based on the order statistic value. 
-```swift
-internal func select(x: RedBlackNode<Key, Value>, order: Int) -> RedBlackNode<Key, Value>
 ```
 ### internalInsert
 Insert a new node with the given key and value. 
@@ -172,6 +172,11 @@ private func internalSelect(x: RedBlackNode<Key, Value>, order: Int) -> RedBlack
 Traverses the Tree while counting number of times a key appears. 
 ```swift
 private func internalCount(key: Key, node: RedBlackNode<Key, Value>, inout count: Int)
+```
+### internalUpdateValue
+Traverses the Tree and updates all the values that match the key. 
+```swift
+internal func internalUpdateValue(value: Value?, forKey: Key, node: RedBlackNode<Key, Value>)
 ```
 ### validateIndex
 Checks the validation of the index being within range of 0...n-1. 

@@ -101,7 +101,7 @@ public func removeAll()
 ### updateValue
 Updates a node for the given key value.  All keys matching the given key value will be updated. 
 ```swift
-public func updateValue(value: Value?, forKey: Key) -> Bool
+public func updateValue(value: Value?, forKey: Key)
 ```
 ### findValueForKey
 Finds the value for key passed.  :param: key Key The key to find.  :returns: Value? 
@@ -118,8 +118,8 @@ Accepts an array of keys and returns a subset  OrderedMultiDictionary with the g
 ```swift
 public func search(keys: Array<Key>) -> OrderedMultiDictionary<Key, Value>
 ```
-### subOrderedMultiDictionary
+### traverse
 Traverses the OrderedMultiDictionary, looking for a key match. 
 ```swift
-internal func subOrderedMultiDictionary(key: Key, node: RedBlackNode<Key, Value>, inout dict: OrderedMultiDictionary<Key, Value>)
+internal func traverse(key: Key, node: RedBlackNode<Key, Value>, inout dict: OrderedMultiDictionary<Key, Value>)
 ```

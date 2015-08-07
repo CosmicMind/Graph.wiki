@@ -49,7 +49,7 @@ Removes a Group name from the list of Groups if it exists.  :returns: Bool
 public func removeGroup(name: String) -> Bool
 ```
 ### properties
-Retrieves the Properties the Node is a part of.  :returns: Tree<String, AnyObject> 
+Retrieves the Properties the Node is a part of.  :returns: OrderedDictionary<String, AnyObject> 
 ```swift
 public var properties: OrderedDictionary<String, AnyObject>
 ```
@@ -59,18 +59,18 @@ Allows for Dictionary style coding, which maps to the wrapped Model Object prope
 public subscript(name: String) -> AnyObject?
 ```
 ### subjects
-Retrieves a MultiTree of Entity Objects. Where the key is the type  of Entity, and the value is the Entity instance.  :returns:
+Retrieves an OrderedMultiDictionary of Entity Objects. Where the key is the type  of Entity, and the value is the Entity instance.  :returns:
 ```swift
-MultiTree<String, Entity>
+OrderedMultiDictionary<String, Entity>
     
-    public var subjects: MultiTree<String, Entity>
+    public var subjects: OrderedMultiDictionary<String, Entity>
 ```
 ### objects
-Retrieves a MultiTree of Entity Objects. Where the key is the type  of Entity, and the value is the Entity instance.  :returns:
+Retrieves an OrderedMultiDictionary of Entity Objects. Where the key is the type  of Entity, and the value is the Entity instance.  :returns:
 ```swift
-MultiTree<String, Entity>
+OrderedMultiDictionary<String, Entity>
     
-    public var objects: MultiTree<String, Entity>
+    public var objects: OrderedMultiDictionary<String, Entity>
 ```
 ### addSubject
 Adds a Entity Model Object to the Subject Set.  :returns:

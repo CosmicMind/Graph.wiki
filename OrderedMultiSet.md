@@ -36,12 +36,12 @@ public override init()
 ### init
 Constructor 
 ```swift
-public convenience init(members: Element...)
+public convenience init(elements: Element...)
 ```
 ### init
 Constructor 
 ```swift
-public convenience init(members: Array<Element>)
+public convenience init(elements: Array<Element>)
 ```
 ### generate
 Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes using  index values [0...n-1]. 
@@ -56,42 +56,42 @@ public subscript(index: Int) -> Element
 ### contains
 A boolean check if values exists  in the set. 
 ```swift
-public func contains(members: Element...) -> Bool
+public func contains(elements: Element...) -> Bool
 ```
 ### contains
 A boolean check if an array of values exist  in the set. 
 ```swift
-public func contains(members: Array<Element>) -> Bool
+public func contains(elements: Array<Element>) -> Bool
 ```
 ### countOf
 Conforms to ProbabilityType protocol. 
 ```swift
-public override func countOf(members: Element...) -> Int
+public override func countOf(elements: Element...) -> Int
 ```
 ### countOf
 Conforms to ProbabilityType protocol. 
 ```swift
-public override func countOf(members: Array<Element>) -> Int
+public override func countOf(elements: Array<Element>) -> Int
 ```
 ### insert
-Inserts new members into the OrderedMultiSet. 
+Inserts new elements into the OrderedMultiSet. 
 ```swift
-public func insert(members: Element...)
+public func insert(elements: Element...)
 ```
 ### insert
-Inserts new members into the OrderedMultiSet. 
+Inserts new elements into the OrderedMultiSet. 
 ```swift
-public func insert(members: Array<Element>)
+public func insert(elements: Array<Element>)
 ```
 ### remove
-Removes members from the OrderedMultiSet. 
+Removes elements from the OrderedMultiSet. 
 ```swift
-public func remove(members: Element...)
+public func remove(elements: Element...) -> OrderedMultiSet<Element>
 ```
 ### remove
-Removes members from the OrderedMultiSet. 
+Removes elements from the OrderedMultiSet. 
 ```swift
-public func remove(members: Array<Element>)
+public func remove(elements: Array<Element>) -> OrderedMultiSet<Element>
 ```
 ### removeAll
 Remove all nodes from the tree. 
@@ -114,7 +114,7 @@ Insert elements of a finite sequence of Sets.
 public func intersectInPlace(sets: OrderedMultiSet<Element>...)
 ```
 ### intersectInPlace
-Remove any members of this set that aren't also in a finite sequence of Sets. 
+Remove any elements of this set that aren't also in a finite sequence of Sets. 
 ```swift
 public func intersectInPlace(sets: Array<OrderedMultiSet<Element>>)
 ```
@@ -149,24 +149,44 @@ Return a new set with elements in this set that do not occur in a finite sequenc
 public func subtract(sets: Array<OrderedMultiSet<Element>>) -> OrderedMultiSet<Element>
 ```
 ### subtractInPlace
-Remove all members in the set that occur in a finite sequence of Sets. 
+Remove all elements in the set that occur in a finite sequence of Sets. 
 ```swift
 public func subtractInPlace(sets: OrderedMultiSet<Element>...)
 ```
 ### subtractInPlace
-Remove all members in the set that occur in a finite sequence of Sets. 
+Remove all elements in the set that occur in a finite sequence of Sets. 
 ```swift
 public func subtractInPlace(sets: Array<OrderedMultiSet<Element>>)
 ```
+### exclusiveOr
+Return a new set with elements that are either in the set or a finite sequence but do not occur in both. 
+```swift
+public func exclusiveOr(sets: OrderedMultiSet<Element>...) -> OrderedMultiSet<Element>
+```
+### exclusiveOr
+Return a new set with elements that are either in the set or a finite sequence but do not occur in both. 
+```swift
+public func exclusiveOr(var sets: Array<OrderedMultiSet<Element>>) -> OrderedMultiSet<Element>
+```
+### exclusiveOrInPlace
+For each element of a finite sequence, remove it from the set if it is a  common element, otherwise add it to the set. Repeated elements of the sequence will be  ignored. 
+```swift
+public func exclusiveOrInPlace(sets: OrderedMultiSet<Element>...)
+```
+### exclusiveOrInPlace
+For each element of a finite sequence, remove it from the set if it is a  common element, otherwise add it to the set. Repeated elements of the sequence will be  ignored. 
+```swift
+public func exclusiveOrInPlace(sets: Array<OrderedMultiSet<Element>>)
+```
 ### isDisjointWith
-Returns true if no members in the set are in a finite sequence of Sets. 
+Returns true if no elements in the set are in a finite sequence of Sets. 
 ```swift
 public func isDisjointWith(sets: OrderedMultiSet<Element>...) -> Bool
 ```
 ### isDisjointWith
-Returns true if no members in the set are in a finite sequence of Sets. 
+Returns true if no elements in the set are in a finite sequence of Sets. 
 ```swift
-public func isDisjointWith(sets: Array<OrderedMultiSet<Element>>) -> Bool
+public func isDisjointWith(var sets: Array<OrderedMultiSet<Element>>) -> Bool
 ```
 ### isSubsetOf
 Returns true if the set is a subset of a finite sequence as a Set. 

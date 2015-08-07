@@ -59,42 +59,42 @@ Retrieves the Properties the Node is a part of.
 public var properties: OrderedDictionary<String, AnyObject>
 ```
 ### actions
-Retrieves a MultiTree of Action objects. Where the key 
+Retrieves an OrderedMultiDictionary of Action objects. Where the key 
 ```swift
 is the type of Action and the value is the Action instance.
     
-    public var actions: MultiTree<String, Action>
+    public var actions: OrderedMultiDictionary<String, Action>
 ```
 ### actionsWhenSubject
-Retrieves a MultiTree of Action objects. Where the key  is the type of Action and the value is the Action instance.  The Actions included are those when the Entity is the subject of 
+Retrieves an OrderedMultiDictionary of Action objects. Where the key  is the type of Action and the value is the Action instance.  The Actions included are those when the Entity is the subject of 
 ```swift
 the Action.
     
-    public var actionsWhenSubject: MultiTree<String, Action>
+    public var actionsWhenSubject: OrderedMultiDictionary<String, Action>
 ```
 ### actionsWhenObject
-Retrieves a MultiTree of Action objects. Where the key  is the type of Action and the value is the Action instance.  The Actions included are those when the Entity is the object of  the Action.
+Retrieves an OrderedMultiDictionary of Action objects. Where the key  is the type of Action and the value is the Action instance.  The Actions included are those when the Entity is the object of  the Action.
 ```swift
 
-    public var actionsWhenObject: MultiTree<String, Action>
+    public var actionsWhenObject: OrderedMultiDictionary<String, Action>
 ```
 ### bonds
-Retrieves a MultiTree of Bond objects. Where the key  is the type of Bond and the value is the Bond instance.
+Retrieves an OrderedMultiDictionary of Bond objects. Where the key  is the type of Bond and the value is the Bond instance.
 ```swift
 
-    public var bonds: MultiTree<String, Bond>
+    public var bonds: OrderedMultiDictionary<String, Bond>
 ```
 ### bondsWhenSubject
-Retrieves a MultiTree of Bond objects. Where the key  is the type of Bond and the value is the Bond instance.  The Bonds included are those when the Entity is the subject of  the Bond.
+Retrieves a MultiDictionary of Bond objects. Where the key  is the type of Bond and the value is the Bond instance.  The Bonds included are those when the Entity is the subject of  the Bond.
 ```swift
 
-    public var bondsWhenSubject: MultiTree<String, Bond>
+    public var bondsWhenSubject: OrderedMultiDictionary<String, Bond>
 ```
 ### bondsWhenObject
-Retrieves a MultiTree of Bond objects. Where the key  is the type of Bond and the value is the Bond instance.  The Bonds included are those when the Entity is the object of  the Bond.
+Retrieves an OrderedMultiDictionary of Bond objects. Where the key  is the type of Bond and the value is the Bond instance.  The Bonds included are those when the Entity is the object of  the Bond.
 ```swift
 
-    public var bondsWhenObject: MultiTree<String, Bond>
+    public var bondsWhenObject: OrderedMultiDictionary<String, Bond>
 ```
 ### delete
 
