@@ -31,12 +31,12 @@ public var endIndex: Int
 ### keys
 Returns an array of the key values in ordered.  :returns: OrderedMultiSet<Key> 
 ```swift
-public var keys: OrderedMultiSet<Key>
+public var keys: OrderedKey
 ```
 ### values
 Returns an array of the values that are ordered based  on the key ordering.  :returns: Array<Value> 
 ```swift
-public var values: Array<Value>
+public var values: OrderedValue
 ```
 ### init
 Constructor. 
@@ -68,6 +68,16 @@ Allows array like access of the index.  Items are kept in order, so when iterati
 ```swift
 public subscript(index: Int) -> (key: Key, value: Value?)
 ```
+### indexOf
+Returns the Index of a given member, or nil if the member is not present in the set. 
+```swift
+public func indexOf(keys: Key...) -> OrderedIndex
+```
+### indexOf
+Returns the Index of a given member, or nil if the member is not present in the set. 
+```swift
+public func indexOf(keys: Array<Key>) -> OrderedIndex
+```
 ### countOf
 Conforms to ProbabilityType protocol. 
 ```swift
@@ -77,6 +87,11 @@ public override func countOf(keys: Key...) -> Int
 Conforms to ProbabilityType protocol. 
 ```swift
 public override func countOf(keys: Array<Key>) -> Int
+```
+### insert
+Insert a key / value pair. 
+```swift
+public func insert(key: Key, value: Value?) -> Bool
 ```
 ### insert
 Inserts a list of (Key, Value?) pairs.  :param: elements (Key, Value?)... Elements to insert. 

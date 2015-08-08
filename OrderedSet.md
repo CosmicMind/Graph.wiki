@@ -53,6 +53,16 @@ Allows array like access of the index.  Items are kept in order, so when iterati
 ```swift
 public subscript(index: Int) -> Element
 ```
+### indexOf
+Returns the Index of a given member, or nil if the member is not present in the set. 
+```swift
+public func indexOf(elements: Element...) -> OrderedIndex
+```
+### indexOf
+Returns the Index of a given member, or nil if the member is not present in the set. 
+```swift
+public func indexOf(elements: Array<Element>) -> OrderedIndex
+```
 ### contains
 A boolean check if values exists   in the set. 
 ```swift

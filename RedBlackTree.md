@@ -69,7 +69,7 @@ Conforms to ProbabilityType protocol.
 public override func countOf(keys: Array<Key>) -> Int
 ```
 ### insert
-Insert a node in the tree. 
+Insert a key / value pair. 
 ```swift
 public func insert(key: Key, value: Value?) -> Bool
 ```
@@ -112,6 +112,16 @@ public func findValueForKey(key: Key) -> Value?
 Allows array like access of the index.  Items are kept in order, so when iterating  through the items, they are returned in their  ordeisRed form. 
 ```swift
 public subscript(index: Int) -> (key: Key, value: Value?)
+```
+### indexOf
+Returns the Index of a given member, or nil if the member is not present in the set. 
+```swift
+public func indexOf(keys: Key...) -> RedBlackTree<Key, Int>
+```
+### indexOf
+Returns the Index of a given member, or nil if the member is not present in the set. 
+```swift
+public func indexOf(keys: Array<Key>) -> RedBlackTree<Key, Int>
 ```
 ### operator ["key1"..."keyN"]
 Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 
@@ -158,10 +168,10 @@ Rotates the nodes to satisfy the RedBlackTree  balance property.
 ```swift
 private func rightRotate(y: RedBlackNode<Key, Value>)
 ```
-### internalFindValueForKey
+### internalFindNodeForKey
 Finds a node with a given key value. 
 ```swift
-private func internalFindValueForKey(key: Key) -> RedBlackNode<Key, Value>
+private func internalFindNodeForKey(key: Key) -> RedBlackNode<Key, Value>
 ```
 ### internalSelect
 Internally searches for a node by the order statistic value. 
@@ -176,7 +186,17 @@ private func internalCount(key: Key, node: RedBlackNode<Key, Value>, inout count
 ### internalUpdateValue
 Traverses the Tree and updates all the values that match the key. 
 ```swift
-internal func internalUpdateValue(value: Value?, forKey: Key, node: RedBlackNode<Key, Value>)
+private func internalUpdateValue(value: Value?, forKey: Key, node: RedBlackNode<Key, Value>)
+```
+### internalOrder
+Traverses the Tree for the internal order statistic of a key. 
+```swift
+private func internalOrder(var x: RedBlackNode<Key, Value>) -> Int
+```
+### traverseOrder
+Traverses the Tree, looking for a key match of order values. 
+```swift
+private func traverseOrder(key: Key, node: RedBlackNode<Key, Value>, inout tree: RedBlackTree<Key, Int>)
 ```
 ### validateIndex
 Checks the validation of the index being within range of 0...n-1. 
