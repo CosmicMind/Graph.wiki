@@ -1,15 +1,15 @@
 ### stringValue
-A string representation of  the JSON value.  :returns: String? 
+A string representation of  the JSON value. 
 ```swift
 public var stringValue: String?
 ```
 ### integerValue
-An integer prepresentation  of the JSON value.  :returns: Int? 
+An integer prepresentation  of the JSON value. 
 ```swift
 public var integerValue: Int?
 ```
 ### dataValue
-A serialized version of the  JSON value.  :returns: NSData? 
+A serialized version of the  JSON value. 
 ```swift
 public var dataValue: NSData?
 ```
@@ -44,12 +44,12 @@ Conforms to the Printable Protocol. Outputs the  data in the OrderedSet in a rea
 public var description: String
 ```
 ### operator [0...count - 1]
-Allows array like access of the index.  :returns: JSON? 
+Allows array like access of the index. 
 ```swift
 public subscript(index: Int) -> JSON?
 ```
 ### operator [key 1...key n]
-Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary.  :returns: JSON? 
+Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 
 ```swift
 public subscript(key: String) -> JSON?
 ```

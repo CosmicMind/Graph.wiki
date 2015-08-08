@@ -29,12 +29,12 @@ Conforms to the CollectionType Protocol.
 public var endIndex: Int
 ```
 ### keys
-Returns an array of the key values in ordered.  :returns: OrderedMultiDictionary.OrderedKey 
+Returns an array of the key values in ordered. 
 ```swift
 public var keys: OrderedMultiDictionary.OrderedKey
 ```
 ### values
-Returns an array of the values that are ordered based  on the key ordering.  :returns: OrderedMultiDictionary.OrderedValue 
+Returns an array of the values that are ordered based  on the key ordering. 
 ```swift
 public var values: OrderedMultiDictionary.OrderedValue
 ```
@@ -44,12 +44,12 @@ Constructor.
 public override init()
 ```
 ### init
-Constructor.  :param: elements (Key, Value?)... Initiates with a given list of elements. 
+Constructor. 
 ```swift
 public convenience init(elements: (Key, Value?)...)
 ```
 ### init
-Constructor.  :param: elements Array<(Key, Value?)> Initiates with a given array of elements. 
+Constructor. 
 ```swift
 public convenience init(elements: Array<(Key, Value?)>)
 ```
@@ -94,17 +94,17 @@ Insert a key / value pair.
 public func insert(key: Key, value: Value?) -> Bool
 ```
 ### insert
-Inserts a list of (Key, Value?) pairs.  :param: elements (Key, Value?)... Elements to insert. 
+Inserts a list of (Key, Value?) pairs. 
 ```swift
 public func insert(elements: (Key, Value?)...)
 ```
 ### insert
-Inserts an array of (Key, Value?) pairs.  :param: elements Array<(Key, Value?)> Elements to insert. 
+Inserts an array of (Key, Value?) pairs. 
 ```swift
 public func insert(elements: Array<(Key, Value?)>)
 ```
 ### removeValueForKey
-Removes a node from the tree based on the key value given.  If the tree allows non-unique keys, then all keys matching  the given key value will be removed.  :returns: Value? 
+Removes a node from the tree based on the key value given.  If the tree allows non-unique keys, then all keys matching  the given key value will be removed. 
 ```swift
 public func removeValueForKey(key: Key) -> Value?
 ```
@@ -119,7 +119,7 @@ Updates a node for the given key value.  All keys matching the given key value w
 public func updateValue(value: Value?, forKey: Key)
 ```
 ### findValueForKey
-Finds the value for key passed.  :param: key Key The key to find.  :returns: Value? 
+Finds the value for key passed. 
 ```swift
 public func findValueForKey(key: Key) -> Value?
 ```
