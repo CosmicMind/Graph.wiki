@@ -46,7 +46,7 @@ public convenience init(elements: Array<Element>)
 ### generate
 Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes using  index values [0...n-1]. 
 ```swift
-public func generate() -> Generator
+public func generate() -> OrderedSet.Generator
 ```
 ### operator [0...count - 1]
 Allows array like access of the index.  Items are kept in order, so when iterating  through the items, they are returned in their  ordered form. 
@@ -56,12 +56,12 @@ public subscript(index: Int) -> Element
 ### indexOf
 Returns the Index of a given member, or nil if the member is not present in the set. 
 ```swift
-public func indexOf(elements: Element...) -> OrderedIndex
+public func indexOf(elements: Element...) -> OrderedSet.OrderedIndex
 ```
 ### indexOf
 Returns the Index of a given member, or nil if the member is not present in the set. 
 ```swift
-public func indexOf(elements: Array<Element>) -> OrderedIndex
+public func indexOf(elements: Array<Element>) -> OrderedSet.OrderedIndex
 ```
 ### contains
 A boolean check if values exists   in the set. 

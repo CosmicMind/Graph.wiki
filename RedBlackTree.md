@@ -56,7 +56,7 @@ public init(uniqueKeys: Bool)
 ### generate
 Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes using  index values [0...n-1]. 
 ```swift
-public func generate() -> Generator
+public func generate() -> RedBlackTree.Generator
 ```
 ### countOf
 Conforms to ProbabilityType protocol. 
@@ -114,14 +114,14 @@ Allows array like access of the index.  Items are kept in order, so when iterati
 public subscript(index: Int) -> (key: Key, value: Value?)
 ```
 ### indexOf
-Returns the Index of a given member, or nil if the member is not present in the set. 
+Returns the Index of a given member, or nil if the member is not present in the set.  :returns: RedBlackTree.OrderedIndex 
 ```swift
-public func indexOf(keys: Key...) -> OrderedIndex
+public func indexOf(keys: Key...) -> RedBlackTree.OrderedIndex
 ```
 ### indexOf
-Returns the Index of a given member, or nil if the member is not present in the set. 
+Returns the Index of a given member, or nil if the member is not present in the set.  :returns: RedBlackTree.OrderedIndex 
 ```swift
-public func indexOf(keys: Array<Key>) -> OrderedIndex
+public func indexOf(keys: Array<Key>) -> RedBlackTree.OrderedIndex
 ```
 ### operator ["key1"..."keyN"]
 Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 

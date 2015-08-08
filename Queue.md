@@ -26,7 +26,7 @@ public init()
 ### generate
 Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes. 
 ```swift
-public func generate() -> Generator
+public func generate() -> Queue.Generator
 ```
 ### enqueue
 Insert a new element at the back of the Queue. 

@@ -29,14 +29,14 @@ Conforms to the CollectionType Protocol.
 public var endIndex: Int
 ```
 ### keys
-Returns an array of the key values in ordered.  :returns: OrderedMultiSet<Key> 
+Returns an array of the key values in ordered.  :returns: OrderedMultiDictionary.OrderedKey 
 ```swift
-public var keys: OrderedKey
+public var keys: OrderedMultiDictionary.OrderedKey
 ```
 ### values
-Returns an array of the values that are ordered based  on the key ordering.  :returns: Array<Value> 
+Returns an array of the values that are ordered based  on the key ordering.  :returns: OrderedMultiDictionary.OrderedValue 
 ```swift
-public var values: OrderedValue
+public var values: OrderedMultiDictionary.OrderedValue
 ```
 ### init
 Constructor. 
@@ -56,7 +56,7 @@ public convenience init(elements: Array<(Key, Value?)>)
 ### generate
 Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes using  index values [0...n-1]. 
 ```swift
-public func generate() -> Generator
+public func generate() -> OrderedMultiDictionary.Generator
 ```
 ### operator [key 1...key n]
 Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 
@@ -71,12 +71,12 @@ public subscript(index: Int) -> (key: Key, value: Value?)
 ### indexOf
 Returns the Index of a given member, or nil if the member is not present in the set. 
 ```swift
-public func indexOf(keys: Key...) -> OrderedIndex
+public func indexOf(keys: Key...) -> OrderedMultiDictionary.OrderedIndex
 ```
 ### indexOf
 Returns the Index of a given member, or nil if the member is not present in the set. 
 ```swift
-public func indexOf(keys: Array<Key>) -> OrderedIndex
+public func indexOf(keys: Array<Key>) -> OrderedMultiDictionary.OrderedIndex
 ```
 ### countOf
 Conforms to ProbabilityType protocol. 
@@ -126,15 +126,15 @@ public func findValueForKey(key: Key) -> Value?
 ### search
 Accepts a list of keys and returns a subset  OrderedMultiDictionary with the given values if they exist. 
 ```swift
-public func search(keys: Key...) -> OrderedMultiDictionary<Key, Value>
+public func search(keys: Key...) -> OrderedMultiDictionary.OrderedSearch
 ```
 ### search
 Accepts an array of keys and returns a subset  OrderedMultiDictionary with the given values if they exist. 
 ```swift
-public func search(keys: Array<Key>) -> OrderedMultiDictionary<Key, Value>
+public func search(keys: Array<Key>) -> OrderedMultiDictionary.OrderedSearch
 ```
 ### traverse
 Traverses the OrderedMultiDictionary, looking for a key match. 
 ```swift
-internal func traverse(key: Key, node: RedBlackNode<Key, Value>, inout dict: OrderedMultiDictionary<Key, Value>)
+internal func traverse(key: Key, node: OrderedMultiDictionary.OrderedNode, inout dict: OrderedMultiDictionary.OrderedSearch)
 ```

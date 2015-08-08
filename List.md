@@ -56,7 +56,7 @@ public init()
 ### generate
 Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes. 
 ```swift
-public func generate() -> Generator
+public func generate() -> List.Generator
 ```
 ### removeAll
 Removes all nodes from the List. 
