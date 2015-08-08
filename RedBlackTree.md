@@ -116,12 +116,12 @@ public subscript(index: Int) -> (key: Key, value: Value?)
 ### indexOf
 Returns the Index of a given member, or nil if the member is not present in the set. 
 ```swift
-public func indexOf(keys: Key...) -> RedBlackTree<Key, Int>
+public func indexOf(keys: Key...) -> OrderedIndex
 ```
 ### indexOf
 Returns the Index of a given member, or nil if the member is not present in the set. 
 ```swift
-public func indexOf(keys: Array<Key>) -> RedBlackTree<Key, Int>
+public func indexOf(keys: Array<Key>) -> OrderedIndex
 ```
 ### operator ["key1"..."keyN"]
 Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 
