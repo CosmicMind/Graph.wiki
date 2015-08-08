@@ -33,16 +33,6 @@ Conforms to the CollectionType Protocol.
 ```swift
 public var endIndex: Int
 ```
-### keys
-Returns an array of the key values in ordered. 
-```swift
-public var keys: Array<Key>
-```
-### values
-Returns an array of the values that are ordered based  on the key ordering. 
-```swift
-public var values: Array<Value>
-```
 ### init
 Constructor where the tree is guaranteed to store  non-unique keys. 
 ```swift

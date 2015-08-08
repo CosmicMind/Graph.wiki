@@ -29,7 +29,7 @@ Serialize an object.
 public class func serialize(object: AnyObject, inout error: NSError?) -> NSData?
 ```
 ### stringify
-Stringify an object. 
+Stringify an object.  :Returns: String? 
 ```swift
 public class func stringify(object: AnyObject, inout error: NSError?) -> String?
 ```
