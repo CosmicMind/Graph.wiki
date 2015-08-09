@@ -73,10 +73,15 @@ Inserts an array of (Key, Value?) pairs.
 ```swift
 public func insert(nodes: Array<(Key, Value?)>)
 ```
-### removeValueForKey
+### removeValueForKeys
 Removes a node from the tree based on the key value given.  If the tree allows non-unique keys, then all keys matching  the given key value will be removed. 
 ```swift
-public func removeValueForKey(key: Key) -> Value?
+public func removeValueForKeys(keys: Key...) -> RedBlackTree<Key, Value>?
+```
+### removeValueForKeys
+Removes a key / value pairs from the tree based on the key given.  If the tree allows non-unique keys, then all keys matching  the given key will be removed. 
+```swift
+public func removeValueForKeys(keys: Array<Key>) -> RedBlackTree<Key, Value>?
 ```
 ### removeInstanceOfValueForKey
 Removes a single instance of a value for a key. This is  important when using non-unique keys. One a single instance of the key  is removed reather than all. 

@@ -103,10 +103,15 @@ Inserts an array of (Key, Value?) pairs.
 ```swift
 public func insert(elements: Array<(Key, Value?)>)
 ```
-### removeValueForKey
-Removes a node from the tree based on the key value given.  If the tree allows non-unique keys, then all keys matching  the given key value will be removed. 
+### removeValueForKeys
+Removes key / value pairs based on the key value given. 
 ```swift
-public func removeValueForKey(key: Key) -> Value?
+public func removeValueForKeys(keys: Key...) -> OrderedMultiDictionary<Key, Value>?
+```
+### removeValueForKeys
+Removes key / value pairs based on the key value given. 
+```swift
+public func removeValueForKeys(keys: Array<Key>) -> OrderedMultiDictionary<Key, Value>?
 ```
 ### removeAll
 Remove all nodes from the tree. 

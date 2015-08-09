@@ -96,12 +96,12 @@ public func insert(elements: Array<Element>)
 ### remove
 Removes elements from the OrderedSet. 
 ```swift
-public func remove(elements: Element...) -> OrderedSet<Element>
+public func remove(elements: Element...) -> OrderedSet<Element>?
 ```
 ### remove
 Removes elements from the OrderedSet. 
 ```swift
-public func remove(elements: Array<Element>) -> OrderedSet<Element>
+public func remove(elements: Array<Element>) -> OrderedSet<Element>?
 ```
 ### removeAll
 Remove all nodes from the tree. 
