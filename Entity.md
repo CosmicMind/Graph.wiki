@@ -61,45 +61,35 @@ public var properties: OrderedDictionary<String, AnyObject>
 ### actions
 Retrieves an OrderedMultiDictionary of Action objects. Where the key 
 ```swift
-is the type of Action and the value is the Action instance.
-    
-    public var actions: OrderedMultiDictionary<String, Action>
+public var actions: OrderedMultiDictionary<String, Action>
 ```
 ### actionsWhenSubject
 Retrieves an OrderedMultiDictionary of Action objects. Where the key  is the type of Action and the value is the Action instance.  The Actions included are those when the Entity is the subject of 
 ```swift
-the Action.
-    
-    public var actionsWhenSubject: OrderedMultiDictionary<String, Action>
+public var actionsWhenSubject: OrderedMultiDictionary<String, Action>
 ```
 ### actionsWhenObject
 Retrieves an OrderedMultiDictionary of Action objects. Where the key  is the type of Action and the value is the Action instance.  The Actions included are those when the Entity is the object of  the Action.
 ```swift
-
-    public var actionsWhenObject: OrderedMultiDictionary<String, Action>
+public var actionsWhenObject: OrderedMultiDictionary<String, Action>
 ```
 ### bonds
 Retrieves an OrderedMultiDictionary of Bond objects. Where the key  is the type of Bond and the value is the Bond instance.
 ```swift
-
-    public var bonds: OrderedMultiDictionary<String, Bond>
+public var bonds: OrderedMultiDictionary<String, Bond>
 ```
 ### bondsWhenSubject
 Retrieves a MultiDictionary of Bond objects. Where the key  is the type of Bond and the value is the Bond instance.  The Bonds included are those when the Entity is the subject of  the Bond.
 ```swift
-
-    public var bondsWhenSubject: OrderedMultiDictionary<String, Bond>
+public var bondsWhenSubject: OrderedMultiDictionary<String, Bond>
 ```
 ### bondsWhenObject
 Retrieves an OrderedMultiDictionary of Bond objects. Where the key  is the type of Bond and the value is the Bond instance.  The Bonds included are those when the Entity is the object of  the Bond.
 ```swift
-
-    public var bondsWhenObject: OrderedMultiDictionary<String, Bond>
+public var bondsWhenObject: OrderedMultiDictionary<String, Bond>
 ```
 ### delete
 
 ```swift
-Marks the Model Object to be deleted from the Graph.
-    
-    public func delete()
+public func delete()
 ```

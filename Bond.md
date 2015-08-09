@@ -1,7 +1,7 @@
 ### init
 
 ```swift
-internal init(bond: ManagedBond!)
+internal init(bond: ManagedBond)
 ```
 ### init
 An initializer for the wrapped Model Object with a given type. 
@@ -61,21 +61,15 @@ public var properties: OrderedDictionary<String, AnyObject>
 ### subject
 
 ```swift
-Retrieves an Entity Object.
-    
-    public var subject: Entity?
+public var subject: Entity?
 ```
 ### object
 
 ```swift
-Retrieves an Entity Object.
-    
-    public var object: Entity?
+public var object: Entity?
 ```
 ### delete
 
 ```swift
-Marks the Model Object to be deleted from the Graph.
-    
-    public func delete()
+public func delete()
 ```

@@ -11,23 +11,17 @@ internal subscript(name: String) -> AnyObject?
 ### addGroup
 
 ```swift
-Adds a Group name to the list of Groups if it does not exist.
-    
-    internal func addGroup(name: String!) -> Bool
+internal func addGroup(name: String!) -> Bool
 ```
 ### hasGroup
 
 ```swift
-Checks whether the Node is a part of the Group name passed or not.
-    
-    internal func hasGroup(name: String!) -> Bool
+internal func hasGroup(name: String!) -> Bool
 ```
 ### removeGroup
 
 ```swift
-Removes a Group name from the list of Groups if it exists.
-    
-    internal func removeGroup(name: String!) -> Bool
+internal func removeGroup(name: String!) -> Bool
 ```
 ### delete
 Marks the Model Object to be deleted from the Graph. 

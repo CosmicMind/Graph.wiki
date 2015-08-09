@@ -1,7 +1,7 @@
 ### init
 
 ```swift
-internal init(action: ManagedAction!)
+internal init(action: ManagedAction)
 ```
 ### init
 An initializer for the wrapped Model Object with a given type. 
@@ -61,30 +61,22 @@ public subscript(name: String) -> AnyObject?
 ### subjects
 Retrieves an OrderedMultiDictionary of Entity Objects. Where the key is the type  of Entity, and the value is the Entity instance. 
 ```swift
-OrderedMultiDictionary<String, Entity>
-    
-    public var subjects: OrderedMultiDictionary<String, Entity>
+public var subjects: OrderedMultiDictionary<String, Entity>
 ```
 ### objects
 Retrieves an OrderedMultiDictionary of Entity Objects. Where the key is the type  of Entity, and the value is the Entity instance. 
 ```swift
-OrderedMultiDictionary<String, Entity>
-    
-    public var objects: OrderedMultiDictionary<String, Entity>
+public var objects: OrderedMultiDictionary<String, Entity>
 ```
 ### addSubject
 Adds a Entity Model Object to the Subject Set. 
 ```swift
-Bool
-    
-    public func addSubject(entity: Entity!) -> Bool
+public func addSubject(entity: Entity!) -> Bool
 ```
 ### removeSubject
 Removes a Entity Model Object from the Subject Set. 
 ```swift
-Bool
-    
-    public func removeSubject(entity: Entity!) -> Bool
+public func removeSubject(entity: Entity!) -> Bool
 ```
 ### hasSubject
 Checks if a Entity exists in the Subjects Set. 
@@ -94,16 +86,12 @@ public func hasSubject(entity: Entity!) -> Bool
 ### addObject
 Adds a Entity Object to the Object Set. 
 ```swift
-Bool
-    
-    public func addObject(entity: Entity!) -> Bool
+public func addObject(entity: Entity!) -> Bool
 ```
 ### removeObject
 Removes a Entity Model Object from the Object Set. 
 ```swift
-Bool
-    
-    public func removeObject(entity: Entity!) -> Bool
+public func removeObject(entity: Entity!) -> Bool
 ```
 ### hasObject
 Checks if a Entity exists in the Objects Set. 
@@ -113,7 +101,5 @@ public func hasObject(entity: Entity!) -> Bool
 ### delete
 
 ```swift
-Marks the Model Object to be deleted from the Graph.
-    
-    public func delete()
+public func delete()
 ```
