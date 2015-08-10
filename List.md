@@ -1,8 +1,3 @@
-### internalDescription
-Returns a String with only the node data for all  nodes in the List. 
-```swift
-internal var internalDescription: String
-```
 ### description
 Conforms to Printable Protocol. 
 ```swift
@@ -107,9 +102,4 @@ public func insertAfterCursor(element: Element)
 Removes the element at the cursor position. 
 ```swift
 public func removeAtCursor() -> Element?
-```
-### reset
-Reinitializes pointers to sentinel value. 
-```swift
-private func reset()
 ```

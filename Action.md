@@ -1,17 +1,7 @@
 ### init
-
-```swift
-internal init(action: ManagedAction)
-```
-### init
 An initializer for the wrapped Model Object with a given type. 
 ```swift
 public convenience init(type: String)
-```
-### nodeClass
-Retrieves the nodeClass for the Model Object that is wrapped internally. 
-```swift
-public var nodeClass: String
 ```
 ### type
 Specifies the Type the Action belongs too. 

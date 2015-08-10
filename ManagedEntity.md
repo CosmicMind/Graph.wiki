@@ -1,33 +1,3 @@
-### init
-Initializes the Model Object with e a given type. 
-```swift
-convenience internal init(type: String!)
-```
-### properties
-Allows for Dictionary style coding, which maps to the internal properties Dictionary. 
-```swift
-internal subscript(name: String) -> AnyObject?
-```
-### addGroup
-Adds a Group name to the list of Groups if it does not exist. 
-```swift
-internal func addGroup(name: String!) -> Bool
-```
-### hasGroup
-Checks whether the Node is a part of the Group name passed or not. 
-```swift
-internal func hasGroup(name: String!) -> Bool
-```
-### removeGroup
-Removes a Group name from the list of Groups if it exists. 
-```swift
-internal func removeGroup(name: String!) -> Bool
-```
-### delete
-Marks the Model Object to be deleted from the Graph. 
-```swift
-internal func delete()
-```
 ### addActionSubjectSetObject
 Adds the Action to the actionSubjectSet for the Entity. 
 ```swift

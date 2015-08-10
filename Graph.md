@@ -158,38 +158,3 @@ The callback that NotificationCenter uses when changes occur in the Graph.
 ```swift
 public func managedObjectContextDidSave(notification: NSNotification)
 ```
-### worker
-A NSManagedObjectContext that is configured to be thread safe  for the NSManagedObjects calling on it. 
-```swift
-internal var worker: NSManagedObjectContext?
-```
-### prepareForObservation
-Ensures NotificationCenter is watching the callback selector for this Graph. 
-```swift
-private func prepareForObservation()
-```
-### addPredicateToContextWatcher
-Adds the given predicate to the master predicate, which holds all watchers for the Graph. 
-```swift
-private func addPredicateToContextWatcher(entityDescription: NSEntityDescription!, predicate: NSPredicate!)
-```
-### ensureWatching
-A sanity check if the Graph is already watching the specified index and key. 
-```swift
-private func ensureWatching(key: String!, index: String!) -> Bool
-```
-### addWatcher
-Adds a watcher to the Graph. 
-```swift
-internal func addWatcher(key: String!, value: String!, index: String!, entityDescriptionName: String!, managedObjectClassName: String!)
-```
-### search
-Executes a search through CoreData. 
-```swift
-private func search(entityDescriptorName: NSString!, predicate: NSPredicate!) -> Array<AnyObject>!
-```
-### search
-Executes a search through CoreData. 
-```swift
-private func search(entityDescriptorName: NSString!, predicate: NSPredicate!, sort: Array<NSSortDescriptor>?) -> Array<AnyObject>!
-```

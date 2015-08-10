@@ -1,27 +1,7 @@
 ### init
-
-```swift
-internal init(bond: ManagedBond)
-```
-### init
 An initializer for the wrapped Model Object with a given type. 
 ```swift
 public convenience init(type: String)
-```
-### nodeClass
-Retrieves the nodeClass for the Model Object that is wrapped internally. 
-```swift
-public var nodeClass: String
-```
-### type
-Retrieves the type for the Model Object that is wrapped internally. 
-```swift
-public var type: String
-```
-### id
-Retrieves the ID for the Model Object that is wrapped internally. 
-```swift
-public var id: String
 ```
 ### createdDate
 Retrieves the date the Model Object was created. 

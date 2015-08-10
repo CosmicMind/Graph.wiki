@@ -1,8 +1,3 @@
-### internalDescription
-Returns a String with only the node data for all  nodes in the Tree. 
-```swift
-internal var internalDescription: String
-```
 ### description
 Conforms to the Printable Protocol. Outputs the  data in the Tree in a readable format. 
 ```swift
@@ -122,79 +117,4 @@ public func indexOf(keys: Array<Key>) -> RedBlackTree.OrderedIndex
 Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 
 ```swift
 public subscript(key: Key) -> Value?
-```
-### internalInsert
-Insert a new node with the given key and value. 
-```swift
-private func internalInsert(key: Key, value: Value?) -> RedBlackNode<Key, Value>
-```
-### insertCleanUp
-The clean up procedure needed to maintain the RedBlackTree balance. 
-```swift
-private func insertCleanUp(var z: RedBlackNode<Key, Value>)
-```
-### internalRemoveValueForKey
-Removes a node with the given key value and returns that  node. If the value does not exist, the sentinel is returned. 
-```swift
-private func internalRemoveValueForKey(key: Key) -> RedBlackNode<Key, Value>
-```
-### removeCleanUp
-After a successful removal of a node, the RedBlackTree  is rebalanced by this method. 
-```swift
-private func removeCleanUp(var x: RedBlackNode<Key, Value>)
-```
-### minimum
-Finds the minimum keyed node. 
-```swift
-private func minimum(var x: RedBlackNode<Key, Value>) -> RedBlackNode<Key, Value>
-```
-### transplant
-Swaps two subTrees in the tree. 
-```swift
-private func transplant(u: RedBlackNode<Key, Value>, v: RedBlackNode<Key, Value>)
-```
-### leftRotate
-Rotates the nodes to satisfy the RedBlackTree  balance property. 
-```swift
-private func leftRotate(x: RedBlackNode<Key, Value>)
-```
-### rightRotate
-Rotates the nodes to satisfy the RedBlackTree  balance property. 
-```swift
-private func rightRotate(y: RedBlackNode<Key, Value>)
-```
-### internalFindNodeForKey
-Finds a node with a given key value. 
-```swift
-private func internalFindNodeForKey(key: Key) -> RedBlackNode<Key, Value>
-```
-### internalSelect
-Internally searches for a node by the order statistic value. 
-```swift
-private func internalSelect(x: RedBlackNode<Key, Value>, order: Int) -> RedBlackNode<Key, Value>
-```
-### internalCount
-Traverses the Tree while counting number of times a key appears. 
-```swift
-private func internalCount(key: Key, node: RedBlackNode<Key, Value>, inout count: Int)
-```
-### internalUpdateValue
-Traverses the Tree and updates all the values that match the key. 
-```swift
-private func internalUpdateValue(value: Value?, forKey: Key, node: RedBlackNode<Key, Value>)
-```
-### internalOrder
-Traverses the Tree for the internal order statistic of a key. 
-```swift
-private func internalOrder(var x: RedBlackNode<Key, Value>) -> Int
-```
-### traverseOrder
-Traverses the Tree, looking for a key match of order values. 
-```swift
-private func traverseOrder(key: Key, node: RedBlackNode<Key, Value>, inout tree: RedBlackTree<Key, Int>)
-```
-### validateIndex
-Checks the validation of the index being within range of 0...n-1. 
-```swift
-private func validateIndex(index: Int) -> Bool
 ```

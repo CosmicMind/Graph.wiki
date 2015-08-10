@@ -138,8 +138,3 @@ Accepts an array of keys and returns a subset  OrderedDictionary with the given 
 ```swift
 public func search(keys: Array<Key>) -> OrderedDictionary.OrderedSearch
 ```
-### traverse
-Traverses the OrderedDictionary, looking for a key match. 
-```swift
-internal func traverse(key: Key, node: OrderedDictionary.OrderedNode, inout dict: OrderedDictionary.OrderedSearch)
-```
