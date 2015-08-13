@@ -1,57 +1,62 @@
-### operator ["key1"..."keyN"]
-Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 
+### description
+Conforms to the Printable Protocol. Outputs the  data in the Tree in a readable format. 
 ```swift
-public subscript(key: Key) -> Value?
+public var description: String
 ```
-### indexOf
-Returns the Index of a given member, or nil if the member is not present in the set. 
+### first
+Get the first node value in the tree, this is  the first node based on the order of keys where  k1 <= k2 <= Key3 ... <= Keyn 
 ```swift
-public func indexOf(keys: Array<Key>) -> RedBlackTree.OrderedIndex
+public var first: (key: Key, value: Value?)?
 ```
-### indexOf
-Returns the Index of a given member, or nil if the member is not present in the set. 
+### last
+Get the last node value in the tree, this is  the last node based on the order of keys where  k1 <= k2 <= Key3 ... <= Keyn 
 ```swift
-public func indexOf(keys: Key...) -> RedBlackTree.OrderedIndex
+public var last: (key: Key, value: Value?)?
 ```
-### operator [0...count - 1]
-Allows array like access of the index.  Items are kept in order, so when iterating  through the items, they are returned in their  ordeisRed form. 
+### isEmpty
+A boolean of whether the RedBlackTree is empty. 
 ```swift
-public subscript(index: Int) -> (key: Key, value: Value?)
+public var isEmpty: Bool
 ```
-### findValueForKey
-Finds the first instance in a non-unique tree and only instance  in isUniquelyKeyed tree of a given keyed node. 
+### startIndex
+Conforms to the CollectionType Protocol. 
 ```swift
-public func findValueForKey(key: Key) -> Value?
+public var startIndex: Int
 ```
-### updateValue
-Updates a node for the given key value.  If the tree allows non-unique keys, then all keys matching  the given key value will be updated. 
+### endIndex
+Conforms to the CollectionType Protocol. 
 ```swift
-public func updateValue(value: Value?, forKey: Key)
+public var endIndex: Int
 ```
-### removeAll
-Remove all nodes from the tree. 
+### init
+Constructor where the tree is guaranteed to store  non-unique keys. 
 ```swift
-public func removeAll()
+public override init()
 ```
-### removeInstanceOfValueForKey
-Removes a single instance of a value for a key. This is  important when using non-unique keys. One a single instance of the key  is removed reather than all. 
+### init
+Constructor where the tree is optionally allowed  to store uniqe or non-unique keys. 
 ```swift
-public func removeInstanceOfValueForKey(key: Key) -> Value?
+public init(uniqueKeys: Bool)
 ```
-### removeValueForKeys
-Removes a key / value pairs from the tree based on the key given.  If the tree allows non-unique keys, then all keys matching  the given key will be removed. 
+### generate
+Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes using  index values [0...n-1]. 
 ```swift
-public func removeValueForKeys(keys: Array<Key>) -> RedBlackTree<Key, Value>?
+public func generate() -> RedBlackTree.Generator
 ```
-### removeValueForKeys
-Removes a node from the tree based on the key value given.  If the tree allows non-unique keys, then all keys matching  the given key value will be removed. 
+### countOf
+Conforms to ProbabilityType protocol. 
 ```swift
-public func removeValueForKeys(keys: Key...) -> RedBlackTree<Key, Value>?
+public override func countOf(keys: Key...) -> Int
+```
+### countOf
+Conforms to ProbabilityType protocol. 
+```swift
+public override func countOf(keys: Array<Key>) -> Int
 ```
 ### insert
-Inserts an array of (Key, Value?) pairs. 
+Insert a key / value pair. 
 ```swift
-public func insert(nodes: Array<(Key, Value?)>)
+public func insert(key: Key, value: Value?) -> Bool
 ```
 ### insert
 Inserts a list of (Key, Value?) pairs. 
@@ -59,62 +64,57 @@ Inserts a list of (Key, Value?) pairs.
 public func insert(nodes: (Key, Value?)...)
 ```
 ### insert
-Insert a key / value pair. 
+Inserts an array of (Key, Value?) pairs. 
 ```swift
-public func insert(key: Key, value: Value?) -> Bool
+public func insert(nodes: Array<(Key, Value?)>)
 ```
-### countOf
-Conforms to ProbabilityType protocol. 
+### removeValueForKeys
+Removes a node from the tree based on the key value given.  If the tree allows non-unique keys, then all keys matching  the given key value will be removed. 
 ```swift
-public override func countOf(keys: Array<Key>) -> Int
+public func removeValueForKeys(keys: Key...) -> RedBlackTree<Key, Value>?
 ```
-### countOf
-Conforms to ProbabilityType protocol. 
+### removeValueForKeys
+Removes a key / value pairs from the tree based on the key given.  If the tree allows non-unique keys, then all keys matching  the given key will be removed. 
 ```swift
-public override func countOf(keys: Key...) -> Int
+public func removeValueForKeys(keys: Array<Key>) -> RedBlackTree<Key, Value>?
 ```
-### generate
-Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes using  index values [0...n-1]. 
+### removeInstanceOfValueForKey
+Removes a single instance of a value for a key. This is  important when using non-unique keys. One a single instance of the key  is removed reather than all. 
 ```swift
-public func generate() -> RedBlackTree.Generator
+public func removeInstanceOfValueForKey(key: Key) -> Value?
 ```
-### init
-Constructor where the tree is optionally allowed  to store uniqe or non-unique keys. 
+### removeAll
+Remove all nodes from the tree. 
 ```swift
-public init(uniqueKeys: Bool)
+public func removeAll()
 ```
-### init
-Constructor where the tree is guaranteed to store  non-unique keys. 
+### updateValue
+Updates a node for the given key value.  If the tree allows non-unique keys, then all keys matching  the given key value will be updated. 
 ```swift
-public override init()
+public func updateValue(value: Value?, forKey: Key)
 ```
-### endIndex
-Conforms to the CollectionType Protocol. 
+### findValueForKey
+Finds the first instance in a non-unique tree and only instance  in isUniquelyKeyed tree of a given keyed node. 
 ```swift
-public var endIndex: Int
+public func findValueForKey(key: Key) -> Value?
 ```
-### startIndex
-Conforms to the CollectionType Protocol. 
+### operator [0...count - 1]
+Allows array like access of the index.  Items are kept in order, so when iterating  through the items, they are returned in their  ordeisRed form. 
 ```swift
-public var startIndex: Int
+public subscript(index: Int) -> (key: Key, value: Value?)
 ```
-### isEmpty
-A boolean of whether the RedBlackTree is empty. 
+### indexOf
+Returns the Index of a given member, or nil if the member is not present in the set. 
 ```swift
-public var isEmpty: Bool
+public func indexOf(keys: Key...) -> RedBlackTree.OrderedIndex
 ```
-### last
-Get the last node value in the tree, this is  the last node based on the order of keys where  k1 <= k2 <= Key3 ... <= Keyn 
+### indexOf
+Returns the Index of a given member, or nil if the member is not present in the set. 
 ```swift
-public var last: (key: Key, value: Value?)?
+public func indexOf(keys: Array<Key>) -> RedBlackTree.OrderedIndex
 ```
-### first
-Get the first node value in the tree, this is  the first node based on the order of keys where  k1 <= k2 <= Key3 ... <= Keyn 
+### operator ["key1"..."keyN"]
+Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 
 ```swift
-public var first: (key: Key, value: Value?)?
-```
-### description
-Conforms to the Printable Protocol. Outputs the  data in the Tree in a readable format. 
-```swift
-public var description: String
+public subscript(key: Key) -> Value?
 ```

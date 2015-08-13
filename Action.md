@@ -1,95 +1,95 @@
-### delete
-
+### init
+An initializer for the wrapped Model Object with a given type. 
 ```swift
-public func delete()
-```
-### hasObject
-Checks if a Entity exists in the Objects Set. 
-```swift
-public func hasObject(entity: Entity!) -> Bool
-```
-### removeObject
-Removes a Entity Model Object from the Object Set. 
-```swift
-public func removeObject(entity: Entity!) -> Bool
-```
-### addObject
-Adds a Entity Object to the Object Set. 
-```swift
-public func addObject(entity: Entity!) -> Bool
-```
-### hasSubject
-Checks if a Entity exists in the Subjects Set. 
-```swift
-public func hasSubject(entity: Entity!) -> Bool
-```
-### removeSubject
-Removes a Entity Model Object from the Subject Set. 
-```swift
-public func removeSubject(entity: Entity!) -> Bool
-```
-### addSubject
-Adds a Entity Model Object to the Subject Set. 
-```swift
-public func addSubject(entity: Entity!) -> Bool
-```
-### objects
-Retrieves an OrderedMultiDictionary of Entity Objects. Where the key is the type  of Entity, and the value is the Entity instance. 
-```swift
-public var objects: OrderedMultiDictionary<String, Entity>
-```
-### subjects
-Retrieves an OrderedMultiDictionary of Entity Objects. Where the key is the type  of Entity, and the value is the Entity instance. 
-```swift
-public var subjects: OrderedMultiDictionary<String, Entity>
-```
-### properties
-Allows for Dictionary style coding, which maps to the wrapped Model Object property values. 
-```swift
-public subscript(name: String) -> AnyObject?
-```
-### properties
-Retrieves the Properties the Node is a part of. 
-```swift
-public var properties: OrderedDictionary<String, AnyObject>
-```
-### removeGroup
-Removes a Group name from the list of Groups if it exists. 
-```swift
-public func removeGroup(name: String) -> Bool
-```
-### hasGroup
-undefined
-```swift
-public func hasGroup(name: String) -> Bool
-```
-### addGroup
-Adds a Group name to the list of Groups if it does not exist. 
-```swift
-public func addGroup(name: String) -> Bool
-```
-### groups
-Retrieves the Groups the Action is a part of. 
-```swift
-public var groups: OrderedSet<String>
-```
-### createdDate
-Retrieves the date the Model Object was created. 
-```swift
-public var createdDate: NSDate
-```
-### id
-A unique identifier that is automatically  generated. The identifier represents the Action instance  globally amongst all data in Graph. 
-```swift
-public var id: String
+public convenience init(type: String)
 ```
 ### type
 Specifies the Type the Action belongs too. 
 ```swift
 public var type: String
 ```
-### init
-An initializer for the wrapped Model Object with a given type. 
+### id
+A unique identifier that is automatically  generated. The identifier represents the Action instance  globally amongst all data in Graph. 
 ```swift
-public convenience init(type: String)
+public var id: String
+```
+### createdDate
+Retrieves the date the Model Object was created. 
+```swift
+public var createdDate: NSDate
+```
+### groups
+Retrieves the Groups the Action is a part of. 
+```swift
+public var groups: OrderedSet<String>
+```
+### addGroup
+Adds a Group name to the list of Groups if it does not exist. 
+```swift
+public func addGroup(name: String) -> Bool
+```
+### hasGroup
+undefined
+```swift
+public func hasGroup(name: String) -> Bool
+```
+### removeGroup
+Removes a Group name from the list of Groups if it exists. 
+```swift
+public func removeGroup(name: String) -> Bool
+```
+### properties
+Retrieves the Properties the Node is a part of. 
+```swift
+public var properties: OrderedDictionary<String, AnyObject>
+```
+### properties
+Allows for Dictionary style coding, which maps to the wrapped Model Object property values. 
+```swift
+public subscript(name: String) -> AnyObject?
+```
+### subjects
+Retrieves an OrderedMultiDictionary of Entity Objects. Where the key is the type  of Entity, and the value is the Entity instance. 
+```swift
+public var subjects: OrderedMultiDictionary<String, Entity>
+```
+### objects
+Retrieves an OrderedMultiDictionary of Entity Objects. Where the key is the type  of Entity, and the value is the Entity instance. 
+```swift
+public var objects: OrderedMultiDictionary<String, Entity>
+```
+### addSubject
+Adds a Entity Model Object to the Subject Set. 
+```swift
+public func addSubject(entity: Entity!) -> Bool
+```
+### removeSubject
+Removes a Entity Model Object from the Subject Set. 
+```swift
+public func removeSubject(entity: Entity!) -> Bool
+```
+### hasSubject
+Checks if a Entity exists in the Subjects Set. 
+```swift
+public func hasSubject(entity: Entity!) -> Bool
+```
+### addObject
+Adds a Entity Object to the Object Set. 
+```swift
+public func addObject(entity: Entity!) -> Bool
+```
+### removeObject
+Removes a Entity Model Object from the Object Set. 
+```swift
+public func removeObject(entity: Entity!) -> Bool
+```
+### hasObject
+Checks if a Entity exists in the Objects Set. 
+```swift
+public func hasObject(entity: Entity!) -> Bool
+```
+### delete
+
+```swift
+public func delete()
 ```

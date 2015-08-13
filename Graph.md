@@ -1,72 +1,82 @@
-### managedObjectContextDidSave
-The callback that NotificationCenter uses when changes occur in the Graph. 
+### init
+Initializer for the Object. 
 ```swift
-public func managedObjectContextDidSave(notification: NSNotification)
+override public init()
 ```
-### search(BondProperty)
-Searches the Graph for Bond Property Objects with the following name == ? and value == ?. 
+### save
+Updates the persistent layer by processing all the changes in the Graph. 
 ```swift
-public func search(BondProperty name: String, value: Int) -> OrderedMultiDictionary<String, Bond>
+public func save()
 ```
-### search(BondProperty)
-Searches the Graph for Bond Property Objects with the following name == ? and value == ?. 
+### save
+Updates the persistent layer by processing all the changes in the Graph. 
 ```swift
-public func search(BondProperty name: String, value: String) -> OrderedMultiDictionary<String, Bond>
+public func save(completion: ((success: Bool, error: NSError?) -> ())?)
 ```
-### search(BondProperty)
-Searches the Graph for Bond Property Objects with the following name LIKE ?. 
+### watch(Entity)
+Attaches the Graph instance to NotificationCenter in order to observe changes for an Entity with the spcified type. 
 ```swift
-public func search(BondProperty name: String) -> OrderedMultiDictionary<String, Bond>
+public func watch(Entity type: String!)
 ```
-### search(BondGroupMap)
-Retrieves all the unique Group Names for Bond Nodes with their Bond Objects. 
+### watch(EntityGroup)
+Attaches the Graph instance to NotificationCenter in order to observe changes for an Entity with the specified group name. 
 ```swift
-public func search(BondGroupMap name: String) -> OrderedDictionary<String, OrderedMultiDictionary<String, Bond>>
+public func watch(EntityGroup name: String!)
 ```
-### search(BondGroup)
-Searches the Graph for Bond Group Objects with the following name LIKE ?. 
+### watch(EntityProperty)
+Attaches the Graph instance to NotificationCenter in order to observe changes for an Entity with the specified property name. 
 ```swift
-public func search(BondGroup name: String) -> OrderedMultiDictionary<String, Bond>
+public func watch(EntityProperty name: String!)
 ```
-### search(Bond)
-Searches the Graph for Bond Objects with the following type LIKE ?. 
+### watch(Action)
+Attaches the Graph instance to NotificationCenter in order to Observe changes for an Action with the spcified type. 
 ```swift
-public func search(Bond type: String) -> OrderedDictionary<String, Bond>
+public func watch(Action type: String!)
 ```
-### search(ActionProperty)
-Searches the Graph for Action Property Objects with the following name == ? and value == ?. 
+### watch(ActionGroup)
+Attaches the Graph instance to NotificationCenter in order to observe changes for an Action with the specified group name. 
 ```swift
-public func search(ActionProperty name: String, value: Int) -> OrderedMultiDictionary<String, Action>
+public func watch(ActionGroup name: String!)
 ```
-### search(ActionProperty)
-Searches the Graph for Action Property Objects with the following name == ? and value == ?. 
+### watch(ActionProperty)
+Attaches the Graph instance to NotificationCenter in order to observe changes for an Action with the specified property name. 
 ```swift
-public func search(ActionProperty name: String, value: String) -> OrderedMultiDictionary<String, Action>
+public func watch(ActionProperty name: String!)
 ```
-### search(ActionProperty)
-Searches the Graph for Action Property Objects with the following name LIKE ?. 
+### watch(Bond)
+Attaches the Graph instance to NotificationCenter in order to Observe changes for an Bond with the spcified type. 
 ```swift
-public func search(ActionProperty name: String) -> OrderedMultiDictionary<String, Action>
+public func watch(Bond type: String!)
 ```
-### search(ActionGroupMap)
-Retrieves all the unique Group Names for Action Nodes with their Action Objects. 
+### watch(BondGroup)
+Attaches the Graph instance to NotificationCenter in order to observe changes for an Bond with the specified group name. 
 ```swift
-public func search(ActionGroupMap name: String) -> OrderedDictionary<String, OrderedMultiDictionary<String, Action>>
+public func watch(BondGroup name: String!)
 ```
-### search(ActionGroup)
-Searches the Graph for Action Group Objects with the following name LIKE ?. 
+### watch(BondProperty)
+Attaches the Graph instance to NotificationCenter in order to observe changes for an Bond with the specified property name. 
 ```swift
-public func search(ActionGroup name: String) -> OrderedMultiDictionary<String, Action>
+public func watch(BondProperty name: String!)
 ```
-### search(Action)
-Searches the Graph for Action Objects with the following type LIKE ?. 
+### search(Entity)
+Searches the Graph for Entity Objects with the following type LIKE ?. 
 ```swift
-public func search(Action type: String) -> OrderedDictionary<String, Action>
+public func search(Entity type: String) -> OrderedDictionary<String, Entity>
+```
+### search(EntityGroup)
+Searches the Graph for Entity Group Objects with the following name LIKE ?. 
+```swift
+public func search(EntityGroup name: String) -> OrderedMultiDictionary<String, Entity>
+```
+### search(EntityGroupMap)
+Retrieves all the unique Group Names for Entity Nodes with their Entity Objects. 
+```swift
+public func search(EntityGroupMap name: String) -> OrderedDictionary<String, OrderedMultiDictionary<String, Entity>>
 ```
 ### search(EntityProperty)
-Searches the Graph for Entity Property Objects with the following name == ? and value == ?. 
+Searches the Graph for Entity Property Objects with the following name LIKE ?. 
 ```swift
-public func search(EntityProperty name: String, value: Int) -> OrderedMultiDictionary<String, Entity>
+public func search(EntityProperty name: String) -> OrderedMultiDictionary<String, Entity>
 ```
 ### search(EntityProperty)
 Searches the Graph for Entity Property Objects with the following name == ? and value == ?. 
@@ -74,82 +84,72 @@ Searches the Graph for Entity Property Objects with the following name == ? and 
 public func search(EntityProperty name: String, value: String) -> OrderedMultiDictionary<String, Entity>
 ```
 ### search(EntityProperty)
-Searches the Graph for Entity Property Objects with the following name LIKE ?. 
+Searches the Graph for Entity Property Objects with the following name == ? and value == ?. 
 ```swift
-public func search(EntityProperty name: String) -> OrderedMultiDictionary<String, Entity>
+public func search(EntityProperty name: String, value: Int) -> OrderedMultiDictionary<String, Entity>
 ```
-### search(EntityGroupMap)
-Retrieves all the unique Group Names for Entity Nodes with their Entity Objects. 
+### search(Action)
+Searches the Graph for Action Objects with the following type LIKE ?. 
 ```swift
-public func search(EntityGroupMap name: String) -> OrderedDictionary<String, OrderedMultiDictionary<String, Entity>>
+public func search(Action type: String) -> OrderedDictionary<String, Action>
 ```
-### search(EntityGroup)
-Searches the Graph for Entity Group Objects with the following name LIKE ?. 
+### search(ActionGroup)
+Searches the Graph for Action Group Objects with the following name LIKE ?. 
 ```swift
-public func search(EntityGroup name: String) -> OrderedMultiDictionary<String, Entity>
+public func search(ActionGroup name: String) -> OrderedMultiDictionary<String, Action>
 ```
-### search(Entity)
-Searches the Graph for Entity Objects with the following type LIKE ?. 
+### search(ActionGroupMap)
+Retrieves all the unique Group Names for Action Nodes with their Action Objects. 
 ```swift
-public func search(Entity type: String) -> OrderedDictionary<String, Entity>
+public func search(ActionGroupMap name: String) -> OrderedDictionary<String, OrderedMultiDictionary<String, Action>>
 ```
-### watch(BondProperty)
-Attaches the Graph instance to NotificationCenter in order to observe changes for an Bond with the specified property name. 
+### search(ActionProperty)
+Searches the Graph for Action Property Objects with the following name LIKE ?. 
 ```swift
-public func watch(BondProperty name: String!)
+public func search(ActionProperty name: String) -> OrderedMultiDictionary<String, Action>
 ```
-### watch(BondGroup)
-Attaches the Graph instance to NotificationCenter in order to observe changes for an Bond with the specified group name. 
+### search(ActionProperty)
+Searches the Graph for Action Property Objects with the following name == ? and value == ?. 
 ```swift
-public func watch(BondGroup name: String!)
+public func search(ActionProperty name: String, value: String) -> OrderedMultiDictionary<String, Action>
 ```
-### watch(Bond)
-Attaches the Graph instance to NotificationCenter in order to Observe changes for an Bond with the spcified type. 
+### search(ActionProperty)
+Searches the Graph for Action Property Objects with the following name == ? and value == ?. 
 ```swift
-public func watch(Bond type: String!)
+public func search(ActionProperty name: String, value: Int) -> OrderedMultiDictionary<String, Action>
 ```
-### watch(ActionProperty)
-Attaches the Graph instance to NotificationCenter in order to observe changes for an Action with the specified property name. 
+### search(Bond)
+Searches the Graph for Bond Objects with the following type LIKE ?. 
 ```swift
-public func watch(ActionProperty name: String!)
+public func search(Bond type: String) -> OrderedDictionary<String, Bond>
 ```
-### watch(ActionGroup)
-Attaches the Graph instance to NotificationCenter in order to observe changes for an Action with the specified group name. 
+### search(BondGroup)
+Searches the Graph for Bond Group Objects with the following name LIKE ?. 
 ```swift
-public func watch(ActionGroup name: String!)
+public func search(BondGroup name: String) -> OrderedMultiDictionary<String, Bond>
 ```
-### watch(Action)
-Attaches the Graph instance to NotificationCenter in order to Observe changes for an Action with the spcified type. 
+### search(BondGroupMap)
+Retrieves all the unique Group Names for Bond Nodes with their Bond Objects. 
 ```swift
-public func watch(Action type: String!)
+public func search(BondGroupMap name: String) -> OrderedDictionary<String, OrderedMultiDictionary<String, Bond>>
 ```
-### watch(EntityProperty)
-Attaches the Graph instance to NotificationCenter in order to observe changes for an Entity with the specified property name. 
+### search(BondProperty)
+Searches the Graph for Bond Property Objects with the following name LIKE ?. 
 ```swift
-public func watch(EntityProperty name: String!)
+public func search(BondProperty name: String) -> OrderedMultiDictionary<String, Bond>
 ```
-### watch(EntityGroup)
-Attaches the Graph instance to NotificationCenter in order to observe changes for an Entity with the specified group name. 
+### search(BondProperty)
+Searches the Graph for Bond Property Objects with the following name == ? and value == ?. 
 ```swift
-public func watch(EntityGroup name: String!)
+public func search(BondProperty name: String, value: String) -> OrderedMultiDictionary<String, Bond>
 ```
-### watch(Entity)
-Attaches the Graph instance to NotificationCenter in order to observe changes for an Entity with the spcified type. 
+### search(BondProperty)
+Searches the Graph for Bond Property Objects with the following name == ? and value == ?. 
 ```swift
-public func watch(Entity type: String!)
+public func search(BondProperty name: String, value: Int) -> OrderedMultiDictionary<String, Bond>
 ```
-### save
-Updates the persistent layer by processing all the changes in the Graph. 
+### managedObjectContextDidSave
+The callback that NotificationCenter uses when changes occur in the Graph. 
 ```swift
-public func save(completion: ((success: Bool, error: NSError?) -> ())?)
-```
-### save
-Updates the persistent layer by processing all the changes in the Graph. 
-```swift
-public func save()
-```
-### init
-Initializer for the Object. 
-```swift
-override public init()
+public func managedObjectContextDidSave(notification: NSNotification)
 ```

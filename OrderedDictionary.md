@@ -1,92 +1,47 @@
-### search
-Accepts an array of keys and returns a subset  OrderedDictionary with the given values if they exist. 
+### description
+Conforms to the Printable Protocol. Outputs the  data in the OrderedDictionary in a readable format. 
 ```swift
-public func search(keys: Array<Key>) -> OrderedDictionary.OrderedSearch
+public var description: String
 ```
-### search
-Accepts a list of keys and returns a subset  OrderedDictionary with the given values if they exist. 
+### first
+Get the first (key, value) pair.  k1 <= k2 <= K3 ... <= Kn 
 ```swift
-public func search(keys: Key...) -> OrderedDictionary.OrderedSearch
+public var first: (key: Key, value: Value?)?
 ```
-### findValueForKey
-Finds the value for key passed. 
+### last
+Get the last (key, value) pair.  k1 <= k2 <= K3 ... <= Kn 
 ```swift
-public func findValueForKey(key: Key) -> Value?
+public var last: (key: Key, value: Value?)?
 ```
-### updateValue
-Updates a node for the given key value. 
+### isEmpty
+A boolean of whether the OrderedDictionary is empty. 
 ```swift
-public func updateValue(value: Value?, forKey: Key)
+public var isEmpty: Bool
 ```
-### removeAll
-Remove all nodes from the tree. 
+### startIndex
+Conforms to the CollectionType Protocol. 
 ```swift
-public func removeAll()
+public var startIndex: Int
 ```
-### removeValueForKeys
-Removes key / value pairs based on the key value given. 
+### endIndex
+Conforms to the CollectionType Protocol. 
 ```swift
-public func removeValueForKeys(keys: Array<Key>) -> OrderedDictionary<Key, Value>?
+public var endIndex: Int
 ```
-### removeValueForKeys
-Removes key / value pairs based on the key value given. 
+### keys
+Returns an array of the key values in ordered. 
 ```swift
-public func removeValueForKeys(keys: Key...) -> OrderedDictionary<Key, Value>?
+public var keys: OrderedDictionary.OrderedKey
 ```
-### insert
-Inserts an array of (Key, Value?) pairs. 
+### values
+Returns an array of the values that are ordered based  on the key ordering. 
 ```swift
-public func insert(elements: Array<(Key, Value?)>)
-```
-### insert
-Inserts a list of (Key, Value?) pairs. 
-```swift
-public func insert(elements: (Key, Value?)...)
-```
-### insert
-Insert a key / value pair. 
-```swift
-public func insert(key: Key, value: Value?) -> Bool
-```
-### countOf
-Conforms to ProbabilityType protocol. 
-```swift
-public override func countOf(keys: Array<Key>) -> Int
-```
-### countOf
-Conforms to ProbabilityType protocol. 
-```swift
-public override func countOf(keys: Key...) -> Int
-```
-### indexOf
-Returns the Index of a given member, or nil if the member is not present in the set. 
-```swift
-public func indexOf(keys: Array<Key>) -> OrderedDictionary.OrderedIndex
-```
-### indexOf
-Returns the Index of a given member, or nil if the member is not present in the set. 
-```swift
-public func indexOf(keys: Key...) -> OrderedDictionary.OrderedIndex
-```
-### operator [0...count - 1]
-Allows array like access of the index.  Items are kept in order, so when iterating  through the items, they are returned in their  ordered form. 
-```swift
-public subscript(index: Int) -> (key: Key, value: Value?)
-```
-### operator [key 1...key n]
-Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 
-```swift
-public subscript(key: Key) -> Value?
-```
-### generate
-Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes using  index values [0...n-1]. 
-```swift
-public func generate() -> OrderedDictionary.Generator
+public var values: OrderedDictionary.OrderedValue
 ```
 ### init
 Constructor. 
 ```swift
-public convenience init(elements: Array<(Key, Value?)>)
+public override init()
 ```
 ### init
 Constructor. 
@@ -96,45 +51,90 @@ public convenience init(elements: (Key, Value?)...)
 ### init
 Constructor. 
 ```swift
-public override init()
+public convenience init(elements: Array<(Key, Value?)>)
 ```
-### values
-Returns an array of the values that are ordered based  on the key ordering. 
+### generate
+Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes using  index values [0...n-1]. 
 ```swift
-public var values: OrderedDictionary.OrderedValue
+public func generate() -> OrderedDictionary.Generator
 ```
-### keys
-Returns an array of the key values in ordered. 
+### operator [key 1...key n]
+Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 
 ```swift
-public var keys: OrderedDictionary.OrderedKey
+public subscript(key: Key) -> Value?
 ```
-### endIndex
-Conforms to the CollectionType Protocol. 
+### operator [0...count - 1]
+Allows array like access of the index.  Items are kept in order, so when iterating  through the items, they are returned in their  ordered form. 
 ```swift
-public var endIndex: Int
+public subscript(index: Int) -> (key: Key, value: Value?)
 ```
-### startIndex
-Conforms to the CollectionType Protocol. 
+### indexOf
+Returns the Index of a given member, or nil if the member is not present in the set. 
 ```swift
-public var startIndex: Int
+public func indexOf(keys: Key...) -> OrderedDictionary.OrderedIndex
 ```
-### isEmpty
-A boolean of whether the OrderedDictionary is empty. 
+### indexOf
+Returns the Index of a given member, or nil if the member is not present in the set. 
 ```swift
-public var isEmpty: Bool
+public func indexOf(keys: Array<Key>) -> OrderedDictionary.OrderedIndex
 ```
-### last
-Get the last (key, value) pair.  k1 <= k2 <= K3 ... <= Kn 
+### countOf
+Conforms to ProbabilityType protocol. 
 ```swift
-public var last: (key: Key, value: Value?)?
+public override func countOf(keys: Key...) -> Int
 ```
-### first
-Get the first (key, value) pair.  k1 <= k2 <= K3 ... <= Kn 
+### countOf
+Conforms to ProbabilityType protocol. 
 ```swift
-public var first: (key: Key, value: Value?)?
+public override func countOf(keys: Array<Key>) -> Int
 ```
-### description
-Conforms to the Printable Protocol. Outputs the  data in the OrderedDictionary in a readable format. 
+### insert
+Insert a key / value pair. 
 ```swift
-public var description: String
+public func insert(key: Key, value: Value?) -> Bool
+```
+### insert
+Inserts a list of (Key, Value?) pairs. 
+```swift
+public func insert(elements: (Key, Value?)...)
+```
+### insert
+Inserts an array of (Key, Value?) pairs. 
+```swift
+public func insert(elements: Array<(Key, Value?)>)
+```
+### removeValueForKeys
+Removes key / value pairs based on the key value given. 
+```swift
+public func removeValueForKeys(keys: Key...) -> OrderedDictionary<Key, Value>?
+```
+### removeValueForKeys
+Removes key / value pairs based on the key value given. 
+```swift
+public func removeValueForKeys(keys: Array<Key>) -> OrderedDictionary<Key, Value>?
+```
+### removeAll
+Remove all nodes from the tree. 
+```swift
+public func removeAll()
+```
+### updateValue
+Updates a node for the given key value. 
+```swift
+public func updateValue(value: Value?, forKey: Key)
+```
+### findValueForKey
+Finds the value for key passed. 
+```swift
+public func findValueForKey(key: Key) -> Value?
+```
+### search
+Accepts a list of keys and returns a subset  OrderedDictionary with the given values if they exist. 
+```swift
+public func search(keys: Key...) -> OrderedDictionary.OrderedSearch
+```
+### search
+Accepts an array of keys and returns a subset  OrderedDictionary with the given values if they exist. 
+```swift
+public func search(keys: Array<Key>) -> OrderedDictionary.OrderedSearch
 ```
