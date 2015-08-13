@@ -1,105 +1,105 @@
-### description
-Conforms to Printable Protocol. 
+### removeAtCursor
+Removes the element at the cursor position. 
 ```swift
-public var description: String
-```
-### front
-Retrieves the data at first node of the List. 
-```swift
-public var front: Element?
-```
-### back
-Retrieves the element at the back node of teh List. 
-```swift
-public var back: Element?
-```
-### cursor
-Retrieves the element at the current iterator position  in the List. 
-```swift
-public var cursor: Element?
-```
-### next
-Retrieves the element at the poistion after the  current cursor poistion. Also moves the cursor  to that node. 
-```swift
-public var next: Element?
-```
-### previous
-Retrieves the element at the poistion before the  current cursor poistion. Also moves the cursor  to that node. 
-```swift
-public var previous: Element?
-```
-### isEmpty
-A boolean of whether the List is empty. 
-```swift
-public var isEmpty: Bool
-```
-### isCursorAtBack
-A boolean of whether the cursor has reached  the back of the List. 
-```swift
-public var isCursorAtBack: Bool
-```
-### isCursorAtFront
-A boolean of whether the cursor has reached  the front of the List. 
-```swift
-public var isCursorAtFront: Bool
-```
-### init
-Constructor. 
-```swift
-public init()
-```
-### generate
-Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes. 
-```swift
-public func generate() -> List.Generator
-```
-### removeAll
-Removes all nodes from the List. 
-```swift
-public func removeAll()
-```
-### insertAtFront
-Insert a new element at the front  of the List. 
-```swift
-public func insertAtFront(element: Element)
-```
-### removeAtFront
-Remove the element at the front of the List  and return the element at the poistion. 
-```swift
-public func removeAtFront() -> Element?
-```
-### insertAtBack
-Insert a new element at the back  of the List. 
-```swift
-public func insertAtBack(element: Element)
-```
-### removeAtBack
-Remove the element at the back of the List  and return the element at the poistion. 
-```swift
-public func removeAtBack() -> Element?
-```
-### cursorToFront
-Move the cursor to the front of the List. 
-```swift
-public func cursorToFront()
-```
-### cursorToBack
-Move the cursor to the back of the List. 
-```swift
-public func cursorToBack()
-```
-### insertBeforeCursor
-Insert a new element before the cursor position. 
-```swift
-public func insertBeforeCursor(element: Element)
+public func removeAtCursor() -> Element?
 ```
 ### insertAfterCursor
 Insert a new element after the cursor position. 
 ```swift
 public func insertAfterCursor(element: Element)
 ```
-### removeAtCursor
-Removes the element at the cursor position. 
+### insertBeforeCursor
+Insert a new element before the cursor position. 
 ```swift
-public func removeAtCursor() -> Element?
+public func insertBeforeCursor(element: Element)
+```
+### cursorToBack
+Move the cursor to the back of the List. 
+```swift
+public func cursorToBack()
+```
+### cursorToFront
+Move the cursor to the front of the List. 
+```swift
+public func cursorToFront()
+```
+### removeAtBack
+Remove the element at the back of the List  and return the element at the poistion. 
+```swift
+public func removeAtBack() -> Element?
+```
+### insertAtBack
+Insert a new element at the back  of the List. 
+```swift
+public func insertAtBack(element: Element)
+```
+### removeAtFront
+Remove the element at the front of the List  and return the element at the poistion. 
+```swift
+public func removeAtFront() -> Element?
+```
+### insertAtFront
+Insert a new element at the front  of the List. 
+```swift
+public func insertAtFront(element: Element)
+```
+### removeAll
+Removes all nodes from the List. 
+```swift
+public func removeAll()
+```
+### generate
+Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes. 
+```swift
+public func generate() -> List.Generator
+```
+### init
+Constructor. 
+```swift
+public init()
+```
+### isCursorAtFront
+A boolean of whether the cursor has reached  the front of the List. 
+```swift
+public var isCursorAtFront: Bool
+```
+### isCursorAtBack
+A boolean of whether the cursor has reached  the back of the List. 
+```swift
+public var isCursorAtBack: Bool
+```
+### isEmpty
+A boolean of whether the List is empty. 
+```swift
+public var isEmpty: Bool
+```
+### previous
+Retrieves the element at the poistion before the  current cursor poistion. Also moves the cursor  to that node. 
+```swift
+public var previous: Element?
+```
+### next
+Retrieves the element at the poistion after the  current cursor poistion. Also moves the cursor  to that node. 
+```swift
+public var next: Element?
+```
+### cursor
+Retrieves the element at the current iterator position  in the List. 
+```swift
+public var cursor: Element?
+```
+### back
+Retrieves the element at the back node of teh List. 
+```swift
+public var back: Element?
+```
+### front
+Retrieves the data at first node of the List. 
+```swift
+public var front: Element?
+```
+### description
+Conforms to Printable Protocol. 
+```swift
+public var description: String
 ```
