@@ -148,8 +148,3 @@ Searches the Graph for Bond Property Objects with the following name == ? and va
 ```swift
 public func search(BondProperty name: String, value: Int) -> OrderedMultiDictionary<String, Bond>
 ```
-### managedObjectContextDidSave
-The callback that NotificationCenter uses when changes occur in the Graph. 
-```swift
-public func managedObjectContextDidSave(notification: NSNotification)
-```
