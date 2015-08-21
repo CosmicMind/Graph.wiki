@@ -3,7 +3,7 @@
 
 * [Get Started](http://graphkit.io)
 * [Installation Guide](http://www.graphkit.io/tutorials/workspace)
-* [CocoaPods](https://cocoapods.org/?q=GK)
+* [CocoaPods (GK)](https://cocoapods.org/?q=GK)
 
 ### CocoaPods Support
 GraphKit is now on CocoaPods under the name [GK](https://cocoapods.org/?q=GK).
