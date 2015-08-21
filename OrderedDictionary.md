@@ -53,11 +53,6 @@ Constructor.
 ```swift
 public convenience init(elements: Array<(Key, Value?)>)
 ```
-### generate
-Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes using  index values [0...n-1]. 
-```swift
-public func generate() -> OrderedDictionary.Generator
-```
 ### operator [key 1...key n]
 Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 
 ```swift

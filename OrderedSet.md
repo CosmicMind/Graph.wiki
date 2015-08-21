@@ -43,11 +43,6 @@ Constructor.
 ```swift
 public convenience init(elements: Array<Element>)
 ```
-### generate
-Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes using  index values [0...n-1]. 
-```swift
-public func generate() -> OrderedSet.Generator
-```
 ### operator [0...count - 1]
 Allows array like access of the index.  Items are kept in order, so when iterating  through the items, they are returned in their  ordered form. 
 ```swift

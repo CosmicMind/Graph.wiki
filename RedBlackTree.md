@@ -38,11 +38,6 @@ Constructor where the tree is optionally allowed  to store uniqe or non-unique k
 ```swift
 public init(uniqueKeys: Bool)
 ```
-### generate
-Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes using  index values [0...n-1]. 
-```swift
-public func generate() -> RedBlackTree.Generator
-```
 ### countOf
 Conforms to ProbabilityType protocol. 
 ```swift
@@ -79,7 +74,7 @@ Removes a key / value pairs from the tree based on the key given.  If the tree a
 public func removeValueForKeys(keys: Array<Key>) -> RedBlackTree<Key, Value>?
 ```
 ### removeInstanceOfValueForKey
-Removes a single instance of a value for a key. This is  important when using non-unique keys. One a single instance of the key  is removed reather than all. 
+Removes a single instance of a value for a key. This is  important when using non-unique keys. 
 ```swift
 public func removeInstanceOfValueForKey(key: Key) -> Value?
 ```
@@ -103,6 +98,11 @@ Allows array like access of the index.  Items are kept in order, so when iterati
 ```swift
 public subscript(index: Int) -> (key: Key, value: Value?)
 ```
+### operator ["key1"..."keyN"]
+Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 
+```swift
+public subscript(key: Key) -> Value?
+```
 ### indexOf
 Returns the Index of a given member, or nil if the member is not present in the set. 
 ```swift
@@ -112,9 +112,4 @@ public func indexOf(keys: Key...) -> RedBlackTree.OrderedIndex
 Returns the Index of a given member, or nil if the member is not present in the set. 
 ```swift
 public func indexOf(keys: Array<Key>) -> RedBlackTree.OrderedIndex
-```
-### operator ["key1"..."keyN"]
-Property key mapping. If the key type is a  String, this feature allows access like a  Dictionary. 
-```swift
-public subscript(key: Key) -> Value?
 ```

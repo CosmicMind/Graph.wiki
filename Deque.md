@@ -28,11 +28,6 @@ Constructor.
 ```swift
 public init()
 ```
-### generate
-Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes. 
-```swift
-public func generate() -> Deque.Generator
-```
 ### insertAtFront
 Insert a new element at the front of the Deque. 
 ```swift

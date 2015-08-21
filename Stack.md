@@ -23,11 +23,6 @@ Constructor.
 ```swift
 public init()
 ```
-### generate
-Conforms to the SequenceType Protocol. Returns  the next value in the sequence of nodes. 
-```swift
-public func generate() -> Stack.Generator
-```
 ### push
 Insert a new element at the top of the Stack. 
 ```swift
