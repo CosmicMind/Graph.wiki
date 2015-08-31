@@ -1,3 +1,5 @@
+![GraphKit iOS](http://graphkit.io/GraphKitLogo.png)
+
 # Build Intelligent Software
 ### A powerful iOS / OSX framework for data-driven design.
 
@@ -68,7 +70,7 @@ let books = graph.search(EntityGroup: "Popular")
 let purchased = Action(type: "Purchased")
 purchased.addSubject(user)
 
-for (_, book) in books {
+for book in books {
     purchased.addObject(book)  
 }
 
@@ -83,10 +85,10 @@ As the user engages your application, GraphKit offers a probability interface to
 let graph = Graph()
 
 let purchases = graph.search(Action: "Purchased")
-let set = OrderedMultiSet&ltString>()
+let set = OrderedMultiSet<String>()
 
-for (_, purchase) in purchases {
-     for (_, book) in purchase!.objects.search("Book") {
+for purchase in purchases {
+     for book in purchase!.objects.search("Book") {
         set.insert(book!["genre"] as! String)
     }
 }
@@ -142,4 +144,5 @@ func graphDidInsertAction(graph: Graph, action: Action) {
 ### Contributors
 
 
-[Daniel Dahan](https://github.com/danieldahan)
+* [Daniel Dahan](https://github.com/danieldahan)
+* [Adam Dahan](https://github.com/adamdahan)
