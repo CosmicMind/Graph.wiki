@@ -1,6 +1,6 @@
-# GraphKit
+![GraphKit iOS](http://graphkit.io/GraphKitLogo.png)
 
-## Build Intelligent Software
+# Build Intelligent Software
 ### A powerful iOS / OSX framework for data-driven design.
 
 * [Get Started](http://graphkit.io)
@@ -122,8 +122,8 @@ graph.save()
 func graphDidInsertAction(graph: Graph, action: Action) {
     switch(action.type) {
     case "Clicked":
-      println(action.subjects.first.type) // User
-      println(action.objects.first.type) // Button
+      println(action.subjects.first?.type) // User
+      println(action.objects.first?.type) // Button
       break
     case "Swiped":
       // handle swipe
