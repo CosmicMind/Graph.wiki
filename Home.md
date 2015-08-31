@@ -1,6 +1,6 @@
 # GraphKit
 
-# Build Intelligent Software
+## Build Intelligent Software
 ### A powerful iOS / OSX framework for data-driven design.
 
 * [Get Started](http://graphkit.io)
