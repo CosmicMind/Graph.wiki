@@ -1,12 +1,12 @@
 ### search(entity: group: property)
 
-public func search(entity types: Array<String>, group names: Array<String>? = nil, property pairs: Array<(key: String, value: AnyObject?)>? = nil) -> SortedSet<Entity>
+```swiftpublic func search(entity types: Array<String>, group names: Array<String>? = nil, property pairs: Array<(key: String, value: AnyObject?)>? = nil) -> SortedSet<Entity>```
 
 ### search(action: group: property)
 
-public func search(action types: Array<String>, group names: Array<String>? = nil, property pairs: Array<(key: String, value: AnyObject?)>? = nil) -> SortedSet<Action>
+```swiftpublic func search(action types: Array<String>, group names: Array<String>? = nil, property pairs: Array<(key: String, value: AnyObject?)>? = nil) -> SortedSet<Action>```
 
 ### search(bond: group: property)
 
-public func search(bond types: Array<String>, group names: Array<String>? = nil, property pairs: Array<(key: String, value: AnyObject?)>? = nil) -> SortedSet<Bond>
+```swiftpublic func search(bond types: Array<String>, group names: Array<String>? = nil, property pairs: Array<(key: String, value: AnyObject?)>? = nil) -> SortedSet<Bond>```
 

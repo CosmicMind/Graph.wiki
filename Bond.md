@@ -1,78 +1,78 @@
 ### description
 
-public override var description: String
+```swiftpublic override var description: String```
 
 ### asJSON
 
-public var asJSON: JSON
+```swiftpublic var asJSON: JSON```
 
 ### nodeClass
 
-public var nodeClass: NSNumber
+```swiftpublic var nodeClass: NSNumber```
 
 ### type
 
-public var type: String
+```swiftpublic var type: String```
 
 ### id
 
-public var id: String
+```swiftpublic var id: String```
 
 ### createdDate
 
-public var createdDate: NSDate
+```swiftpublic var createdDate: NSDate```
 
 ### groups
 
-public var groups: SortedSet<String>
+```swiftpublic var groups: SortedSet<String>```
 
 ### properties
 
-public var properties: Dictionary<String, AnyObject>
+```swiftpublic var properties: Dictionary<String, AnyObject>```
 
 ### subject
 
-public var subject: Entity?
+```swiftpublic var subject: Entity?```
 
 ### object
 
-public var object: Entity?
+```swiftpublic var object: Entity?```
 
 ### init
 
-internal init(bond: ManagedBond)
+```swiftinternal init(bond: ManagedBond)```
 
 ### init
 
-public convenience init(type: String)
+```swiftpublic convenience init(type: String)```
 
 ### isEqual
 
-public override func isEqual(object: AnyObject?) -> Bool
+```swiftpublic override func isEqual(object: AnyObject?) -> Bool```
 
 ### addGroup
 
-public func addGroup(name: String) -> Bool
+```swiftpublic func addGroup(name: String) -> Bool```
 
 ### hasGroup
 
-public func hasGroup(name: String) -> Bool
+```swiftpublic func hasGroup(name: String) -> Bool```
 
 ### removeGroup
 
-public func removeGroup(name: String) -> Bool
+```swiftpublic func removeGroup(name: String) -> Bool```
 
 ### toggleGroup
 
-public func toggleGroup(name: String) -> Bool
+```swiftpublic func toggleGroup(name: String) -> Bool```
 
 ### properties
 
-public subscript(name: String) -> AnyObject?
+```swiftpublic subscript(name: String) -> AnyObject?```
 
 ### delete
 
-delete
+```swiftdelete
     
-    public func delete()
+    public func delete()```
 

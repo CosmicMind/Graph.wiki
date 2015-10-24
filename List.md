@@ -1,88 +1,88 @@
 ### internalDescription
 
-internal var internalDescription: String
+```swiftinternal var internalDescription: String```
 
 ### description
 
-public var description: String
+```swiftpublic var description: String```
 
 ### front
 
-public var front: Element?
+```swiftpublic var front: Element?```
 
 ### back
 
-public var back: Element?
+```swiftpublic var back: Element?```
 
 ### cursor
 
-public var cursor: Element?
+```swiftpublic var cursor: Element?```
 
 ### next
 
-public var next: Element?
+```swiftpublic var next: Element?```
 
 ### previous
 
-public var previous: Element?
+```swiftpublic var previous: Element?```
 
 ### isEmpty
 
-public var isEmpty: Bool
+```swiftpublic var isEmpty: Bool```
 
 ### isCursorAtBack
 
-public var isCursorAtBack: Bool
+```swiftpublic var isCursorAtBack: Bool```
 
 ### isCursorAtFront
 
-public var isCursorAtFront: Bool
+```swiftpublic var isCursorAtFront: Bool```
 
 ### init
 
-public init()
+```swiftpublic init()```
 
 ### removeAll
 
-public func removeAll()
+```swiftpublic func removeAll()```
 
 ### insertAtFront
 
-public func insertAtFront(element: Element)
+```swiftpublic func insertAtFront(element: Element)```
 
 ### removeAtFront
 
-public func removeAtFront() -> Element?
+```swiftpublic func removeAtFront() -> Element?```
 
 ### insertAtBack
 
-public func insertAtBack(element: Element)
+```swiftpublic func insertAtBack(element: Element)```
 
 ### removeAtBack
 
-public func removeAtBack() -> Element?
+```swiftpublic func removeAtBack() -> Element?```
 
 ### cursorToFront
 
-public func cursorToFront()
+```swiftpublic func cursorToFront()```
 
 ### cursorToBack
 
-public func cursorToBack()
+```swiftpublic func cursorToBack()```
 
 ### insertBeforeCursor
 
-public func insertBeforeCursor(element: Element)
+```swiftpublic func insertBeforeCursor(element: Element)```
 
 ### insertAfterCursor
 
-public func insertAfterCursor(element: Element)
+```swiftpublic func insertAfterCursor(element: Element)```
 
 ### removeAtCursor
 
-public func removeAtCursor() -> Element?
+```swiftpublic func removeAtCursor() -> Element?```
 
 ### reset
 
-private func reset()
+```swiftprivate func reset()```
 

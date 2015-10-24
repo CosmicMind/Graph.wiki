@@ -1,44 +1,44 @@
 ### currentFlags
 
-private var currentFlags: SCNetworkReachabilityFlags
+```swiftprivate var currentFlags: SCNetworkReachabilityFlags```
 
 ### queue
 
-private lazy var queue: dispatch_queue_t =
+```swiftprivate lazy var queue: dispatch_queue_t =```
 
 ### isRunningOnDevice
 
-public var isRunningOnDevice: Bool =
+```swiftpublic var isRunningOnDevice: Bool =```
 
 ### undefined
 
-public class func reachabilityForInternetConnection() -> Reachability
+```swiftpublic class func reachabilityForInternetConnection() -> Reachability```
 
 ### init
 
-public convenience init(reachability: SCNetworkReachability)
+```swiftpublic convenience init(reachability: SCNetworkReachability)```
 
 ### startWatcher
 
-public func startWatcher() -> Bool
+```swiftpublic func startWatcher() -> Bool```
 
 ### stopWatcher
 
-public func stopWatcher()
+```swiftpublic func stopWatcher()```
 
 ### watcherUpdate
 
-private func watcherUpdate()
+```swiftprivate func watcherUpdate()```
 
 ### statusDidChange
 
-private func statusDidChange(flags: SCNetworkReachabilityFlags)
+```swiftprivate func statusDidChange(flags: SCNetworkReachabilityFlags)```
 
 ### isRaachable
 
-private func isReachable(flags: SCNetworkReachabilityFlags) -> Bool
+```swiftprivate func isReachable(flags: SCNetworkReachabilityFlags) -> Bool```
 
 ### isWWAN
 
-private func isWWAN(flags: SCNetworkReachabilityFlags) -> Bool
+```swiftprivate func isWWAN(flags: SCNetworkReachabilityFlags) -> Bool```
 

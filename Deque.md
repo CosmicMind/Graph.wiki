@@ -1,44 +1,44 @@
 ### count
 
-public var count: Int
+```swiftpublic var count: Int```
 
 ### front
 
-public var front: Element?
+```swiftpublic var front: Element?```
 
 ### back
 
-public var back: Element?
+```swiftpublic var back: Element?```
 
 ### isEmpty
 
-public var isEmpty: Bool
+```swiftpublic var isEmpty: Bool```
 
 ### description
 
-public var description: String
+```swiftpublic var description: String```
 
 ### init
 
-public init()
+```swiftpublic init()```
 
 ### insertAtFront
 
-public func insertAtFront(element: Element)
+```swiftpublic func insertAtFront(element: Element)```
 
 ### removeAtFront
 
-public func removeAtFront() -> Element?
+```swiftpublic func removeAtFront() -> Element?```
 
 ### insertAtBack
 
-public func insertAtBack(element: Element)
+```swiftpublic func insertAtBack(element: Element)```
 
 ### removeAtBack
 
-public func removeAtBack() -> Element?
+```swiftpublic func removeAtBack() -> Element?```
 
 ### removeAll
 
-public func removeAll()
+```swiftpublic func removeAll()```
 

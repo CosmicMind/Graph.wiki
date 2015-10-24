@@ -1,32 +1,32 @@
 ### count
 
-public var count: Int
+```swiftpublic var count: Int```
 
 ### peek
 
-public var peek: Element?
+```swiftpublic var peek: Element?```
 
 ### isEmpty
 
-public var isEmpty: Bool
+```swiftpublic var isEmpty: Bool```
 
 ### description
 
-public var description: String
+```swiftpublic var description: String```
 
 ### init
 
-public init()
+```swiftpublic init()```
 
 ### enqueue
 
-public func enqueue(element: Element)
+```swiftpublic func enqueue(element: Element)```
 
 ### dequeue
 
-public func dequeue() -> Element?
+```swiftpublic func dequeue() -> Element?```
 
 ### removeAll
 
-public func removeAll()
+```swiftpublic func removeAll()```
 

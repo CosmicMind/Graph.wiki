@@ -1,94 +1,94 @@
 ### description
 
-public override var description: String
+```swiftpublic override var description: String```
 
 ### asJSON
 
-public var asJSON: JSON
+```swiftpublic var asJSON: JSON```
 
 ### nodeClass
 
-public var nodeClass: NSNumber
+```swiftpublic var nodeClass: NSNumber```
 
 ### type
 
-public var type: String
+```swiftpublic var type: String```
 
 ### id
 
-public var id: String
+```swiftpublic var id: String```
 
 ### createdDate
 
-public var createdDate: NSDate
+```swiftpublic var createdDate: NSDate```
 
 ### groups
 
-public var groups: SortedSet<String>
+```swiftpublic var groups: SortedSet<String>```
 
 ### properties
 
-public subscript(name: String) -> AnyObject?
+```swiftpublic subscript(name: String) -> AnyObject?```
 
 ### properties
 
-public var properties: Dictionary<String, AnyObject>
+```swiftpublic var properties: Dictionary<String, AnyObject>```
 
 ### actions
 
-actions
+```swiftactions
     
-    public var actions: SortedSet<Action>
+    public var actions: SortedSet<Action>```
 
 ### actionsWhenSubject
 
-public var actionsWhenSubject: SortedSet<Action>
+```swiftpublic var actionsWhenSubject: SortedSet<Action>```
 
 ### actionsWhenObject
 
-public var actionsWhenObject: SortedSet<Action>
+```swiftpublic var actionsWhenObject: SortedSet<Action>```
 
 ### bonds
 
-public var bonds: SortedSet<Bond>
+```swiftpublic var bonds: SortedSet<Bond>```
 
 ### bondsWhenSubject
 
-public var bondsWhenSubject: SortedSet<Bond>
+```swiftpublic var bondsWhenSubject: SortedSet<Bond>```
 
 ### bondsWhenObject
 
-public var bondsWhenObject: SortedSet<Bond>
+```swiftpublic var bondsWhenObject: SortedSet<Bond>```
 
 ### init
 
-internal init(entity: ManagedEntity)
+```swiftinternal init(entity: ManagedEntity)```
 
 ### init
 
-public convenience init(type: String)
+```swiftpublic convenience init(type: String)```
 
 ### isEqual
 
-public override func isEqual(object: AnyObject?) -> Bool
+```swiftpublic override func isEqual(object: AnyObject?) -> Bool```
 
 ### addGroup
 
-public func addGroup(name: String) -> Bool
+```swiftpublic func addGroup(name: String) -> Bool```
 
 ### hasGroup
 
-public func hasGroup(name: String) -> Bool
+```swiftpublic func hasGroup(name: String) -> Bool```
 
 ### removeGroup
 
-public func removeGroup(name: String) -> Bool
+```swiftpublic func removeGroup(name: String) -> Bool```
 
 ### toggleGroup
 
-public func toggleGroup(name: String) -> Bool
+```swiftpublic func toggleGroup(name: String) -> Bool```
 
 ### delete
 
-public func delete()
+```swiftpublic func delete()```
 

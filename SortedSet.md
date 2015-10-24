@@ -1,136 +1,136 @@
 ### asArray
 
-public var asArray: Array<Element>
+```swiftpublic var asArray: Array<Element>```
 
 ### description
 
-public var description: String
+```swiftpublic var description: String```
 
 ### first
 
-public var first: Element?
+```swiftpublic var first: Element?```
 
 ### last
 
-public var last: Element?
+```swiftpublic var last: Element?```
 
 ### isEmpty
 
-public var isEmpty: Bool
+```swiftpublic var isEmpty: Bool```
 
 ### startIndex
 
-public var startIndex: Int
+```swiftpublic var startIndex: Int```
 
 ### endIndex
 
-public var endIndex: Int
+```swiftpublic var endIndex: Int```
 
 ### init
 
-public override init()
+```swiftpublic override init()```
 
 ### init
 
-public convenience init(elements: Element...)
+```swiftpublic convenience init(elements: Element...)```
 
 ### init
 
-public convenience init(elements: Array<Element>)
+```swiftpublic convenience init(elements: Array<Element>)```
 
 ### operator [0...count - 1]
 
-public subscript(index: Int) -> Element
+```swiftpublic subscript(index: Int) -> Element```
 
 ### indexOf
 
-public func indexOf(element: Element) -> Int
+```swiftpublic func indexOf(element: Element) -> Int```
 
 ### contains
 
-public func contains(elements: Element...) -> Bool
+```swiftpublic func contains(elements: Element...) -> Bool```
 
 ### contains
 
-public func contains(elements: Array<Element>) -> Bool
+```swiftpublic func contains(elements: Array<Element>) -> Bool```
 
 ### countOf
 
-public override func countOf(elements: Element...) -> Int
+```swiftpublic override func countOf(elements: Element...) -> Int```
 
 ### countOf
 
-public override func countOf(elements: Array<Element>) -> Int
+```swiftpublic override func countOf(elements: Array<Element>) -> Int```
 
 ### insert
 
-public func insert(elements: Element...)
+```swiftpublic func insert(elements: Element...)```
 
 ### insert
 
-public func insert(elements: Array<Element>)
+```swiftpublic func insert(elements: Array<Element>)```
 
 ### remove
 
-public func remove(elements: Element...) -> SortedSet<Element>?
+```swiftpublic func remove(elements: Element...) -> SortedSet<Element>?```
 
 ### remove
 
-public func remove(elements: Array<Element>) -> SortedSet<Element>?
+```swiftpublic func remove(elements: Array<Element>) -> SortedSet<Element>?```
 
 ### removeAll
 
-public func removeAll()
+```swiftpublic func removeAll()```
 
 ### intersect
 
-public func intersect(set: SortedSet<Element>) -> SortedSet<Element>
+```swiftpublic func intersect(set: SortedSet<Element>) -> SortedSet<Element>```
 
 ### intersectInPlace
 
-public func intersectInPlace(set: SortedSet<Element>)
+```swiftpublic func intersectInPlace(set: SortedSet<Element>)```
 
 ### union
 
-public func union(set: SortedSet<Element>) -> SortedSet<Element>
+```swiftpublic func union(set: SortedSet<Element>) -> SortedSet<Element>```
 
 ### unionInPlace
 
-public func unionInPlace(set: SortedSet<Element>)
+```swiftpublic func unionInPlace(set: SortedSet<Element>)```
 
 ### subtract
 
-public func subtract(set: SortedSet<Element>) -> SortedSet<Element>
+```swiftpublic func subtract(set: SortedSet<Element>) -> SortedSet<Element>```
 
 ### subtractInPlace
 
-public func subtractInPlace(set: SortedSet<Element>)
+```swiftpublic func subtractInPlace(set: SortedSet<Element>)```
 
 ### exclusiveOr
 
-public func exclusiveOr(set: SortedSet<Element>) -> SortedSet<Element>
+```swiftpublic func exclusiveOr(set: SortedSet<Element>) -> SortedSet<Element>```
 
 ### exclusiveOrInPlace
 
-public func exclusiveOrInPlace(set: SortedSet<Element>)
+```swiftpublic func exclusiveOrInPlace(set: SortedSet<Element>)```
 
 ### isDisjointWith
 
-public func isDisjointWith(set: SortedSet<Element>) -> Bool
+```swiftpublic func isDisjointWith(set: SortedSet<Element>) -> Bool```
 
 ### isSubsetOf
 
-public func isSubsetOf(set: SortedSet<Element>) -> Bool
+```swiftpublic func isSubsetOf(set: SortedSet<Element>) -> Bool```
 
 ### isStrictSubsetOf
 
-public func isStrictSubsetOf(set: SortedSet<Element>) -> Bool
+```swiftpublic func isStrictSubsetOf(set: SortedSet<Element>) -> Bool```
 
 ### isSupersetOf
 
-public func isSupersetOf(set: SortedSet<Element>) -> Bool
+```swiftpublic func isSupersetOf(set: SortedSet<Element>) -> Bool```
 
 ### isStrictSupersetOf
 
-public func isStrictSupersetOf(set: SortedSet<Element>) -> Bool
+```swiftpublic func isStrictSupersetOf(set: SortedSet<Element>) -> Bool```
 

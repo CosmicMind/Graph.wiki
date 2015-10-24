@@ -1,72 +1,72 @@
 ### array
 
-public var array: Array<AnyObject>?
+```swiftpublic var array: Array<AnyObject>?```
 
 ### dictionary
 
-public var dictionary: Dictionary<String, AnyObject>?
+```swiftpublic var dictionary: Dictionary<String, AnyObject>?```
 
 ### description
 
-public var description: String
+```swiftpublic var description: String```
 
 ### string
 
-public var string: String?
+```swiftpublic var string: String?```
 
 ### int
 
-public var int: Int?
+```swiftpublic var int: Int?```
 
 ### double
 
-public var double: Double?
+```swiftpublic var double: Double?```
 
 ### double
 
-public var float: Float?
+```swiftpublic var float: Float?```
 
 ### bool
 
-public var bool: Bool?
+```swiftpublic var bool: Bool?```
 
 ### dataValue
 
-public var data: NSData?
+```swiftpublic var data: NSData?```
 
 ### parse
 
-public class func parse(data: NSData, options: NSJSONReadingOptions = .AllowFragments) -> JSON?
+```swiftpublic class func parse(data: NSData, options: NSJSONReadingOptions = .AllowFragments) -> JSON?```
 
 ### parse
 
-public class func parse(json: String) -> JSON?
+```swiftpublic class func parse(json: String) -> JSON?```
 
 ### serialize
 
-public class func serialize(object: AnyObject) -> NSData?
+```swiftpublic class func serialize(object: AnyObject) -> NSData?```
 
 ### stringify
 
-public class func stringify(object: AnyObject) -> String?
+```swiftpublic class func stringify(object: AnyObject) -> String?```
 
 ### init
 
-public required init(_ object: AnyObject)
+```swiftpublic required init(_ object: AnyObject)```
 
 ### operator [0...count - 1]
 
-public subscript(index: Int) -> AnyObject?
+```swiftpublic subscript(index: Int) -> AnyObject?```
 
 ### operator [0...count - 1]
 
-public subscript(index: Int) -> JSON?
+```swiftpublic subscript(index: Int) -> JSON?```
 
 ### operator [key 1...key n]
 
-public subscript(key: String) -> AnyObject?
+```swiftpublic subscript(key: String) -> AnyObject?```
 
 ### operator [key 1...key n]
 
-public subscript(key: String) -> JSON?
+```swiftpublic subscript(key: String) -> JSON?```
 

@@ -1,108 +1,108 @@
 ### description
 
-public var description: String
+```swiftpublic var description: String```
 
 ### first
 
-public var first: (key: Key, value: Value?)?
+```swiftpublic var first: (key: Key, value: Value?)?```
 
 ### last
 
-public var last: (key: Key, value: Value?)?
+```swiftpublic var last: (key: Key, value: Value?)?```
 
 ### isEmpty
 
-public var isEmpty: Bool
+```swiftpublic var isEmpty: Bool```
 
 ### startIndex
 
-public var startIndex: Int
+```swiftpublic var startIndex: Int```
 
 ### endIndex
 
-public var endIndex: Int
+```swiftpublic var endIndex: Int```
 
 ### keys
 
-public var keys: SortedDictionary.SortedKey
+```swiftpublic var keys: SortedDictionary.SortedKey```
 
 ### values
 
-public var values: SortedDictionary.SortedValue
+```swiftpublic var values: SortedDictionary.SortedValue```
 
 ### init
 
-public override init()
+```swiftpublic override init()```
 
 ### init
 
-public convenience init(elements: (Key, Value?)...)
+```swiftpublic convenience init(elements: (Key, Value?)...)```
 
 ### init
 
-public convenience init(elements: Array<(Key, Value?)>)
+```swiftpublic convenience init(elements: Array<(Key, Value?)>)```
 
 ### operator [key 1...key n]
 
-public subscript(key: Key) -> Value?
+```swiftpublic subscript(key: Key) -> Value?```
 
 ### operator [0...count - 1]
 
-public subscript(index: Int) -> (key: Key, value: Value?)
+```swiftpublic subscript(index: Int) -> (key: Key, value: Value?)```
 
 ### indexOf
 
-public func indexOf(key: Key) -> Int
+```swiftpublic func indexOf(key: Key) -> Int```
 
 ### countOf
 
-public override func countOf(keys: Key...) -> Int
+```swiftpublic override func countOf(keys: Key...) -> Int```
 
 ### countOf
 
-public override func countOf(keys: Array<Key>) -> Int
+```swiftpublic override func countOf(keys: Array<Key>) -> Int```
 
 ### insert
 
-public func insert(key: Key, value: Value?) -> Bool
+```swiftpublic func insert(key: Key, value: Value?) -> Bool```
 
 ### insert
 
-public func insert(elements: (Key, Value?)...)
+```swiftpublic func insert(elements: (Key, Value?)...)```
 
 ### insert
 
-public func insert(elements: Array<(Key, Value?)>)
+```swiftpublic func insert(elements: Array<(Key, Value?)>)```
 
 ### removeValueForKeys
 
-public func removeValueForKeys(keys: Key...) -> SortedDictionary<Key, Value>?
+```swiftpublic func removeValueForKeys(keys: Key...) -> SortedDictionary<Key, Value>?```
 
 ### removeValueForKeys
 
-public func removeValueForKeys(keys: Array<Key>) -> SortedDictionary<Key, Value>?
+```swiftpublic func removeValueForKeys(keys: Array<Key>) -> SortedDictionary<Key, Value>?```
 
 ### removeAll
 
-public func removeAll()
+```swiftpublic func removeAll()```
 
 ### updateValue
 
-public func updateValue(value: Value?, forKey: Key)
+```swiftpublic func updateValue(value: Value?, forKey: Key)```
 
 ### findValueForKey
 
-public func findValueForKey(key: Key) -> Value?
+```swiftpublic func findValueForKey(key: Key) -> Value?```
 
 ### search
 
-public func search(keys: Key...) -> SortedDictionary.SortedSearch
+```swiftpublic func search(keys: Key...) -> SortedDictionary.SortedSearch```
 
 ### search
 
-public func search(keys: Array<Key>) -> SortedDictionary.SortedSearch
+```swiftpublic func search(keys: Array<Key>) -> SortedDictionary.SortedSearch```
 
 ### traverse
 
-internal func traverse(key: Key, node: SortedDictionary.SortedNode, inout dict: SortedDictionary.SortedSearch)
+```swiftinternal func traverse(key: Key, node: SortedDictionary.SortedNode, inout dict: SortedDictionary.SortedSearch)```
 

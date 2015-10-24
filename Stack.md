@@ -1,32 +1,32 @@
 ### count
 
-public var count: Int
+```swiftpublic var count: Int```
 
 ### top
 
-public var top: Element?
+```swiftpublic var top: Element?```
 
 ### isEmpty
 
-public var isEmpty: Bool
+```swiftpublic var isEmpty: Bool```
 
 ### description
 
-public var description: String
+```swiftpublic var description: String```
 
 ### init
 
-public init()
+```swiftpublic init()```
 
 ### push
 
-public func push(element: Element)
+```swiftpublic func push(element: Element)```
 
 ### pop
 
-public func pop() -> Element?
+```swiftpublic func pop() -> Element?```
 
 ### removeAll
 
-public func removeAll()
+```swiftpublic func removeAll()```
 
