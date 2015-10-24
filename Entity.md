@@ -1,94 +1,140 @@
 ### description
 
-```swiftpublic override var description: String```
+```swift
+public override var description: String
+```
 
 ### asJSON
 
-```swiftpublic var asJSON: JSON```
+```swift
+public var asJSON: JSON
+```
 
 ### nodeClass
 
-```swiftpublic var nodeClass: NSNumber```
+```swift
+public var nodeClass: NSNumber
+```
 
 ### type
 
-```swiftpublic var type: String```
+```swift
+public var type: String
+```
 
 ### id
 
-```swiftpublic var id: String```
+```swift
+public var id: String
+```
 
 ### createdDate
 
-```swiftpublic var createdDate: NSDate```
+```swift
+public var createdDate: NSDate
+```
 
 ### groups
 
-```swiftpublic var groups: SortedSet<String>```
+```swift
+public var groups: SortedSet<String>
+```
 
 ### properties
 
-```swiftpublic subscript(name: String) -> AnyObject?```
+```swift
+public subscript(name: String) -> AnyObject?
+```
 
 ### properties
 
-```swiftpublic var properties: Dictionary<String, AnyObject>```
+```swift
+public var properties: Dictionary<String, AnyObject>
+```
 
 ### actions
 
-```swiftactions
+```swift
+actions
     
-    public var actions: SortedSet<Action>```
+    public var actions: SortedSet<Action>
+```
 
 ### actionsWhenSubject
 
-```swiftpublic var actionsWhenSubject: SortedSet<Action>```
+```swift
+public var actionsWhenSubject: SortedSet<Action>
+```
 
 ### actionsWhenObject
 
-```swiftpublic var actionsWhenObject: SortedSet<Action>```
+```swift
+public var actionsWhenObject: SortedSet<Action>
+```
 
 ### bonds
 
-```swiftpublic var bonds: SortedSet<Bond>```
+```swift
+public var bonds: SortedSet<Bond>
+```
 
 ### bondsWhenSubject
 
-```swiftpublic var bondsWhenSubject: SortedSet<Bond>```
+```swift
+public var bondsWhenSubject: SortedSet<Bond>
+```
 
 ### bondsWhenObject
 
-```swiftpublic var bondsWhenObject: SortedSet<Bond>```
+```swift
+public var bondsWhenObject: SortedSet<Bond>
+```
 
 ### init
 
-```swiftinternal init(entity: ManagedEntity)```
+```swift
+internal init(entity: ManagedEntity)
+```
 
 ### init
 
-```swiftpublic convenience init(type: String)```
+```swift
+public convenience init(type: String)
+```
 
 ### isEqual
 
-```swiftpublic override func isEqual(object: AnyObject?) -> Bool```
+```swift
+public override func isEqual(object: AnyObject?) -> Bool
+```
 
 ### addGroup
 
-```swiftpublic func addGroup(name: String) -> Bool```
+```swift
+public func addGroup(name: String) -> Bool
+```
 
 ### hasGroup
 
-```swiftpublic func hasGroup(name: String) -> Bool```
+```swift
+public func hasGroup(name: String) -> Bool
+```
 
 ### removeGroup
 
-```swiftpublic func removeGroup(name: String) -> Bool```
+```swift
+public func removeGroup(name: String) -> Bool
+```
 
 ### toggleGroup
 
-```swiftpublic func toggleGroup(name: String) -> Bool```
+```swift
+public func toggleGroup(name: String) -> Bool
+```
 
 ### delete
 
-```swiftpublic func delete()```
+```swift
+public func delete()
+```
 

@@ -1,72 +1,108 @@
 ### array
 
-```swiftpublic var array: Array<AnyObject>?```
+```swift
+public var array: Array<AnyObject>?
+```
 
 ### dictionary
 
-```swiftpublic var dictionary: Dictionary<String, AnyObject>?```
+```swift
+public var dictionary: Dictionary<String, AnyObject>?
+```
 
 ### description
 
-```swiftpublic var description: String```
+```swift
+public var description: String
+```
 
 ### string
 
-```swiftpublic var string: String?```
+```swift
+public var string: String?
+```
 
 ### int
 
-```swiftpublic var int: Int?```
+```swift
+public var int: Int?
+```
 
 ### double
 
-```swiftpublic var double: Double?```
+```swift
+public var double: Double?
+```
 
 ### double
 
-```swiftpublic var float: Float?```
+```swift
+public var float: Float?
+```
 
 ### bool
 
-```swiftpublic var bool: Bool?```
+```swift
+public var bool: Bool?
+```
 
 ### dataValue
 
-```swiftpublic var data: NSData?```
+```swift
+public var data: NSData?
+```
 
 ### parse
 
-```swiftpublic class func parse(data: NSData, options: NSJSONReadingOptions = .AllowFragments) -> JSON?```
+```swift
+public class func parse(data: NSData, options: NSJSONReadingOptions = .AllowFragments) -> JSON?
+```
 
 ### parse
 
-```swiftpublic class func parse(json: String) -> JSON?```
+```swift
+public class func parse(json: String) -> JSON?
+```
 
 ### serialize
 
-```swiftpublic class func serialize(object: AnyObject) -> NSData?```
+```swift
+public class func serialize(object: AnyObject) -> NSData?
+```
 
 ### stringify
 
-```swiftpublic class func stringify(object: AnyObject) -> String?```
+```swift
+public class func stringify(object: AnyObject) -> String?
+```
 
 ### init
 
-```swiftpublic required init(_ object: AnyObject)```
+```swift
+public required init(_ object: AnyObject)
+```
 
 ### operator [0...count - 1]
 
-```swiftpublic subscript(index: Int) -> AnyObject?```
+```swift
+public subscript(index: Int) -> AnyObject?
+```
 
 ### operator [0...count - 1]
 
-```swiftpublic subscript(index: Int) -> JSON?```
+```swift
+public subscript(index: Int) -> JSON?
+```
 
 ### operator [key 1...key n]
 
-```swiftpublic subscript(key: String) -> AnyObject?```
+```swift
+public subscript(key: String) -> AnyObject?
+```
 
 ### operator [key 1...key n]
 
-```swiftpublic subscript(key: String) -> JSON?```
+```swift
+public subscript(key: String) -> JSON?
+```
 

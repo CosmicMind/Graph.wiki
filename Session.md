@@ -1,12 +1,18 @@
 ### init
 
-```swiftpublic override init()```
+```swift
+public override init()
+```
 
 ### get
 
-```swiftpublic func get(url: NSURL, completion: (json: JSON?, error: NSError?) -> ())```
+```swift
+public func get(url: NSURL, completion: (json: JSON?, error: NSError?) -> ())
+```
 
 ### post
 
-```swiftpublic func post(url: NSURL, json: JSON?, completion: (json: JSON?, error: NSError?) -> ())```
+```swift
+public func post(url: NSURL, json: JSON?, completion: (json: JSON?, error: NSError?) -> ())
+```
 

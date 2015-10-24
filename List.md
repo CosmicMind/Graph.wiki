@@ -1,88 +1,132 @@
 ### internalDescription
 
-```swiftinternal var internalDescription: String```
+```swift
+internal var internalDescription: String
+```
 
 ### description
 
-```swiftpublic var description: String```
+```swift
+public var description: String
+```
 
 ### front
 
-```swiftpublic var front: Element?```
+```swift
+public var front: Element?
+```
 
 ### back
 
-```swiftpublic var back: Element?```
+```swift
+public var back: Element?
+```
 
 ### cursor
 
-```swiftpublic var cursor: Element?```
+```swift
+public var cursor: Element?
+```
 
 ### next
 
-```swiftpublic var next: Element?```
+```swift
+public var next: Element?
+```
 
 ### previous
 
-```swiftpublic var previous: Element?```
+```swift
+public var previous: Element?
+```
 
 ### isEmpty
 
-```swiftpublic var isEmpty: Bool```
+```swift
+public var isEmpty: Bool
+```
 
 ### isCursorAtBack
 
-```swiftpublic var isCursorAtBack: Bool```
+```swift
+public var isCursorAtBack: Bool
+```
 
 ### isCursorAtFront
 
-```swiftpublic var isCursorAtFront: Bool```
+```swift
+public var isCursorAtFront: Bool
+```
 
 ### init
 
-```swiftpublic init()```
+```swift
+public init()
+```
 
 ### removeAll
 
-```swiftpublic func removeAll()```
+```swift
+public func removeAll()
+```
 
 ### insertAtFront
 
-```swiftpublic func insertAtFront(element: Element)```
+```swift
+public func insertAtFront(element: Element)
+```
 
 ### removeAtFront
 
-```swiftpublic func removeAtFront() -> Element?```
+```swift
+public func removeAtFront() -> Element?
+```
 
 ### insertAtBack
 
-```swiftpublic func insertAtBack(element: Element)```
+```swift
+public func insertAtBack(element: Element)
+```
 
 ### removeAtBack
 
-```swiftpublic func removeAtBack() -> Element?```
+```swift
+public func removeAtBack() -> Element?
+```
 
 ### cursorToFront
 
-```swiftpublic func cursorToFront()```
+```swift
+public func cursorToFront()
+```
 
 ### cursorToBack
 
-```swiftpublic func cursorToBack()```
+```swift
+public func cursorToBack()
+```
 
 ### insertBeforeCursor
 
-```swiftpublic func insertBeforeCursor(element: Element)```
+```swift
+public func insertBeforeCursor(element: Element)
+```
 
 ### insertAfterCursor
 
-```swiftpublic func insertAfterCursor(element: Element)```
+```swift
+public func insertAfterCursor(element: Element)
+```
 
 ### removeAtCursor
 
-```swiftpublic func removeAtCursor() -> Element?```
+```swift
+public func removeAtCursor() -> Element?
+```
 
 ### reset
 
-```swiftprivate func reset()```
+```swift
+private func reset()
+```
 

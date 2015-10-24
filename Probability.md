@@ -1,24 +1,36 @@
 ### countOf
 
-```swiftpublic func countOf(elements: Element...) -> Int```
+```swift
+public func countOf(elements: Element...) -> Int
+```
 
 ### countOf
 
-```swiftpublic func countOf(elements: Array<Element>) -> Int```
+```swift
+public func countOf(elements: Array<Element>) -> Int
+```
 
 ### probabilityOf
 
-```swiftpublic func probabilityOf(elements: Element...) -> Double```
+```swift
+public func probabilityOf(elements: Element...) -> Double
+```
 
 ### probabilityOf
 
-```swiftpublic func probabilityOf(elements: Array<Element>) -> Double```
+```swift
+public func probabilityOf(elements: Array<Element>) -> Double
+```
 
 ### expectedValueOf
 
-```swiftpublic func expectedValueOf(trials: Int, elements: Element...) -> Double```
+```swift
+public func expectedValueOf(trials: Int, elements: Element...) -> Double
+```
 
 ### expectedValueOf
 
-```swiftpublic func expectedValueOf(trials: Int, elements: Array<Element>) -> Double```
+```swift
+public func expectedValueOf(trials: Int, elements: Array<Element>) -> Double
+```
 

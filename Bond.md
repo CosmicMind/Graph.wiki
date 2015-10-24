@@ -1,78 +1,116 @@
 ### description
 
-```swiftpublic override var description: String```
+```swift
+public override var description: String
+```
 
 ### asJSON
 
-```swiftpublic var asJSON: JSON```
+```swift
+public var asJSON: JSON
+```
 
 ### nodeClass
 
-```swiftpublic var nodeClass: NSNumber```
+```swift
+public var nodeClass: NSNumber
+```
 
 ### type
 
-```swiftpublic var type: String```
+```swift
+public var type: String
+```
 
 ### id
 
-```swiftpublic var id: String```
+```swift
+public var id: String
+```
 
 ### createdDate
 
-```swiftpublic var createdDate: NSDate```
+```swift
+public var createdDate: NSDate
+```
 
 ### groups
 
-```swiftpublic var groups: SortedSet<String>```
+```swift
+public var groups: SortedSet<String>
+```
 
 ### properties
 
-```swiftpublic var properties: Dictionary<String, AnyObject>```
+```swift
+public var properties: Dictionary<String, AnyObject>
+```
 
 ### subject
 
-```swiftpublic var subject: Entity?```
+```swift
+public var subject: Entity?
+```
 
 ### object
 
-```swiftpublic var object: Entity?```
+```swift
+public var object: Entity?
+```
 
 ### init
 
-```swiftinternal init(bond: ManagedBond)```
+```swift
+internal init(bond: ManagedBond)
+```
 
 ### init
 
-```swiftpublic convenience init(type: String)```
+```swift
+public convenience init(type: String)
+```
 
 ### isEqual
 
-```swiftpublic override func isEqual(object: AnyObject?) -> Bool```
+```swift
+public override func isEqual(object: AnyObject?) -> Bool
+```
 
 ### addGroup
 
-```swiftpublic func addGroup(name: String) -> Bool```
+```swift
+public func addGroup(name: String) -> Bool
+```
 
 ### hasGroup
 
-```swiftpublic func hasGroup(name: String) -> Bool```
+```swift
+public func hasGroup(name: String) -> Bool
+```
 
 ### removeGroup
 
-```swiftpublic func removeGroup(name: String) -> Bool```
+```swift
+public func removeGroup(name: String) -> Bool
+```
 
 ### toggleGroup
 
-```swiftpublic func toggleGroup(name: String) -> Bool```
+```swift
+public func toggleGroup(name: String) -> Bool
+```
 
 ### properties
 
-```swiftpublic subscript(name: String) -> AnyObject?```
+```swift
+public subscript(name: String) -> AnyObject?
+```
 
 ### delete
 
-```swiftdelete
+```swift
+delete
     
-    public func delete()```
+    public func delete()
+```
 

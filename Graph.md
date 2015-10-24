@@ -1,16 +1,24 @@
 ### init
 
-```swiftpublic override init()```
+```swift
+public override init()
+```
 
 ### save
 
-```swiftpublic func save()```
+```swift
+public func save()
+```
 
 ### save
 
-```swiftpublic func save(completion: ((success: Bool, error: NSError?) -> Void)?)```
+```swift
+public func save(completion: ((success: Bool, error: NSError?) -> Void)?)
+```
 
 ### worker
 
-```swiftinternal var worker: NSManagedObjectContext?```
+```swift
+internal var worker: NSManagedObjectContext?
+```
 

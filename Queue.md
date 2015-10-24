@@ -1,32 +1,48 @@
 ### count
 
-```swiftpublic var count: Int```
+```swift
+public var count: Int
+```
 
 ### peek
 
-```swiftpublic var peek: Element?```
+```swift
+public var peek: Element?
+```
 
 ### isEmpty
 
-```swiftpublic var isEmpty: Bool```
+```swift
+public var isEmpty: Bool
+```
 
 ### description
 
-```swiftpublic var description: String```
+```swift
+public var description: String
+```
 
 ### init
 
-```swiftpublic init()```
+```swift
+public init()
+```
 
 ### enqueue
 
-```swiftpublic func enqueue(element: Element)```
+```swift
+public func enqueue(element: Element)
+```
 
 ### dequeue
 
-```swiftpublic func dequeue() -> Element?```
+```swift
+public func dequeue() -> Element?
+```
 
 ### removeAll
 
-```swiftpublic func removeAll()```
+```swift
+public func removeAll()
+```
 
