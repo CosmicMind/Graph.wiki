@@ -55,9 +55,7 @@ public var properties: Dictionary<String, AnyObject>
 ### actions
 
 ```swift
-actions
-    
-    public var actions: SortedSet<Action>
+public var actions: SortedSet<Action>
 ```
 
 ### actionsWhenSubject

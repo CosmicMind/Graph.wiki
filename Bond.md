@@ -109,8 +109,6 @@ public subscript(name: String) -> AnyObject?
 ### delete
 
 ```swift
-delete
-    
-    public func delete()
+public func delete()
 ```
 

@@ -55,9 +55,7 @@ public subscript(name: String) -> AnyObject?
 ### subjects
 
 ```swift
-subjects
-    
-    public var subjects: SortedSet<Entity>
+public var subjects: SortedSet<Entity>
 ```
 
 ### objects
@@ -111,17 +109,13 @@ public func toggleGroup(name: String) -> Bool
 ### addSubject
 
 ```swift
-addSubject
-    
-    public func addSubject(entity: Entity) -> Bool
+public func addSubject(entity: Entity) -> Bool
 ```
 
 ### removeSubject
 
 ```swift
-removeSubject
-    
-    public func removeSubject(entity: Entity) -> Bool
+public func removeSubject(entity: Entity) -> Bool
 ```
 
 ### hasSubject
@@ -133,17 +127,13 @@ public func hasSubject(entity: Entity) -> Bool
 ### addObject
 
 ```swift
-addObject
-    
-    public func addObject(entity: Entity) -> Bool
+public func addObject(entity: Entity) -> Bool
 ```
 
 ### removeObject
 
 ```swift
-removeObject
-    
-    public func removeObject(entity: Entity) -> Bool
+public func removeObject(entity: Entity) -> Bool
 ```
 
 ### hasObject
@@ -155,8 +145,6 @@ public func hasObject(entity: Entity) -> Bool
 ### delete
 
 ```swift
-delete
-    
-    public func delete()
+public func delete()
 ```
 
