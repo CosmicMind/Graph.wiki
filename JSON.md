@@ -1,55 +1,55 @@
-### array
-
-```swift
-public var array: Array<AnyObject>?
-```
-
-### dictionary
-
-```swift
-public var dictionary: Dictionary<String, AnyObject>?
-```
-
 ### description
 
 ```swift
 public var description: String
 ```
 
-### string
+### asArray
 
 ```swift
-public var string: String?
+public var asArray: Array<AnyObject>?
 ```
 
-### int
+### asDictionary
 
 ```swift
-public var int: Int?
+public var asDictionary: Dictionary<String, AnyObject>?
 ```
 
-### double
+### asString
 
 ```swift
-public var double: Double?
+public var asString: String?
 ```
 
-### double
+### asInt
 
 ```swift
-public var float: Float?
+public var asInt: Int?
 ```
 
-### bool
+### asDouble
 
 ```swift
-public var bool: Bool?
+public var asDouble: Double?
 ```
 
-### dataValue
+### asFloat
 
 ```swift
-public var data: NSData?
+public var asFloat: Float?
+```
+
+### asBool
+
+```swift
+public var asBool: Bool?
+```
+
+### asNSData
+
+```swift
+public var asNSData: NSData?
 ```
 
 ### parse
