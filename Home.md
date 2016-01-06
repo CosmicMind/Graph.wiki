@@ -105,10 +105,10 @@ let user: Entity = Entity(type: "User")
 let book: Entity = Entity(type: "Book")
 
 // Create a Photo Entity type.
-let photo: Entity = Entity(type: "Book")
+let photo: Entity = Entity(type: "Photo")
 ```
 
-When a new Entity is created, a record in CoreData is made, which provides a unique ID for the object... [Learn more about Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity).
+When a new Entity is created, a record in CoreData is made, which provides a unique ID for the object. [Learn more about Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity).
 
 
 <a name="bond"></a>
