@@ -79,7 +79,7 @@ for (key, value) in user.properties {
 The Entity Class is part of the _NodeClass_ family, which defines objects used for modelling data. Each _NodeClass_ has a unique numerical value. To test the _NodeClass_ of an Entity, the following code may be used.
 
 ```swift
-if NodeClass.Entity.rawValue == user.nodeClass {
+if .Entity == user.nodeClass {
 	// Do something.
 }
 ```
