@@ -18,8 +18,8 @@ When a new Entity is created, a record in CoreData is made, which provides a uni
 Entity objects may store property values, which are key / value pairs. For example, setting the first name and age of a User. 
 
 ```swift
-user[“firstname”] = “Eve”
-user[“age”] = 27
+user["firstname"] = "Eve"
+user["age"] = 27
 ```
 
 When working with properties, all keys are of type String and values are of type AnyObject. This allows any data type to be saved as a property value. In the above example, the “firstname” value is of type String, and the “age” value is of type Int.
