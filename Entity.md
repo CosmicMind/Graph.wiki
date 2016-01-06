@@ -37,7 +37,7 @@ It is not necessary that all Entity objects of the same type have the same key /
 
 #### Accessing Property Key / Value Pairs
 
-Entity objects utilize optionals when working with properties. It is not necessary that all Entity objects of a given type have all the same property values. This reduces unnecessary overhead and works as a benefit when coding. For example, let’s access the age of a User Entity type. 
+Entity objects utilize optionals when working with properties. It is not necessary that all Entity objects of a given type have all the same property values. This reduces unnecessary overhead and works as a benefit when coding. For example, let’s access the _age_ of a User Entity type. 
 
 ```swift
 let age: Int? = user["age"] as? Int
@@ -62,4 +62,14 @@ Below is an example of deleting the _age_ property for the User Entity.
 
 ```swift
 user["age"] = nil
+```
+
+#### Iterating Property Key / Value Pairs
+
+To iterate through Entity properties, use the convenience instance property _properties_, which returns a _Dictionary<String, AnyObject>_ instance. Below is an example of iterating through the User Entity type properties.
+
+```swift
+for (key, value) in user.properties {
+	print("Key: \(key) with Value: \(value)")
+}
 ```
