@@ -113,7 +113,9 @@ let book: Entity = Entity(type: "Book")
 let photo: Entity = Entity(type: "Photo")
 ```
 
-When a new Entity is created, a record in CoreData is made, which provides a unique ID for the object. The Entity is not yet saved, so discarding an Entity does not create any unnecessary overhead. [Learn More About Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity)
+When a new Entity is created, a record in CoreData is made, which provides a unique ID for the object. The Entity is not yet saved, so discarding an Entity does not create any unnecessary overhead. 
+
+[Learn More About Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity)
 
 <a name="bond"></a>
 ### Bond
