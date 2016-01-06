@@ -1,3 +1,105 @@
+![GraphKit](http://www.graphkit.io/GK/GraphKit.png)
+
+## Welcome to GraphKit
+
+GraphKit is a data framework. A data framework solves the issue of modeling, mapping, moving, and manipulating data. GraphKit may be used in its simplest form to save and search for data, or it may be used to create robust data-driven applications. What makes GraphKit interesting is in its approach to take the dirty work out of writing algorithms, building recommendations, and driving application behavior.
+
+## Why use GraphKit?
+
+Working with data is complicated and usually left to the end of the application development lifecycle. It takes time to setup models with CoreData and even more time to make changes to that model. To ease the use of data in an application, and to make it more enjoyable, GraphKit removes the complexity and allows developers to focus on the parts they care about.
+
+With GraphKit, it becomes easy to map Entity models, create relationships, and build realtime predictive applications that bring a unique experience to your end user. Data structures within GraphKit have a probability extension that allow search queries to become more than simple dumps of data. All data changes can easily be observed to create a completely reactive experience for users, while easing the development of your application.
+
+## How To Get Started
+
+- [Download GraphKit](https://github.com/CosmicMind/GraphKit/archive/master.zip).
+- Explore the examples in the Examples directory.
+
+## Communication
+
+- If you **need help**, use [Stack Overflow](http://stackoverflow.com/questions/tagged/graphkit). (Tag 'graphkit')
+- If you'd like to **ask a general question**, use [Stack Overflow](http://stackoverflow.com/questions/tagged/graphkit).
+- If you **found a bug**, _and can provide steps to reliably reproduce it_, open an issue.
+- If you **have a feature request**, open an issue.
+- If you **want to contribute**, submit a pull request.
+
+### CocoaPods
+
+[CocoaPods](http://cocoapods.org) is a dependency manager for Cocoa projects. You can install it with the following command:
+
+```bash
+$ gem install cocoapods
+```
+
+> CocoaPods 0.39.0+ is required to build GraphKit 4.0.0+.
+
+To integrate GraphKit into your Xcode project using CocoaPods, specify it in your `Podfile`:
+
+```ruby
+source 'https://github.com/CocoaPods/Specs.git'
+platform :ios, '8.0'
+use_frameworks!
+
+pod 'GK', '~> 4.0'
+```
+
+Then, run the following command:
+
+```bash
+$ pod install
+```
+
+### Carthage Support
+
+Carthage is a decentralized dependency manager that builds your dependencies and provides you with binary frameworks.
+
+You can install Carthage with Homebrew using the following command:
+
+```bash
+$ brew update
+$ brew install carthage
+```
+To integrate GraphKit into your Xcode project using Carthage, specify it in your Cartfile:
+
+```bash
+github "CosmicMind/GraphKit"
+```
+
+Run carthage to build the framework and drag the built GraphKit.framework into your Xcode project.
+
+### Changelog
+
+The GraphKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the [Changelog](https://github.com/CosmicMind/GraphKit/wiki/Changelog) be reviewed prior to updating versions.
+
+### A Quick Tour  
+
+* [Entity](#entity)
+* [Bond](#bond)
+* [Action](#action)
+* [Groups](#groups)
+* [Probability](#probability)
+* [Data Driven](#datadriven)
+* [Faceted Search](#facetedsearch)
+* [JSON](#json)
+* [Data Structures](#datastructures)
+* [DoublyLinkedList](#doublylinkedlist)
+* [Stack](#stack)
+* [Queue](#queue)
+* [Deque](#deque)
+* [RedBlackTree](#redblacktree)
+* [SortedSet](#sortedset)
+* [SortedMultiSet](#sortedmultiset)
+* [SortedDictionary](#sorteddictionary)
+* [SortedMultiDictionary](#sortedmultidictionary)
+
+### Upcoming
+
+* Example Projects
+* Additional Data Structures
+
+<a name="entity"></a>
+### Entity
+
 An Entity is a model object that represents a person, place, or thing. For example a User, Button, Photo, Video, or Note -- pretty much anything that you would like to objectify. To distinguish between different Entity types, the type property is set upon instantiation of a new Entity object. For Example, creating different Entity types is as easy as the code below. 
 
 ```swift
@@ -11,95 +113,403 @@ let book: Entity = Entity(type: "Book")
 let photo: Entity = Entity(type: "Photo")
 ```
 
-When a new Entity is created, a record in CoreData is made, which provides a unique _id_ for the object. The Entity is not yet saved, so discarding an Entity does not create any unnecessary overhead.
+When a new Entity is created, a record in CoreData is made, which provides a unique ID for the object. The Entity is not yet saved, so discarding an Entity does not create any unnecessary overhead. 
 
-## Properties
+[Learn More About Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity)
 
-#### Setting Property Key / Value Pairs
+<a name="bond"></a>
+### Bond
 
-Entity objects may store property values, which are key / value pairs. For example, setting the first name and age of a User. 
-
-```swift
-user["firstname"] = "Eve"
-user["age"] = 27
-```
-
-When working with properties, all keys are of type _String_ and values are of type _AnyObject_. This allows any data type to be saved as a property value. In the above example, the _firstname_ value is of type _String_, and the _age_ value is of type _Int_.
-Since the value is of type _AnyObject_, it is easy to store binary data, such as UIImages, or NSData blobs. The following snippet demonstrates this. 
+A Bond is used to form a relationship between two Entity Objects. Like an Entity, a Bond also has a type property that specifies the collection to which it belongs to. A Bond's relationship structure is like a sentence, in that it has a Subject and Object. Let's look at an example to clarify this concept. Below is an example of two Entity Objects, a User and a Book, which have a relationship that is defined by the User being the Author of the Book. The relationship should read as, "User is Author of Book."
 
 ```swift
-let path: String = NSBundle.mainBundle().pathForResource("DefaultProfileImage", ofType: "png")!
+let graph: Graph = Graph()
 
-user["profileImage"] = UIImage(contentsOfFile: path)
-```
-
-It is not necessary that all Entity objects of the same type have the same key / value pairs. This is advantageous when an Entity may have a _nil_ value for a key. The purpose of this design is to avoid unnecessary storage of keys that are empty. The following section **Accessing Property Key / Value Pairs** shows how to leverage this feature.
-
-#### Accessing Property Key / Value Pairs
-
-Entity objects utilize optionals when working with properties. It is not necessary that all Entity objects of a given type have all the same property values. This reduces unnecessary overhead and works as a benefit when coding. For example, let’s access the _age_ of a User Entity type. 
-
-```swift
-let age: Int? = user["age"] as? Int
-
-if nil != age {
-	print("Age: \(age)")
-}
-```
-This statement could be shortened to a cleaner Swift style conditional block by combining the statement. 
-
-```swift
-if let age: Int = user["age"] as? Int {
-	print("Age: \(age)")
-}
-```
-
-#### Deleting Property Key / Value Pairs
-
-To delete an Entity property, it is a matter of setting the value to _nil_. Since Entity objects do not store _nil_ values, internally the property is deleted. When the property is accessed, the lack of a value will return _nil_, which then provides the same return value without having to store it, which makes the overall framework more efficient.
-
-Below is an example of deleting the _age_ property for the User Entity. 
-
-```swift
-user["age"] = nil
-```
-
-#### Iterating Property Key / Value Pairs
-
-To iterate through Entity properties, use the convenience instance property _properties_, which returns a _Dictionary<String, AnyObject>_ instance. Below is an example of iterating through the User Entity type properties.
-
-```swift
-for (key, value) in user.properties {
-	print("Key: \(key) with Value: \(value)")
-}
-```
-
-## NodeClass
-
-The Entity Class is part of the _NodeClass_ family, which defines objects used for modelling data. Each _NodeClass_ has a unique numerical value. To test the _NodeClass_ of an Entity, the following code may be used.
-
-```swift
-if NodeClass.Entity.rawValue == user.nodeClass {
-	// Do something.
-}
-```
-
-The _NodeClass_ is rarely used, though, it is mentioned to better understand how **Unique Identifiers** are composed within GraphKit.
-
-## Type
-
-Each Entity instance has a _type_ property that defines the collection the Entity instance belongs to. The _type_ property is set when initializing the Entity. For example, below is code that demonstrates how to initialize a User Entity type.
-
-```swift
 let user: Entity = Entity(type: "User")
+user["name"] = "Michael Talbot"
 
-print(user.type) // Output: "User"
-```  
+let book: Entity = Entity(type: "Book")
+book["title"] = "The Holographic Universe"
+book.addGroup("Physics")
 
-## Unique Identifier
+let author: Bond = Bond(type: "Author")
+author["written"] = "May 6th 1992"
+author.subject = user
+author.object = book
 
-Every Entity obtains a unique identifier value that is accessible through the instance _id_ property. The _id_ property is of type _String_ and is composed of the internal Entity _nodeClass_, the Entity _type_, and CoreData internal objectID value. The composition of the _id_ value is primarily to allow GraphKit models to be used in external systems. For the use within GraphKit, the _id_ property is the recommended approach to uniquely identifying objects. As an example, below is code that shows the _id_ value of a User Entity instance.
+graph.save()
+```
+
+<a name="action"></a>
+### Action
+
+An Action is used to form a relationship between many Entity Objects. Like an Entity, an Action also has a type property that specifies the collection to which it belongs to. An Action's relationship structure is like a sentence, in that it relates a collection of Subjects to a collection of Objects. Below is an example of a User purchasing many Books. It may be thought of as "User Purchased these Book(s)."
 
 ```swift
-print(user.id) // Output: "1Userp9"
+let graph: Graph = Graph()
+
+let user: Entity = Entity(type: "User")
+let books: Array<Entity> = graph.searchForEntity(types: ["Book"])
+
+let purchased: Action = Action(type: "Purchased")
+purchased.addSubject(user)
+
+for book in books {
+	purchased.addObject(book)
+}
+
+graph.save()
 ```
+
+<a name="groups"></a>
+### Groups
+
+Groups are used to organize Entities, Bonds, and Actions into different collections from their types. This allows multiple types to exist in a single collection. For example, a Photo and Video Entity type may exist in a group called Media. Another example may be including a Photo and Book Entity type in a Favorites group for your users' account. Below are examples of using groups.
+
+```swift
+let photo: Entity = Entity(type: "Photo")
+photo.addGroup("Media")
+photo.addGroup("Favorites")
+photo.addGroup("Holiday Album")
+
+let video: Entity = Entity(type: "Video")
+video.addGroup("Media")
+
+let book: Entity = Entity(type: "Book")
+book.addGroup("Favorites")
+book.addGroup("To Read")
+
+// Searching groups.
+let favorites: Array<Entity> = graph.searchForEntity(groups: ["Favorites"])
+```
+
+<a name="probability"></a>
+### Probability
+
+Probability is a core feature within GraphKit. Your application may be completely catered to your users' habits and usage. To demonstrate this wonderful feature, let's look at some examples:
+
+Determining the probability of rolling a 3 using a die of 6 numbers.
+
+```swift
+let die: Array<Int> = Array<Int>(arrayLiteral: 1, 2, 3, 4, 5, 6)
+print(die.probabilityOf(3)) // Output: 0.166666666666667
+```
+
+The expected value of rolling a 3 or 6 with 100 trials using a die of 6 numbers.
+
+```swift
+let die: Array<Int> = Array<Int>(arrayLiteral: 1, 2, 3, 4, 5, 6)
+print(die.expectedValueOf(100, elements: 3, 6)) // Output: 33.3333333333333
+```
+
+Recommending a Physics book if the user is likely to buy a Physics book.
+
+```swift
+let purchased: Array<Action> = graph.searchForAction(types: ["Purchased"])
+
+let pOfX: Double = purchased.probabilityOf { (action: Action) in
+	if let entity: Entity = action.objects.first {
+		if "Book" == entity.type {
+			return entity.hasGroup("Physics")
+		}
+	}
+	return false
+}
+
+if 33.33 < pOfX {
+	// Recommend a Physics book.
+}
+```
+
+<a name="datadriven"></a>
+### Data Driven
+
+As data moves through your application, the state of information may be observed to create a reactive experience. Below is an example of watching when a "User Clicked a Button".
+
+```swift
+// Set the UIViewController's Protocol to GraphDelegate.
+let graph: Graph = Graph()
+graph.delegate = self
+
+graph.watchForAction(types: ["Clicked"])
+
+let user: Entity = Entity(type: "User")
+let clicked: Action = Action(type: "Clicked")
+let button: Entity = Entity(type: "Button")
+
+clicked.addSubject(user)
+clicked.addObject(button)
+
+graph.save()
+
+// Delegate method.
+func graphDidInsertAction(graph: Graph, action: Action) {
+    switch(action.type) {
+    case "Clicked":
+      print(action.subjects.first?.type) // User
+      print(action.objects.first?.type) // Button
+    case "Swiped":
+      // Handle swipe.
+    default:break
+    }
+ }
+```
+
+<a name="facetedsearch"></a>
+### Faceted Search
+
+To explore the intricate relationships within the Graph, the search API adopts a faceted design. This allows the exploration of your data through any view point. The below examples show how to use the Graph search API:
+
+Searching multiple Entity types.
+
+```swift
+let collection: Array<Entity> = graph.searchForEntity(types: ["Photo", "Video"])
+```
+
+Searching multiple Entity groups.
+
+```swift
+let collection: Array<Entity> = graph.searchForEntity(groups: ["Media", "Favorites"])
+```
+
+Searching multiple Entity properties.
+
+```swift
+let collection: Array<Entity> = graph.searchForEntity(properties: [(key: "name", value: "Eve"), ("age", 27)])
+```
+
+Searching multiple facets simultaneously will aggregate all results into a single collection.
+
+```swift
+let collection: Array<Entity> = graph.searchForEntity(types: ["Photo", "Friends"], groups: ["Media", "Favorites"])
+```
+
+Filters may be used to narrow in on a search result. For example, searching a book title and group within purchases.
+
+```swift
+let collection: Array<Action> = graph.searchForAction(types: ["Purchased"]).filter { (action: Action) -> Bool in
+	if let entity: Entity = action.objects.first {
+		if "Book" == entity.type && "The Holographic Universe" == entity["title"] as? String  {
+			return entity.hasGroup("Physics")
+		}
+	}
+	return false
+}
+```
+
+<a name="json"></a>
+### JSON
+
+JSON is a widely used format for serializing data. GraphKit comes with a JSON toolset. Below are some examples of its usage.
+
+```swift
+// Serialize Dictionary.
+let data: NSData? = JSON.serialize(["user": ["username": "daniel", "password": "abc123", "token": 123456789]])
+
+// Parse NSData.
+let j1: JSON? = JSON.parse(data!)
+print(j1?["user"]?["username"]?.asString) // Output: "daniel"
+
+// Stringify.
+let stringified: String? = JSON.stringify(j1!)
+print(stringified) // Output: "{\"user\":{\"password\":\"abc123\",\"token\":123456789,\"username\":\"daniel\"}}"
+
+// Parse String.
+let j2: JSON? = JSON.parse(stringified!)
+print(j2?["user"]?["token"]?.asInt) // Output: 123456789
+```
+
+<a name="datastructures"></a>
+### Data Structures
+
+GraphKit comes packed with some powerful data structures to help write algorithms. The following structures are included: DoublyLinkedList, Stack, Queue, Deque, RedBlackTree, SortedSet, SortedMultiSet, SortedDictionary, and SortedMultiDictionary.
+
+<a name="doublylinkedlist"></a>
+### DoublyLinkedList
+
+The DoublyLinkedList data structure is excellent for large growing collections of data. Below is an example of its usage.
+
+```swift
+let listA: DoublyLinkedList<Int> = DoublyLinkedList<Int>()
+listA.insertAtFront(3)
+listA.insertAtFront(2)
+listA.insertAtFront(1)
+
+let listB: DoublyLinkedList<Int> = DoublyLinkedList<Int>()
+listB.insertAtBack(4)
+listB.insertAtBack(5)
+listB.insertAtBack(6)
+
+let listC: DoublyLinkedList<Int> = listA + listB
+
+listC.cursorToFront()
+repeat {
+	print(listC.cursor)
+} while nil != listC.next
+// Output:
+// 1
+// 2
+// 3
+// 4
+// 5
+// 6
+```
+
+<a name="stack"></a>
+### Stack
+
+The Stack data structure is a container of objects that are inserted and removed according to the last-in-first-out (LIFO) principle. Below is an example of its usage.
+
+```swift
+let stack: Stack<Int> = Stack<Int>()
+stack.push(1)
+stack.push(2)
+stack.push(3)
+
+while !stack.isEmpty {
+	print(stack.pop())
+}
+// Output:
+// 3
+// 2
+// 1
+```
+
+<a name="queue"></a>
+### Queue
+
+The Queue data structure is a container of objects that are inserted and removed according to the first-in-first-out (FIFO) principle. Below is an example of its usage.
+
+```swift
+let queue: Queue<Int> = Queue<Int>()
+queue.enqueue(1)
+queue.enqueue(2)
+queue.enqueue(3)
+
+while !queue.isEmpty {
+	print(queue.dequeue())
+}
+// Output:
+// 1
+// 2
+// 3
+```
+
+<a name="deque"></a>
+### Deque
+
+The Deque data structure is a container of objects that are inserted and removed according to the first-in-first-out (FIFO) and last-in-first-out (LIFO) principle. Essentially, a Deque is a Stack and Queue combined. Below are examples of its usage.
+
+```swift
+let dequeA: Deque<Int> = Deque<Int>()
+dequeA.insertAtBack(1)
+dequeA.insertAtBack(2)
+dequeA.insertAtBack(3)
+
+while !dequeA.isEmpty {
+	print(dequeA.removeAtFront())
+}
+// Output:
+// 1
+// 2
+// 3
+
+let dequeB: Deque<Int> = Deque<Int>()
+dequeB.insertAtBack(4)
+dequeB.insertAtBack(5)
+dequeB.insertAtBack(6)
+
+while !dequeB.isEmpty {
+	print(dequeB.removeAtBack())
+}
+// Output:
+// 6
+// 5
+// 4
+```
+
+<a name="redblacktree"></a>
+### RedBlackTree
+
+A RedBlackTree is a Balanced Binary Search Tree that maintains insert, remove, update, and search operations in a complexity of O(logn). The GraphKit implementation of a RedBlackTree also includes an order-statistic, which allows the data structure to be accessed using subscripts like an array or dictionary. RedBlackTrees may store unique keys or non-unique key values. Below is an example of its usage.
+
+```swift
+let rbA: RedBlackTree<Int, Int> = RedBlackTree<Int, Int>(uniqueKeys: true)
+
+for var i: Int = 1000; 0 < i; --i {
+	rbA.insert(1, value: 1)
+	rbA.insert(2, value: 2)
+	rbA.insert(3, value: 3)
+}
+print(rbA.count) // Output: 3
+```
+
+<a name="sortedset"></a>
+### SortedSet
+
+SortedSets are a powerful data structure for algorithm and analysis design. Elements within a SortedSet are unique and insert, remove, and search operations have a complexity of O(logn). The GraphKit implementation of a SortedSet also includes an order-statistic, which allows the data structure to be accessed using an index subscript like an array. Below are examples of its usage.
+
+```swift
+let graph: Graph = Graph()
+
+let setA: SortedSet<Bond> = SortedSet<Bond>(elements: graph.searchForBond(types: ["Author"]))
+let setB: SortedSet<Bond> = SortedSet<Bond>(elements: graph.searchForBond(types: ["Director"]))
+
+let setC: SortedSet<Entity> = SortedSet<Entity>(elements: graph.searchForEntity(groups: ["Physics"]))
+let setD: SortedSet<Entity> = SortedSet<Entity>(elements: graph.searchForEntity(groups: ["Math"]))
+
+let setE: SortedSet<Entity> = SortedSet<Entity>(elements: graph.searchForEntity(types: ["User"]))
+
+// Union.
+print((setA + setB).count) // Output: 3
+print(setA.union(setB).count) // Output: 3
+
+// Intersect.
+print(setC.intersect(setD).count) // Output: 1
+
+// Subset.
+print(setD < setC) // true
+print(setD.isSubsetOf(setC)) // true
+
+// Superset.
+print(setD > setC) // false
+print(setD.isSupersetOf(setC)) // false
+
+// Contains.
+print(setE.contains(setA.first!.subject!)) // true
+
+// Probability.
+print(setE.probabilityOf(setA.first!.subject!, setA.last!.subject!)) // 0.666666666666667
+```
+
+<a name="sortedmultiset"></a>
+### SortedMultiSet
+
+A SortedMultiSet is identical to a SortedSet, except that a SortedMultiSet allows non-unique elements. Look at [SortedSet](#sortedset) for examples of its usage.
+
+<a name="sorteddictionary"></a>
+### SortedDictionary
+
+A SortedDictionary is a powerful data structure that maintains a sorted set of keys with value pairs. Keys within a SortedDictionary are unique and insert, remove, update, and search operations have a complexity of O(logn).
+
+<a name="sortedmultidictionary"></a>
+### SortedMultiDictionary
+
+A SortedMultiDictionary is identical to a SortedDictionary, except that a SortedMultiDictionary allows non-unique keys. Below is an example of its usage.
+
+```swift
+let graph: Graph = Graph()
+
+let students: Array<Entity> = graph.searchForEntity(types: ["Student"])
+
+let dict: SortedMultiDictionary<String, Entity> = SortedMultiDictionary<String, Entity>()
+
+// Do something with an alphabetically SortedMultiDictionary of student Entity Objects.
+for student in students {
+	dict.insert(student["name"] as! String, value: student)
+}
+```
+
+### License
+
+[AGPL-3.0](http://choosealicense.com/licenses/agpl-3.0/)

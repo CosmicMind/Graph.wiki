@@ -11,7 +11,7 @@ let book: Entity = Entity(type: "Book")
 let photo: Entity = Entity(type: "Photo")
 ```
 
-When a new Entity is created, a record in CoreData is made, which provides a unique ID for the object. The Entity is not yet saved, so discarding an Entity does not create any unnecessary overhead.
+When a new Entity is created, a record in CoreData is made, which provides a unique _id_ for the object. The Entity is not yet saved, so discarding an Entity does not create any unnecessary overhead.
 
 ## Properties
 
@@ -72,4 +72,34 @@ To iterate through Entity properties, use the convenience instance property _pro
 for (key, value) in user.properties {
 	print("Key: \(key) with Value: \(value)")
 }
+```
+
+## NodeClass
+
+The Entity Class is part of the _NodeClass_ family, which defines objects used for modelling data. Each _NodeClass_ has a unique numerical value. To test the _NodeClass_ of an Entity, the following code may be used.
+
+```swift
+if NodeClass.Entity.rawValue == user.nodeClass {
+	// Do something.
+}
+```
+
+The _NodeClass_ is rarely used, though, it is mentioned to better understand how **Unique Identifiers** are composed within GraphKit.
+
+## Type
+
+Each Entity instance has a _type_ property that defines the collection the Entity instance belongs to. The _type_ property is set when initializing the Entity. For example, below is code that demonstrates how to initialize a User Entity type.
+
+```swift
+let user: Entity = Entity(type: "User")
+
+print(user.type) // Output: "User"
+```  
+
+## Unique Identifier
+
+Every Entity obtains a unique identifier value that is accessible through the instance _id_ property. The _id_ property is of type _String_ and is composed of the internal Entity _nodeClass_, the Entity _type_, and CoreData internal objectID value. The composition of the _id_ value is primarily to allow GraphKit models to be used in external systems. For the use within GraphKit, the _id_ property is the recommended approach to uniquely identifying objects. As an example, below is code that shows the _id_ value of a User Entity instance.
+
+```swift
+print(user.id) // Output: "1Userp9"
 ```
