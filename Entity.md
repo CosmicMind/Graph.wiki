@@ -202,7 +202,7 @@ let logo: Entity = Entity(type: "Logo")
 logo["image"] = UIImage(contentsOfFile: NSBundle.mainBundle().pathForResource("GraphKit", ofType: "png")!)
 
 graph.save { (success: Bool, error: NSError?) in
-		// Do something.
+	// Do something.
 }
 ```
 ## Deleting an Entity
