@@ -34,11 +34,9 @@ let path: String = NSBundle.mainBundle().pathForResource("Image", ofType: "png")
 book["coverImage"] = UIImage(contentsOfFile: path)
 ```
 
-It is not necessary that all Entity objects of the same type have the same key / value pairs. This is advantageous when an Entity may have a _nil_ value for a key. The purpose of this design is to avoid unnecessary storage of keys that are empty. The following section **Accessing Property Key / Value Pairs** shows how to leverage this feature.
-
 #### Accessing Property Key / Value Pairs
 
-Entity objects utilize optionals when working with properties. It is not necessary that all Entity objects of a given type have all the same property values. This reduces unnecessary overhead and works as a benefit when coding. For example, let’s access the _age_ of a User Entity type. 
+Entity objects utilize optionals when working with properties. It is not necessary that all Entity objects of a given type have the same property keys. This reduces unnecessary overhead and works as a benefit when coding. For example, let’s access the _age_ of a User Entity type. 
 
 ```swift
 let age: Int? = user["age"] as? Int
