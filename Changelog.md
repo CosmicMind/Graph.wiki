@@ -1,5 +1,9 @@
 The GraphKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the changelog be reviewed prior to updating versions.
 
+## 4.1.6
+
+* An example project that demonstrates searching and watching newly created Entity objects has been added to the Examples directory. 
+
 ## 4.1.5
 
 * GraphKit is moving to a BSD license.
