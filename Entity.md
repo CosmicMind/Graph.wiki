@@ -19,7 +19,7 @@ An Entity may add property key / value pairs that are accessed through subscript
 
 #### Setting Property Key / Value Pairs
 
-Entity objects may store property values, which are key / value pairs. For example, setting the first name and age of a User. 
+Entity objects may store property values, which are key / value pairs. For example, setting the _firstname_ and _age_ of a User. 
 
 ```swift
 user["firstname"] = "Eve"
