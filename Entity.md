@@ -15,7 +15,7 @@ When a new Entity is created, a record in CoreData is made, which provides a uni
 
 ## Properties
 
-An Entity may add property key / value pairs that are accessed through subscripts. Properties allow for Entity objects to act like a _Dictionary_ type that stores any amount of data in an easily accessible format. It is not necessary for all Entity objects of the same type to have the same key pairs. This is a major advantage, as the Entity becomes schemaless allowing for fast prototyping, and removing the need to migrate models between versions of your application. 
+An Entity may add property key / value pairs that are accessed through subscripts. Properties allow for Entity objects to act like a _Dictionary_ type that stores any amount of data in an easily accessible format. It is not necessary for all Entity objects of the same type to have the same keys. This is a major advantage, as the Entity becomes schemaless allowing for fast prototyping, and removing the need to migrate models between versions of your application. 
 
 #### Setting Property Key / Value Pairs
 
