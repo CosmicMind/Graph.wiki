@@ -152,7 +152,7 @@ for group in user.groups {
 
 ## NodeClass
 
-The Entity Class is part of the _NodeClass_ family, which defines objects used for modelling data. Each _NodeClass_ has a unique numerical value. To test the _NodeClass_ of an Entity, the following code may be used.
+The Entity Class is part of the _NodeClass_ family, which defines objects used for modelling data. Each _NodeClass_ has a unique value. To test the _NodeClass_ of an Entity, the following code may be used.
 
 ```swift
 if .Entity == user.nodeClass {
