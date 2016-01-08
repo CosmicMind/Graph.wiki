@@ -27,7 +27,7 @@ user["age"] = 27
 ```
 
 When working with properties, all keys are of type _String_ and values are of type _AnyObject_. This allows any data type to be saved as a property value. In the above example, the _firstname_ value is of type _String_, and the _age_ value is of type _Int_.
-Since the value is of type _AnyObject_, it is easy to store binary data, such as UIImages, or NSData blobs. The following snippet demonstrates this. 
+Since the value is of type _AnyObject_, it is easy to store binary data, such as _UIImage_, or _NSData_ types. The following snippet demonstrates this. 
 
 ```swift
 let path: String = NSBundle.mainBundle().pathForResource("Image", ofType: "png")!
