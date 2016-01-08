@@ -82,26 +82,26 @@ Entity objects are organized in collections when they are of the same type. For 
 To add a group to an Entity, use the _addGroup_ instance method. For example, you may have two Entity types, Photo and Video. To organize these two types into a single collection, we can add the _Favourites_ group to the Entity objects we want to include. The code below demonstrates this.
 
 ```swift
-// Added to the Favourites group.
+// Add to the Favorites group.
 let video1: Entity = Entity(type: "Video")
 video1.addGroup("Favourites")
 
-// Added to the Favourites group.
+// Add to the Favorites group.
 let video2: Entity = Entity(type: "Video")
 video2.addGroup("Favourites")
 
-// Not added to the Favourites group.
+// Do not add to the Favorites group.
 let video3: Entity = Entity(type: "Video")
 
-// Added to the Favourites group.
+// Add to the Favorites group.
 let photo1: Entity = Entity(type: "Photo")
 photo1.addGroup("Favourites")
 
-// Added to the Favourites group.
+// Add to the Favorites group.
 let photo1: Entity = Entity(type: "Photo")
 photo2.addGroup("Favourites")
 
-// Not added to the Favourites group.
+// Do not add to the Favorites group.
 let photo3: Entity = Entity(type: "Photo")
 ```
 
