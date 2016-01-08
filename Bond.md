@@ -14,7 +14,7 @@ let author: Bond = Bond(type: "Author")
 author.subject = user
 author.object = book
 ```
-Another way to think of this relationship through a sentence is, _the Book was Written by the User_. So now the Book is the _subject_, the User is the _object_, and Written is the relationship. In code, our example now looks like the following. 
+Another way to think of this relationship through a sentence structure is, _the Book was Written by the User_. So now the Book is the _subject_, the User is the _object_, and Written is the relationship. In code, our example now looks like the following. 
 
 ```swift
 // Create a Written Bond type.
