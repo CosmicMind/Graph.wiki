@@ -142,7 +142,7 @@ if video.hasGroup("Favorites") {
 
 #### Iterating Through Groups
 
-To iterate through the groups that an Entity is a part of, use the _groups_ instance property, which is an _Array<String>_ type. Below is an example of iterating through the groups of a given User Entity.
+To iterate through the groups that an Entity is a part of, use the _groups_ instance property, which is an _Array\<String\>_ type. Below is an example of iterating through the groups of a given User Entity.
 
 ```swift
 for group in user.groups {
