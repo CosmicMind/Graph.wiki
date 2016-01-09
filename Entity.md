@@ -180,7 +180,7 @@ Every Entity obtains a unique identifier value that is accessible through the in
 print(user.id) // Output: "1Userp9"
 ```
 
-## Saving an Entity
+## Saving An Entity
 
 When an Entity is created, a CoreData record is made, but it is not yet saved. Rather than saving each initialized Entity, or when adding new properties or groups, GraphKit uses a transaction approach. This means that many changes may be made to an Entity or collection of Entity objects, and the save may happen in a single call. If there is a failure for some reason, then none of the inserts, updates, or deletes are persisted. This feature allows complex mappings to be made without the worry of a single data point being lost. Below is an example of saving a collection of Entity objects in a single call. 
 
@@ -203,7 +203,7 @@ graph.save { (success: Bool, error: NSError?) in
 	// Do something.
 }
 ```
-## Deleting an Entity
+## Deleting An Entity
 
 To delete an Entity, use the _delete_ instance method. Below is an example of deleting an Entity and saving that deletion.
 
