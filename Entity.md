@@ -182,7 +182,7 @@ print(user.id) // Output: "1Userp9"
 
 ## Saving An Entity
 
-When an Entity is created, a CoreData record is made, but it is not yet saved. Rather than saving each initialized Entity, or when adding new properties or groups, GraphKit uses a transaction approach. This means that many changes may be made to an Entity or collection of Entity objects, and the save may happen in a single call. If there is a failure for some reason, then none of the inserts, updates, or deletes are persisted. This feature allows complex mappings to be made without the worry of a single data point being lost. Below is an example of saving a collection of Entity objects in a single call. 
+When an Entity is created, a CoreData record is made, but it is not yet saved. Rather than saving each initialized Entity, or when adding new properties or groups, GraphKit uses a transaction approach. This means that many changes may be made to an Entity or collection of Entity objects, and the save may happen in a single call. If there is a failure for some reason, then none of the inserts, updates, or deletes are persisted. This feature allows complex mappings to be made without the worry of a single data point being lost. Below is an example of saving a few Entity objects in a single call. 
 
 ```swift
 let graph: Graph = Graph()
