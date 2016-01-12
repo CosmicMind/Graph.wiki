@@ -79,7 +79,7 @@ To integrate GraphKit into your Xcode project using Carthage, specify it in your
 github "CosmicMind/GraphKit"
 ```
 
-Run carthage to build the framework and drag the built GraphKit.framework into your Xcode project.
+Run `carthage update` to build the framework and drag the built `GraphKit.framework` into your Xcode project.
 
 ## Changelog
 
@@ -131,7 +131,7 @@ company["name"] = "Apple"
 <a name="bond"></a>
 ## Bond
 
-A Bond is a model object that represents a relationship between two [Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity). To distinguish between different Bond types, the _type_ instance property is set upon instantiation of a new Bond. To form meaningful relationships, sentence structures are used, with a _subject_ and _object_ that form the relationship. For example, we have two Entity types, a Person and a Company. The relationship between the two is that the Person is an Employee of the Company. So how is this modeled? In a sentence it would be, _Person is Employee of Company_. The Person is the _subject_ in this case, and the _object_ is the Company. In code, the following is how this would be achieved.
+A Bond is a model object that represents a relationship between two [Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity). To distinguish between different Bond types, the _type_ instance property is set upon instantiation of a new Bond. To form meaningful relationships, sentence structures are used, with a _subject_ and _object_ that form the relationship. For example, we have two Entity types, a Person and a Company. The relationship between the two is that the Person is an Employee of the Company. So how is this modeled? In a sentence it would be, _Person is Employee of Company_. The Person is the _subject_, and the _object_ is the Company. In code, the following is how this would look.
 
 ```swift
 // Create a Person Entity.
