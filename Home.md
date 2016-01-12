@@ -62,7 +62,7 @@ Then, run the following command:
 $ pod install
 ```
 
-## Carthage Support
+## Carthage
 
 Carthage is a decentralized dependency manager that builds your dependencies and provides you with binary frameworks.
 
