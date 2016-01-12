@@ -113,55 +113,48 @@ GraphKit is a growing project and will encounter changes throughout its developm
 <a name="entity"></a>
 ## Entity
 
-An Entity is a model object that represents a person, place, or thing. For example a User, Button, Photo, Video, or Note -- pretty much anything that you would like to objectify. To distinguish between different Entity types, the _type_ instance property is set upon instantiation of a new Entity object. For Example, creating different Entity types is as easy as the code below.
+An Entity is a model object that represents a person, place, or thing. For example a Person, Company, Photo, Video, or Note -- pretty much anything that you would like to objectify. To distinguish between different Entity types, the _type_ instance property is set upon instantiation of a new Entity. For Example, creating different Entity types is as easy as the code below.
 
 ```swift
-// Create a User Entity type.
-let user: Entity = Entity(type: "User")
+// Create a Person Entity.
+let person: Entity = Entity(type: "Person")
+person["firstName"] = "Steve"
+person["lastName"] = "Jobs"
 
-// Create a Book Entity type.
-let book: Entity = Entity(type: "Book")
-
-// Create a Photo Entity type.
-let photo: Entity = Entity(type: "Photo")
+// Create a Company Entity.
+let company: Entity = Entity(type: "Company")
+company["name"] = "Apple"
 ```
 
-When a new Entity is created, a record in CoreData is made, which provides a unique _id_ for the object. The Entity is not yet saved, so discarding an Entity does not create any unnecessary overhead.
-
-[Learn More About Entity Objects](https://github.com/CosmicMind/GraphKit/wiki/Entity)
+[Learn More About Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity)
 
 <a name="bond"></a>
 ## Bond
 
-A Bond is a model object that represents a relationship between two [Entity](https://github.com/CosmicMind/GraphKit/wiki/Entity) objects. To distinguish between different Bond types, the _type_ instance property is set upon instantiation of a new Bond object. To form meaningful relationships, sentence structures are used, with a _subject_ and _object_ that form the relationship. For example, we have two Entity types, a User and a Book. The User is the Author of the Book, so how is this modeled? In a sentence it would be, _User is Author of Book_. The User is the _subject_ in this case, and the _object_ is the Book. In code, the following is how this would be modeled.
+A Bond is a model object that represents a relationship between two [Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity). To distinguish between different Bond types, the _type_ instance property is set upon instantiation of a new Bond. To form meaningful relationships, sentence structures are used, with a _subject_ and _object_ that form the relationship. For example, we have two Entity types, a Person and a Company. The relationship between the two is that the Person is an Employee of the Company. So how is this modeled? In a sentence it would be, _Person is Employee of Company_. The Person is the _subject_ in this case, and the _object_ is the Company. In code, the following is how this would be achieved.
 
 ```swift
-// Create a User Entity type.
-let user: Entity = Entity(type: "User")
+// Create a Person Entity.
+let person: Entity = Entity(type: "Person")
+person["firstName"] = "Mark"
+person["lastName"] = "Zuckerberg"
 
-// Create a Book Entity type.
-let book: Entity = Entity(type: "Book")
+// Create a Company Entity.
+let company: Entity = Entity(type: "Company")
+company["name"] = "Facebook"
 
-// Create an Author Bond type.
-let author: Bond = Bond(type: "Author")
-
-// Make the relationship.
-author.subject = user
-author.object = book
-```
-Another way to think of this relationship through a sentence structure is, _the Book was Written by the User_. So now the Book is the _subject_, the User is the _object_, and Written is the relationship. In code, our example now looks like the following.
-
-```swift
-// Create a Written Bond type.
-let written: Bond = Bond(type: "Written")
+// Create an Employee Bond.
+let employee: Bond = Bond(type: "Employee")
+employee["startDate"] = "February 4, 2004"
 
 // Make the relationship.
-written.subject = book
-written.object = user
+employee.subject = user
+employee.object = company
 ```
-Both approaches are acceptable, it really depends on how you would like to think of it.
 
-[Learn More About Bond Objects](https://github.com/CosmicMind/GraphKit/wiki/Bond)
+Notice that information about the relationship is stored within the Bond leaving both _Mark_ and _Facebook_ to form other relationships freely without any of the relationship information. This is a key principal when using Bonds.
+
+[Learn More About Bonds](https://github.com/CosmicMind/GraphKit/wiki/Bond)
 
 <a name="action"></a>
 ## Action
