@@ -90,9 +90,6 @@ video1.addGroup("Favorites")
 let video2: Entity = Entity(type: "Video")
 video2.addGroup("Favorites")
 
-// Do not add to the Favorites group.
-let video3: Entity = Entity(type: "Video")
-
 // Add to the Favorites group.
 let photo1: Entity = Entity(type: "Photo")
 photo1.addGroup("Favorites")
@@ -100,12 +97,9 @@ photo1.addGroup("Favorites")
 // Add to the Favorites group.
 let photo1: Entity = Entity(type: "Photo")
 photo2.addGroup("Favorites")
-
-// Do not add to the Favorites group.
-let photo3: Entity = Entity(type: "Photo")
 ```
 
-Now in the _Favorites_ group, there are Entities -- video1, video2, photo1, photo2, and not video3, and photo3. Although search is not discussed in this section, an example of how search is affected would better articulate this example. Below is how a search query would look when using groups, rather than types.
+Now in the _Favorites_ group, there are Entities -- video1, video2, photo1, and photo2. Although search is not discussed in this section, an example of how search is affected would better articulate this example. Below is how a search query would look when using groups, rather than types.
 
 ```swift
 let graph: Graph = Graph()
