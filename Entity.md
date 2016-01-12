@@ -3,12 +3,12 @@ An Entity is a model object that represents a person, place, or thing. For examp
 ```swift
 // Create a Person Entity.
 let person: Entity = Entity(type: "Person")
-person["firstName"] = "Steve"
-person["lastName"] = "Jobs"
+person["firstName"] = "Elon"
+person["lastName"] = "Musk"
 
 // Create a Company Entity.
 let company: Entity = Entity(type: "Company")
-company["name"] = "Apple"
+company["name"] = "Tesla Motors"
 ```
 
 ## Properties
@@ -20,8 +20,8 @@ An Entity may add property key / value pairs that are accessed through the subsc
 Entities may store property values, which are key / value pairs. For example, setting the _firstName_ and _age_ of a Person Entity.
 
 ```swift
-person["firstName"] = "Mandy"
-person["age"] = 31
+person["firstName"] = "Elon"
+person["age"] = 44
 ```
 
 When working with properties, all keys are of type _String_ and values are of type _AnyObject_. This allows any data type to be saved as a property value. In the above example, the _firstName_ value is of type _String_, and the _age_ value is of type _Int_.
@@ -29,7 +29,7 @@ When working with properties, all keys are of type _String_ and values are of ty
 Since the value is of type _AnyObject_, it is easy to store binary data, such as _UIImage_, or _NSData_ types. The following snippet demonstrates this.
 
 ```swift
-let path: String = NSBundle.mainBundle().pathForResource("MandyMoore", ofType: "png")!
+let path: String = NSBundle.mainBundle().pathForResource("ElonMusk", ofType: "png")!
 person["image"] = UIImage(contentsOfFile: path)
 ```
 
@@ -183,22 +183,22 @@ print(user.id) // Output: "1Userp9"
 
 ## Saving An Entity
 
-When an Entity is created, a CoreData record is made, but it is not yet saved. Rather than saving each initialized Entity, or when adding new properties or groups, GraphKit uses a transaction approach. This means that many changes may be made to an Entity or collection of Entity objects, and the save may happen in a single call. If there is a failure for some reason, then none of the inserts, updates, or deletes are persisted. This feature allows complex mappings to be made without the worry of a single data point being lost. Below is an example of saving a few Entity objects in a single call.
+When an Entity is created, a CoreData record is made, but it is not yet saved. Rather than saving each initialized Entity, or when adding new properties or groups, GraphKit uses a transaction approach. This means that many changes may be made to an Entity or collection of Entity objects, and the save may happen in a single call. If there is a failure for some reason, then none of the inserts, updates, or deletes are persisted. This feature allows complex mappings to be made without the worry of a single data point being lost. Below is an example of saving a couple Entity objects in a single call.
 
 ```swift
 let graph: Graph = Graph()
 
 let person: Entity = Entity(type: "Person")
-person["firstName"] = "Mandy"
-person["lastName"] = "Moore"
-person["age"] = 31
-person.addGroup("Female")
+person["firstName"] = "Elon"
+person["lastName"] = "Musk"
+person["age"] = 44
+person.addGroup("Male")
 
-let book: Entity = Entity(type: "Book")
-book["title"] = "The Holographic Universe"
-let path: String = NSBundle.mainBundle().pathForResource("Holographic", ofType: "png")!
-book["coverImage"] = UIImage(contentsOfFile: path)
-book.addGroup("Physics")
+let company: Entity = Entity(type: "Company")
+company["name"] = "Tesla Motors"
+let path: String = NSBundle.mainBundle().pathForResource("TeslaMotors", ofType: "png")!
+company["image"] = UIImage(contentsOfFile: path)
+company.addGroup("Automotive")
 
 graph.save { (success: Bool, error: NSError?) in
 	// Do something.

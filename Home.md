@@ -22,7 +22,7 @@ GraphKit is a CoreData framework written in Swift. GraphKit is designed to simpl
 
 ## Requirements
 
-* iOS 8.0+ / Mac OS X 10.9+ / tvOS 9.0+ / watchOS 2.0+
+* iOS 8.0+ / Mac OS X 10.9+
 * Xcode 7.2+
 
 ## Communication
@@ -118,12 +118,12 @@ An Entity is a model object that represents a person, place, or thing. For examp
 ```swift
 // Create a Person Entity.
 let person: Entity = Entity(type: "Person")
-person["firstName"] = "Steve"
-person["lastName"] = "Jobs"
+person["firstName"] = "Elon"
+person["lastName"] = "Musk"
 
 // Create a Company Entity.
 let company: Entity = Entity(type: "Company")
-company["name"] = "Apple"
+company["name"] = "Tesla Motors"
 ```
 
 [Learn More About Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity)
