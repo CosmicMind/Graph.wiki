@@ -34,9 +34,9 @@ GraphKit is a CoreData framework written in Swift.
 
 ## Installation
 > **Embedded frameworks require a minimum deployment target of iOS 8 or OS X Mavericks (10.9).**
-> - [Download GraphKit](https://github.com/CosmicMind/GraphKit/archive/master.zip).>
+> - [Download GraphKit](https://github.com/CosmicMind/GraphKit/archive/master.zip).
 
-### CocoaPods
+## CocoaPods
 
 [CocoaPods](http://cocoapods.org) is a dependency manager for Cocoa projects. You can install it with the following command:
 
@@ -62,7 +62,7 @@ Then, run the following command:
 $ pod install
 ```
 
-### Carthage Support
+## Carthage Support
 
 Carthage is a decentralized dependency manager that builds your dependencies and provides you with binary frameworks.
 
