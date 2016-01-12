@@ -2,7 +2,7 @@
 
 ## Welcome to GraphKit
 
-GraphKit is a CoreData framework written in Swift. GraphKit is designed to simplify the complexities when working with CoreData while providing a seamless Data-Driven architecture. 
+GraphKit is a CoreData framework written in Swift. GraphKit is designed to simplify the complexities when working with CoreData while providing a seamless Data-Driven architecture.
 
 ## Features
 
@@ -18,6 +18,7 @@ GraphKit is a CoreData framework written in Swift. GraphKit is designed to simpl
 - [x] Data-Driven Architecture
 - [x] Asynchronous Model Observation
 - [x] Comprehensive Unit Test Coverage
+- [x] Example Projects
 
 ## Requirements
 
