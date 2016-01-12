@@ -2,17 +2,26 @@
 
 ## Welcome to GraphKit
 
-GraphKit is a data framework. A data framework solves the issue of modeling, mapping, moving, and manipulating data. GraphKit may be used in its simplest form to save and search for data, or it may be used to create robust data-driven applications. What makes GraphKit interesting is in its approach to take the dirty work out of writing algorithms, building recommendations, and driving application behavior.
+GraphKit is a CoreData framework written in Swift.
 
-## Why use GraphKit?
+## Features
 
-Working with data is complicated and usually left to the end of the application development lifecycle. It takes time to setup models with CoreData and even more time to make changes to that model. To ease the use of data in an application, and to make it more enjoyable, GraphKit removes the complexity and allows developers to focus on the parts they care about.
-
-With GraphKit, it becomes easy to map Entity models, create relationships, and build realtime predictive applications that bring a unique experience to your end user. Data structures within GraphKit have a probability extension that allow search queries to become more than simple dumps of data. All data changes can easily be observed to create a completely reactive experience for users, while easing the development of your application.
+[x] Store Any Data Type, Including Binary Data
+[x] Relationship Modeling Without Configuration
+[x] Action Modeling For Analytics
+[x] Model With Graph Theory and Set Theory
+[x] Faceted Search API
+[x] Probability Extension For Predictive Analytics
+[x] Never Migrate Data Again
+[x] Library of Data Structures
+[x] Asynchronous / Synchronous Saving
+[x] Data-Driven Architecture
+[x] Asynchronous Model Observation
+[x] Comprehensive Unit Test Coverage
 
 ## How To Get Started
 
-- [Download GraphKit](https://github.com/CosmicMind/GraphKit/archive/master.zip).
+- Visit the [Getting Started](https://github.com/CosmicMind/GraphKit/wiki/Getting-Started) guide, which describes installation with CocoaPods and Carthage.
 - Explore the examples in the Examples directory.
 
 ## Communication
@@ -22,32 +31,6 @@ With GraphKit, it becomes easy to map Entity models, create relationships, and b
 - If you **found a bug**, _and can provide steps to reliably reproduce it_, open an issue.
 - If you **have a feature request**, open an issue.
 - If you **want to contribute**, submit a pull request.
-
-### CocoaPods
-
-[CocoaPods](http://cocoapods.org) is a dependency manager for Cocoa projects. You can install it with the following command:
-
-```bash
-$ gem install cocoapods
-```
-
-> CocoaPods 0.39.0+ is required to build GraphKit 4.0.0+.
-
-To integrate GraphKit into your Xcode project using CocoaPods, specify it in your `Podfile`:
-
-```ruby
-source 'https://github.com/CocoaPods/Specs.git'
-platform :ios, '8.0'
-use_frameworks!
-
-pod 'GK', '~> 4.0'
-```
-
-Then, run the following command:
-
-```bash
-$ pod install
-```
 
 ### Carthage Support
 
@@ -100,7 +83,7 @@ The GraphKit framework is a fast growing project and will encounter changes thro
 <a name="entity"></a>
 ### Entity
 
-An Entity is a model object that represents a person, place, or thing. For example a User, Button, Photo, Video, or Note -- pretty much anything that you would like to objectify. To distinguish between different Entity types, the _type_ instance property is set upon instantiation of a new Entity object. For Example, creating different Entity types is as easy as the code below. 
+An Entity is a model object that represents a person, place, or thing. For example a User, Button, Photo, Video, or Note -- pretty much anything that you would like to objectify. To distinguish between different Entity types, the _type_ instance property is set upon instantiation of a new Entity object. For Example, creating different Entity types is as easy as the code below.
 
 ```swift
 // Create a User Entity type.
@@ -120,7 +103,7 @@ When a new Entity is created, a record in CoreData is made, which provides a uni
 <a name="bond"></a>
 ### Bond
 
-A Bond is a model object that represents a relationship between two [Entity](https://github.com/CosmicMind/GraphKit/wiki/Entity) objects. To distinguish between different Bond types, the _type_ instance property is set upon instantiation of a new Bond object. To form meaningful relationships, sentence structures are used, with a _subject_ and _object_ that form the relationship. For example, we have two Entity types, a User and a Book. The User is the Author of the Book, so how is this modeled? In a sentence it would be, _User is Author of Book_. The User is the _subject_ in this case, and the _object_ is the Book. In code, the following is how this would be modeled. 
+A Bond is a model object that represents a relationship between two [Entity](https://github.com/CosmicMind/GraphKit/wiki/Entity) objects. To distinguish between different Bond types, the _type_ instance property is set upon instantiation of a new Bond object. To form meaningful relationships, sentence structures are used, with a _subject_ and _object_ that form the relationship. For example, we have two Entity types, a User and a Book. The User is the Author of the Book, so how is this modeled? In a sentence it would be, _User is Author of Book_. The User is the _subject_ in this case, and the _object_ is the Book. In code, the following is how this would be modeled.
 
 ```swift
 // Create a User Entity type.
@@ -136,7 +119,7 @@ let author: Bond = Bond(type: "Author")
 author.subject = user
 author.object = book
 ```
-Another way to think of this relationship through a sentence structure is, _the Book was Written by the User_. So now the Book is the _subject_, the User is the _object_, and Written is the relationship. In code, our example now looks like the following. 
+Another way to think of this relationship through a sentence structure is, _the Book was Written by the User_. So now the Book is the _subject_, the User is the _object_, and Written is the relationship. In code, our example now looks like the following.
 
 ```swift
 // Create a Written Bond type.
@@ -146,7 +129,7 @@ let written: Bond = Bond(type: "Written")
 written.subject = book
 written.object = user
 ```
-Both approaches are acceptable, it really depends on how you would like to think of it. 
+Both approaches are acceptable, it really depends on how you would like to think of it.
 
 [Learn More About Bond Objects](https://github.com/CosmicMind/GraphKit/wiki/Bond)
 
