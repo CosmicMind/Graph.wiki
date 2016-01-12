@@ -2,7 +2,7 @@
 
 ## Welcome to GraphKit
 
-GraphKit is a CoreData framework written in Swift.
+GraphKit is a CoreData framework written in Swift. GraphKit is designed to simplify the complexities when working with CoreData while providing a seamless Data-Driven architecture. 
 
 ## Features
 
@@ -34,7 +34,7 @@ GraphKit is a CoreData framework written in Swift.
 
 ## Installation
 > **Embedded frameworks require a minimum deployment target of iOS 8 or OS X Mavericks (10.9).**
-> - [Download GraphKit](https://github.com/CosmicMind/GraphKit/archive/master.zip).
+> - [Download GraphKit](https://github.com/CosmicMind/GraphKit/archive/master.zip)
 
 ## CocoaPods
 
@@ -84,6 +84,10 @@ Run carthage to build the framework and drag the built GraphKit.framework into y
 
 GraphKit is a growing project and will encounter changes throughout its development. It is recommended that the [Changelog](https://github.com/CosmicMind/GraphKit/wiki/Changelog) be reviewed prior to updating versions.
 
+## Examples
+
+* Visit the Examples directory to see example projects using GraphKit.
+
 ## A Tour  
 
 * [Entity](#entity)
@@ -104,11 +108,6 @@ GraphKit is a growing project and will encounter changes throughout its developm
 * [SortedMultiSet](#sortedmultiset)
 * [SortedDictionary](#sorteddictionary)
 * [SortedMultiDictionary](#sortedmultidictionary)
-
-## Upcoming
-
-* Example Projects
-* Additional Data Structures
 
 <a name="entity"></a>
 ## Entity
