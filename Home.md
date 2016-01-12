@@ -19,10 +19,10 @@ GraphKit is a CoreData framework written in Swift.
 - [x] Asynchronous Model Observation
 - [x] Comprehensive Unit Test Coverage
 
-## How To Get Started
+## Requirements
 
-- Visit the [Getting Started](https://github.com/CosmicMind/GraphKit/wiki/Getting-Started) guide, which describes installation with CocoaPods and Carthage.
-- Explore the examples in the Examples directory.
+* iOS 8.0+ / Mac OS X 10.9+ / tvOS 9.0+ / watchOS 2.0+
+* Xcode 7.2+
 
 ## Communication
 
@@ -31,6 +31,36 @@ GraphKit is a CoreData framework written in Swift.
 - If you **found a bug**, _and can provide steps to reliably reproduce it_, open an issue.
 - If you **have a feature request**, open an issue.
 - If you **want to contribute**, submit a pull request.
+
+## Installation
+> **Embedded frameworks require a minimum deployment target of iOS 8 or OS X Mavericks (10.9).**
+> - [Download GraphKit](https://github.com/CosmicMind/GraphKit/archive/master.zip).>
+
+### CocoaPods
+
+[CocoaPods](http://cocoapods.org) is a dependency manager for Cocoa projects. You can install it with the following command:
+
+```bash
+$ gem install cocoapods
+```
+
+> CocoaPods 0.39.0+ is required to build GraphKit 4.0.0+.
+
+To integrate GraphKit into your Xcode project using CocoaPods, specify it in your `Podfile`:
+
+```ruby
+source 'https://github.com/CocoaPods/Specs.git'
+platform :ios, '8.0'
+use_frameworks!
+
+pod 'GK', '~> 4.0'
+```
+
+Then, run the following command:
+
+```bash
+$ pod install
+```
 
 ### Carthage Support
 
@@ -50,11 +80,11 @@ github "CosmicMind/GraphKit"
 
 Run carthage to build the framework and drag the built GraphKit.framework into your Xcode project.
 
-### Changelog
+## Changelog
 
 The GraphKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the [Changelog](https://github.com/CosmicMind/GraphKit/wiki/Changelog) be reviewed prior to updating versions.
 
-### A Quick Tour  
+## A Tour  
 
 * [Entity](#entity)
 * [Bond](#bond)
@@ -75,13 +105,13 @@ The GraphKit framework is a fast growing project and will encounter changes thro
 * [SortedDictionary](#sorteddictionary)
 * [SortedMultiDictionary](#sortedmultidictionary)
 
-### Upcoming
+## Upcoming
 
 * Example Projects
 * Additional Data Structures
 
 <a name="entity"></a>
-### Entity
+## Entity
 
 An Entity is a model object that represents a person, place, or thing. For example a User, Button, Photo, Video, or Note -- pretty much anything that you would like to objectify. To distinguish between different Entity types, the _type_ instance property is set upon instantiation of a new Entity object. For Example, creating different Entity types is as easy as the code below.
 
@@ -101,7 +131,7 @@ When a new Entity is created, a record in CoreData is made, which provides a uni
 [Learn More About Entity Objects](https://github.com/CosmicMind/GraphKit/wiki/Entity)
 
 <a name="bond"></a>
-### Bond
+## Bond
 
 A Bond is a model object that represents a relationship between two [Entity](https://github.com/CosmicMind/GraphKit/wiki/Entity) objects. To distinguish between different Bond types, the _type_ instance property is set upon instantiation of a new Bond object. To form meaningful relationships, sentence structures are used, with a _subject_ and _object_ that form the relationship. For example, we have two Entity types, a User and a Book. The User is the Author of the Book, so how is this modeled? In a sentence it would be, _User is Author of Book_. The User is the _subject_ in this case, and the _object_ is the Book. In code, the following is how this would be modeled.
 
@@ -134,7 +164,7 @@ Both approaches are acceptable, it really depends on how you would like to think
 [Learn More About Bond Objects](https://github.com/CosmicMind/GraphKit/wiki/Bond)
 
 <a name="action"></a>
-### Action
+## Action
 
 An Action is used to form a relationship between many Entity Objects. Like an Entity, an Action also has a type property that specifies the collection to which it belongs to. An Action's relationship structure is like a sentence, in that it relates a collection of Subjects to a collection of Objects. Below is an example of a User purchasing many Books. It may be thought of as "User Purchased these Book(s)."
 
@@ -155,7 +185,7 @@ graph.save()
 ```
 
 <a name="groups"></a>
-### Groups
+## Groups
 
 Groups are used to organize Entities, Bonds, and Actions into different collections from their types. This allows multiple types to exist in a single collection. For example, a Photo and Video Entity type may exist in a group called Media. Another example may be including a Photo and Book Entity type in a Favorites group for your users' account. Below are examples of using groups.
 
@@ -177,7 +207,7 @@ let favorites: Array<Entity> = graph.searchForEntity(groups: ["Favorites"])
 ```
 
 <a name="probability"></a>
-### Probability
+## Probability
 
 Probability is a core feature within GraphKit. Your application may be completely catered to your users' habits and usage. To demonstrate this wonderful feature, let's look at some examples:
 
@@ -215,7 +245,7 @@ if 33.33 < pOfX {
 ```
 
 <a name="datadriven"></a>
-### Data Driven
+## Data Driven
 
 As data moves through your application, the state of information may be observed to create a reactive experience. Below is an example of watching when a "User Clicked a Button".
 
@@ -249,7 +279,7 @@ func graphDidInsertAction(graph: Graph, action: Action) {
 ```
 
 <a name="facetedsearch"></a>
-### Faceted Search
+## Faceted Search
 
 To explore the intricate relationships within the Graph, the search API adopts a faceted design. This allows the exploration of your data through any view point. The below examples show how to use the Graph search API:
 
@@ -291,7 +321,7 @@ let collection: Array<Action> = graph.searchForAction(types: ["Purchased"]).filt
 ```
 
 <a name="json"></a>
-### JSON
+## JSON
 
 JSON is a widely used format for serializing data. GraphKit comes with a JSON toolset. Below are some examples of its usage.
 
@@ -313,12 +343,12 @@ print(j2?["user"]?["token"]?.asInt) // Output: 123456789
 ```
 
 <a name="datastructures"></a>
-### Data Structures
+## Data Structures
 
 GraphKit comes packed with some powerful data structures to help write algorithms. The following structures are included: DoublyLinkedList, Stack, Queue, Deque, RedBlackTree, SortedSet, SortedMultiSet, SortedDictionary, and SortedMultiDictionary.
 
 <a name="doublylinkedlist"></a>
-### DoublyLinkedList
+## DoublyLinkedList
 
 The DoublyLinkedList data structure is excellent for large growing collections of data. Below is an example of its usage.
 
@@ -349,7 +379,7 @@ repeat {
 ```
 
 <a name="stack"></a>
-### Stack
+## Stack
 
 The Stack data structure is a container of objects that are inserted and removed according to the last-in-first-out (LIFO) principle. Below is an example of its usage.
 
@@ -369,7 +399,7 @@ while !stack.isEmpty {
 ```
 
 <a name="queue"></a>
-### Queue
+## Queue
 
 The Queue data structure is a container of objects that are inserted and removed according to the first-in-first-out (FIFO) principle. Below is an example of its usage.
 
@@ -389,7 +419,7 @@ while !queue.isEmpty {
 ```
 
 <a name="deque"></a>
-### Deque
+## Deque
 
 The Deque data structure is a container of objects that are inserted and removed according to the first-in-first-out (FIFO) and last-in-first-out (LIFO) principle. Essentially, a Deque is a Stack and Queue combined. Below are examples of its usage.
 
@@ -422,7 +452,7 @@ while !dequeB.isEmpty {
 ```
 
 <a name="redblacktree"></a>
-### RedBlackTree
+## RedBlackTree
 
 A RedBlackTree is a Balanced Binary Search Tree that maintains insert, remove, update, and search operations in a complexity of O(logn). The GraphKit implementation of a RedBlackTree also includes an order-statistic, which allows the data structure to be accessed using subscripts like an array or dictionary. RedBlackTrees may store unique keys or non-unique key values. Below is an example of its usage.
 
@@ -438,7 +468,7 @@ print(rbA.count) // Output: 3
 ```
 
 <a name="sortedset"></a>
-### SortedSet
+## SortedSet
 
 SortedSets are a powerful data structure for algorithm and analysis design. Elements within a SortedSet are unique and insert, remove, and search operations have a complexity of O(logn). The GraphKit implementation of a SortedSet also includes an order-statistic, which allows the data structure to be accessed using an index subscript like an array. Below are examples of its usage.
 
@@ -476,17 +506,17 @@ print(setE.probabilityOf(setA.first!.subject!, setA.last!.subject!)) // 0.666666
 ```
 
 <a name="sortedmultiset"></a>
-### SortedMultiSet
+## SortedMultiSet
 
 A SortedMultiSet is identical to a SortedSet, except that a SortedMultiSet allows non-unique elements. Look at [SortedSet](#sortedset) for examples of its usage.
 
 <a name="sorteddictionary"></a>
-### SortedDictionary
+## SortedDictionary
 
 A SortedDictionary is a powerful data structure that maintains a sorted set of keys with value pairs. Keys within a SortedDictionary are unique and insert, remove, update, and search operations have a complexity of O(logn).
 
 <a name="sortedmultidictionary"></a>
-### SortedMultiDictionary
+## SortedMultiDictionary
 
 A SortedMultiDictionary is identical to a SortedDictionary, except that a SortedMultiDictionary allows non-unique keys. Below is an example of its usage.
 
@@ -503,7 +533,7 @@ for student in students {
 }
 ```
 
-### License
+## License
 
 Copyright (C) 2015 - 2016, Daniel Dahan and CosmicMind, Inc. <http://cosmicmind.io>. All rights reserved.
 
