@@ -12,11 +12,14 @@ company["name"] = "Facebook"
 
 // Create an Employee Bond type.
 let employee: Bond = Bond(type: "Employee")
+employee["startdate"] = "February 4, 2004"
 
 // Make the relationship.
 employee.subject = user
 employee.object = company
 ```
+
+Notice that information about the relationship is stored within the Bond object leaving both _Mark_ and _Facebook_ to form other relationships freely without any of the relationship information. This is a key principal when using Bond objects.
 
 ## Subject
 
