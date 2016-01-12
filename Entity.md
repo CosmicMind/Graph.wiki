@@ -3,8 +3,8 @@ An Entity is a model object that represents a person, place, or thing. For examp
 ```swift
 // Create a Person Entity.
 let person: Entity = Entity(type: "Person")
-person["firstname"] = "Steve"
-person["lastname"] = "Jobs"
+person["firstName"] = "Steve"
+person["lastName"] = "Jobs"
 
 // Create a Company Entity.
 let company: Entity = Entity(type: "Company")
@@ -17,14 +17,14 @@ An Entity may add property key / value pairs that are accessed through the subsc
 
 #### Setting Property Key / Value Pairs
 
-Entities may store property values, which are key / value pairs. For example, setting the _firstname_ and _age_ of a Person Entity.
+Entities may store property values, which are key / value pairs. For example, setting the _firstName_ and _age_ of a Person Entity.
 
 ```swift
-person["firstname"] = "Mandy"
+person["firstName"] = "Mandy"
 person["age"] = 31
 ```
 
-When working with properties, all keys are of type _String_ and values are of type _AnyObject_. This allows any data type to be saved as a property value. In the above example, the _firstname_ value is of type _String_, and the _age_ value is of type _Int_.
+When working with properties, all keys are of type _String_ and values are of type _AnyObject_. This allows any data type to be saved as a property value. In the above example, the _firstName_ value is of type _String_, and the _age_ value is of type _Int_.
 
 Since the value is of type _AnyObject_, it is easy to store binary data, such as _UIImage_, or _NSData_ types. The following snippet demonstrates this.
 
@@ -55,31 +55,31 @@ if let age: Int = person["age"] as? Int {
 
 #### Deleting Property Key / Value Pairs
 
-To delete an Entity property, it is a matter of setting the value to _nil_. Since Entity objects do not store _nil_ values, internally the property is deleted. When the property is accessed, the lack of a value will return _nil_, which then provides the same return value without having to store it, which makes the overall framework more efficient.
+To delete an Entity property, it is a matter of setting the value to _nil_. Since Entities do not store _nil_ values, internally the property is deleted. When the property is accessed, the lack of a value will return _nil_, which then provides the same return value without having to store it, and makes the overall framework more efficient.
 
-Below is an example of deleting the _age_ property for the User Entity.
+Below is an example of deleting the _age_ property for a Person Entity.
 
 ```swift
-user["age"] = nil
+person["age"] = nil
 ```
 
 #### Iterating Through Property Key / Value Pairs
 
-To iterate through Entity properties, use the convenience instance property _properties_, which returns a _Dictionary<String, AnyObject>_ instance. Below is an example of iterating through the User Entity type properties.
+To iterate through Entity properties, use the convenience instance property _properties_, which returns a _Dictionary\<String, AnyObject\>_ instance. Below is an example of iterating through a Person Entity's properties.
 
 ```swift
-for (key, value) in user.properties {
+for (key, value) in person.properties {
 	print("Key: \(key) with Value: \(value)")
 }
 ```
 
 ## Groups
 
-Entity objects are organized in collections when they are of the same type. For example, you may have a collection of Book Entity objects, Video Entity objects, Note Entity objects, and so on. What happens when your model needs to organize Entity objects that are of different types into a collection. This is where groups come in. Through groups, it is possible to organize Entity objects of different types, or even the same type, into organized collections.
+Entities are organized in collections when they are of the same type. For example, you may have a collection of Book Entities, Video Entities, Note Entities, and so on. What happens when your model needs to organize Entities that are of different types into a collection? This is where groups come in. Through groups, it is possible to organize Entities of different types, or even the same type, into organized collections.
 
 #### Adding Groups
 
-To add a group to an Entity, use the _addGroup_ instance method. For example, you may have two Entity types, Photo and Video. To organize these two types into a single collection, we can add the _Favorites_ group to the Entity objects we want to include. The code below demonstrates this.
+To add a group to an Entity, use the _addGroup_ instance method. For example, you may have two Entity types, Photo and Video. In your application, you are allowing your user to store a favorites list of different media items. To organize these two types into a single collection, we can add the _Favorites_ group to the Entities we want to include. The code below demonstrates this.
 
 ```swift
 // Add to the Favorites group.
@@ -105,7 +105,7 @@ photo2.addGroup("Favorites")
 let photo3: Entity = Entity(type: "Photo")
 ```
 
-Now in the _Favorites_ group, there are Entity objects, (video1, video2, photo1, photo2), and not (video3, and photo3). Although search is not discussed in this section, an example of how search is affected would better articulate this example. Below is how a search query would look when using groups, rather than types.
+Now in the _Favorites_ group, there are Entities -- video1, video2, photo1, photo2, and not video3, and photo3. Although search is not discussed in this section, an example of how search is affected would better articulate this example. Below is how a search query would look when using groups, rather than types.
 
 ```swift
 let graph: Graph = Graph()
@@ -118,7 +118,8 @@ let favoritesA: Array<Entity> = graph.searchForEntity(types: ["Photo", "Video"])
 // Search with groups.
 let favoritesB: Array<Entity> = graph.searchForEntity(groups: ["Favorites"])
 ```
-Both search results would be equal, though, what if a new type is added to _Favorites_?. Maintenance would become an issue. When searching by groups, adding as many types to _Favorites_  would require zero maintenance for the search queries.
+
+Both search results would be equal, though, what if a new type is added to _Favorites_, such as Book?. Maintenance would become an issue. When searching by groups, adding as many types to _Favorites_  would require zero maintenance for the search queries.
 
 #### Removing Groups
 
@@ -142,20 +143,20 @@ if video.hasGroup("Favorites") {
 
 #### Iterating Through Groups
 
-To iterate through the groups that an Entity is a part of, use the _groups_ instance property, which is an _Array\<String\>_ type. Below is an example of iterating through the groups of a given User Entity.
+To iterate through the groups that an Entity is a part of, use the _groups_ instance property, which is an _Array\<String\>_ type. Below is an example of iterating through the groups of a given Person Entity.
 
 ```swift
-for group in user.groups {
+for group in person.groups {
 	print("Group: \(group)")
 }
 ```
 
 ## NodeClass
 
-The Entity Class is part of the _NodeClass_ family, which defines objects used for modelling data. To test the _NodeClass_ of an Entity, the following code may be used.
+The Entity Class is part of the _NodeClass_ family, which defines objects used for modeling data. To test the _NodeClass_ of an Entity, the following code may be used.
 
 ```swift
-if .Entity == user.nodeClass {
+if .Entity == person.nodeClass {
 	// Do something.
 }
 ```
@@ -187,17 +188,17 @@ When an Entity is created, a CoreData record is made, but it is not yet saved. R
 ```swift
 let graph: Graph = Graph()
 
-let user: Entity = Entity(type: "User")
-user["firstname"] = "Eve"
-user["age"] = 27
-user.addGroup("Female")
+let person: Entity = Entity(type: "Person")
+person["firstName"] = "Mandy"
+person["lastName"] = "Moore"
+person["age"] = 31
+person.addGroup("Female")
 
 let book: Entity = Entity(type: "Book")
 book["title"] = "The Holographic Universe"
+let path: String = NSBundle.mainBundle().pathForResource("Holographic", ofType: "png")!
+book["coverImage"] = UIImage(contentsOfFile: path)
 book.addGroup("Physics")
-
-let logo: Entity = Entity(type: "Logo")
-logo["image"] = UIImage(contentsOfFile: NSBundle.mainBundle().pathForResource("GraphKit", ofType: "png")!)
 
 graph.save { (success: Bool, error: NSError?) in
 	// Do something.
@@ -210,7 +211,7 @@ To delete an Entity, use the _delete_ instance method. Below is an example of de
 ```swift
 let graph: Graph = Graph()
 
-user.delete()
+person.delete()
 
 graph.save()
 ```
