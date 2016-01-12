@@ -13,40 +13,42 @@ company["name"] = "Apple"
 
 ## Properties
 
-An Entity may add property key / value pairs that are accessed through subscripts. Properties allow for Entity objects to act like a _Dictionary_ type that stores any amount of data in an easily accessible format. It is not necessary for all Entity objects of the same type to have the same keys. This is a major advantage, as the Entity becomes schemaless allowing for fast prototyping, and removing the need to migrate models between versions of your application.
+An Entity may add property key / value pairs that are accessed through the subscript operator. Properties allow for Entities to act like a _Dictionary_ type that stores any amount of data in an easily accessible format. It is not necessary for all Entities of the same type to have the same keys. This is a major advantage, as the Entity becomes schemaless allowing for fast prototyping, and removing the need to migrate models between versions of your application.
 
 #### Setting Property Key / Value Pairs
 
-Entity objects may store property values, which are key / value pairs. For example, setting the _firstname_ and _age_ of a User.
+Entities may store property values, which are key / value pairs. For example, setting the _firstname_ and _age_ of a Person Entity.
 
 ```swift
-user["firstname"] = "Eve"
-user["age"] = 27
+person["firstname"] = "Mandy"
+person["age"] = 31
 ```
 
 When working with properties, all keys are of type _String_ and values are of type _AnyObject_. This allows any data type to be saved as a property value. In the above example, the _firstname_ value is of type _String_, and the _age_ value is of type _Int_.
+
 Since the value is of type _AnyObject_, it is easy to store binary data, such as _UIImage_, or _NSData_ types. The following snippet demonstrates this.
 
 ```swift
-let path: String = NSBundle.mainBundle().pathForResource("Image", ofType: "png")!
-book["coverImage"] = UIImage(contentsOfFile: path)
+let path: String = NSBundle.mainBundle().pathForResource("MandyMoore", ofType: "png")!
+person["image"] = UIImage(contentsOfFile: path)
 ```
 
 #### Accessing Property Key / Value Pairs
 
-Entity objects utilize optionals when working with properties. It is not necessary that all Entity objects of a given type have the same property keys. This reduces unnecessary overhead and works as a benefit when coding. For example, let’s access the _age_ of a User Entity type.
+Entities utilize optionals when working with properties. It is not necessary that all Entities of a given type have the same property keys. This reduces unnecessary overhead and works as a benefit when coding. For example, let’s access the _age_ of a Person Entity.
 
 ```swift
-let age: Int? = user["age"] as? Int
+let age: Int? = person["age"] as? Int
 
 if nil != age {
 	print("Age: \(age)")
 }
 ```
-This statement could be shortened to a cleaner Swift style conditional block by combining the statement.
+
+This statement could be shortened to a more clean Swift style conditional block by combining the statement.
 
 ```swift
-if let age: Int = user["age"] as? Int {
+if let age: Int = person["age"] as? Int {
 	print("Age: \(age)")
 }
 ```
