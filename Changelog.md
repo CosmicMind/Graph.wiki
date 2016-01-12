@@ -1,5 +1,9 @@
 The GraphKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the changelog be reviewed prior to updating versions.
 
+## 4.1.8
+
+* GraphKit project examples have been updated to provide more meaningful example scenarios. 
+
 ## 4.1.7
 
 * Added an example project for Bond objects.
