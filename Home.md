@@ -6,18 +6,18 @@ GraphKit is a CoreData framework written in Swift.
 
 ## Features
 
-[x] Store Any Data Type, Including Binary Data
-[x] Relationship Modeling Without Configuration
-[x] Action Modeling For Analytics
-[x] Model With Graph Theory and Set Theory
-[x] Faceted Search API
-[x] Probability Extension For Predictive Analytics
-[x] Never Migrate Data Again
-[x] Library of Data Structures
-[x] Asynchronous / Synchronous Saving
-[x] Data-Driven Architecture
-[x] Asynchronous Model Observation
-[x] Comprehensive Unit Test Coverage
+- [x] Store Any Data Type, Including Binary Data
+- [x] Relationship Modeling Without Configuration
+- [x] Action Modeling For Analytics
+- [x] Model With Graph Theory and Set Theory
+- [x] Faceted Search API
+- [x] Probability Extension For Predictive Analytics
+- [x] Never Migrate Data Again
+- [x] Library of Data Structures
+- [x] Asynchronous / Synchronous Saving
+- [x] Data-Driven Architecture
+- [x] Asynchronous Model Observation
+- [x] Comprehensive Unit Test Coverage
 
 ## How To Get Started
 
