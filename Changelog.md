@@ -1,8 +1,8 @@
-The GraphKit framework is a fast growing project and will encounter changes throughout its development. It is recommended that the changelog be reviewed prior to updating versions.
+GraphKit is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
 ## 4.1.8
 
-* GraphKit project examples have been updated to provide more meaningful example scenarios. 
+* GraphKit project examples have been updated to provide more meaningful example scenarios.
 
 ## 4.1.7
 
@@ -10,7 +10,7 @@ The GraphKit framework is a fast growing project and will encounter changes thro
 
 ## 4.1.6
 
-* An example project that demonstrates searching and watching newly created Entity objects has been added to the Examples directory. 
+* An example project that demonstrates searching and watching newly created Entity objects has been added to the Examples directory.
 
 ## 4.1.5
 
@@ -41,7 +41,7 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 ## 4.1.3
 
 * Added example project in the Examples directory.
-* Added Resources directory with GraphKit graphics. 
+* Added Resources directory with GraphKit graphics.
 * Updated README.
 
 ## 4.1.2
