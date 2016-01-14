@@ -1,4 +1,4 @@
-A Bond is a model object that represents a relationship between two [Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity). To distinguish between different Bond types, the _type_ instance property is set upon instantiation of a new Bond. To form meaningful relationships, Bonds use a sentence structure, _Subject Relationship Object_, which simplifies the modeling effort. For example, there are two Entity types, a Person and a Company. The relationship between the two is that the Person is an Employee of the Company. So how is this modeled? In a sentence it would be, _Person is an Employee of Company_. The Person is the _subject_, and the _object_ is the Company. In code, the following is how this would look.
+A Bond is a model object that represents a relationship between two [Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity). To form meaningful relationships, Bonds use a relationship structure, _Subject Bond Object_, which simplifies the modeling effort. For example, "_Person is an Employee of Company_". Person and Company are forming a relationship. The Bond between the two is the Person is an Employee of the Company.  In code, the following is how this would look.
 
 ```swift
 // Create a Person Entity.
@@ -19,7 +19,7 @@ employee.subject = user
 employee.object = company
 ```
 
-Notice that information about the relationship is stored within the Bond leaving both _Mark_ and _Facebook_ to form other relationships freely without any of the relationship information. This is a key principal when using Bonds.
+Notice that information about the relationship is stored within the Bond leaving both _Mark_ and _Facebook_ to form other relationships freely. This is a key principal when using Bonds.
 
 ## Subject
 
