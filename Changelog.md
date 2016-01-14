@@ -1,5 +1,10 @@
 GraphKit is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 4.2.0
+
+* An API change has been made to clarify the usage of Bond objects. Bonds are now called Relationships. There is an example project in the Examples directory. 
+* The README has been updated to reflect the change from Bond to Relationship. 
+
 ## 4.1.8
 
 * GraphKit project examples have been updated to provide more meaningful example scenarios.
