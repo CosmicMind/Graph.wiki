@@ -1,4 +1,4 @@
-An Entity is a model object that represents a person, place, or thing. For example, a Person, Company, Photo, Video, or Note -- pretty much anything that you would like to objectify. To distinguish between different Entity types, the _type_ instance property is set upon instantiation of a new Entity. In code, the following is how this would look.
+An Entity is a model object that represents a person, place, or thing. For example, a Company, Photo, Video, User or Note -- pretty much anything that you would like to objectify. In code, the following is how this would look.
 
 ```swift
 // Create a Person Entity.
