@@ -113,7 +113,7 @@ GraphKit is a growing project and will encounter changes throughout its developm
 <a name="entity"></a>
 ## Entity
 
-An Entity is a model object that represents a person, place, or thing. For example, a Company, Photo, Video, User or Note -- pretty much anything that you would like to objectify. In code, the following is how this would look.
+An Entity is a model object that represents a person, place, or thing. For example, a Company, Photo, Video, User or Note. In code, the following is how this would look.
 
 ```swift
 // Create a Person Entity.
