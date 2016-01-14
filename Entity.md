@@ -13,11 +13,11 @@ company["name"] = "Tesla Motors"
 
 ## Properties
 
-An Entity may add property key / value pairs that are accessed through the subscript operator. Properties allow for Entities to act like a _Dictionary_ type that stores any amount of data in an easily accessible format. It is not necessary for all Entities of the same type to have the same keys. This is a major advantage, as the Entity becomes schemaless allowing for fast prototyping, and removing the need to migrate models between versions of your application.
+An Entity may add property key / value pairs that are accessed through the subscript operator. It is not necessary for all Entities of the same type to have the same keys. This is a major advantage, as the Entity becomes schemaless.
 
 #### Setting Property Key / Value Pairs
 
-Entities may store property values, which are key / value pairs. For example, setting the _firstName_ and _age_ of a Person Entity.
+Entities may store property values, which are key / value pairs. For example, setting the _firstName_ and _age_ of a Person.
 
 ```swift
 person["firstName"] = "Elon"
@@ -26,7 +26,7 @@ person["age"] = 44
 
 When working with properties, all keys are of type _String_ and values are of type _AnyObject_. This allows any data type to be saved as a property value. In the above example, the _firstName_ value is of type _String_, and the _age_ value is of type _Int_.
 
-Since the value is of type _AnyObject_, it is easy to store binary data, such as _UIImage_, or _NSData_ types. The following snippet demonstrates this.
+Since the value is of type _AnyObject_, it is possible to store binary data, such as _UIImage_, or _NSData_ types. The following snippet demonstrates this.
 
 ```swift
 let path: String = NSBundle.mainBundle().pathForResource("ElonMusk", ofType: "png")!
@@ -35,7 +35,7 @@ person["image"] = UIImage(contentsOfFile: path)
 
 #### Accessing Property Key / Value Pairs
 
-Entities utilize optionals when working with properties. It is not necessary that all Entities of a given type have the same property keys. This reduces unnecessary overhead and works as a benefit when coding. For example, let’s access the _age_ of a Person Entity.
+Entities utilize optionals when working with properties. It is not necessary that all Entities of a given type have the same property keys. For example, let’s access the _age_ of a Person Entity.
 
 ```swift
 let age: Int? = person["age"] as? Int
@@ -45,7 +45,7 @@ if nil != age {
 }
 ```
 
-This statement could be shortened to a more clean Swift style conditional block by combining the statement.
+This statement could be shortened to a clean Swift style conditional block by combining the statement.
 
 ```swift
 if let age: Int = person["age"] as? Int {
