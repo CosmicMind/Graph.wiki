@@ -220,7 +220,7 @@ Recommending a Physics book if the user is likely to buy a Physics book.
 ```swift
 let purchased: Array<Action> = graph.searchForAction(types: ["Purchased"])
 
-let pOfX: Double = purchased.probabilityOf { (action: Action) in
+let probabilityOfX: Double = purchased.probabilityOf { (action: Action) in
 	if let entity: Entity = action.objects.first {
 		if "Book" == entity.type {
 			return entity.hasGroup("Physics")
@@ -229,7 +229,7 @@ let pOfX: Double = purchased.probabilityOf { (action: Action) in
 	return false
 }
 
-if 33.33 < pOfX {
+if 33.33 < probabilityOfX {
 	// Recommend a Physics book.
 }
 ```
@@ -271,7 +271,7 @@ func graphDidInsertAction(graph: Graph, action: Action) {
 <a name="facetedsearch"></a>
 ## Faceted Search
 
-To explore the intricate relationships within the Graph, the search API adopts a faceted design. This allows the exploration of your data through any view point. The below examples show how to use the Graph search API:
+To explore the intricate relationships within GraphKit, the search API adopts a faceted design. The below examples show how to use the _Graph_ search API:
 
 Searching multiple Entity types.
 
