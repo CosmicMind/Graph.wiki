@@ -1,5 +1,3 @@
-![GraphKitBond](http://www.graphkit.io/GK/GraphKitBond.gif)
-
 A Bond is a model object that forms a relationship between two [Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity). For example, "_Person is an Employee of Company_". Person and Company are two Entities that form a Bond -- of type Employee. In code, the following is how this would look.
 
 ```swift
