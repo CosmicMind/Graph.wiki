@@ -92,7 +92,7 @@ GraphKit is a growing project and will encounter changes throughout its developm
 ## A Tour  
 
 * [Entity](#entity)
-* [Bond](#bond)
+* [Relationship](#relationship)
 * [Action](#action)
 * [Groups](#groups)
 * [Probability](#probability)
@@ -113,7 +113,7 @@ GraphKit is a growing project and will encounter changes throughout its developm
 <a name="entity"></a>
 ## Entity
 
-An Entity is a model object that represents a person, place, or thing. For example, a Company, Photo, Video, User or Note. In code, the following is how this would look.
+An **Entity** is a model object that **represents a person, place, or thing**. For example, a Company, Photo, Video, User or Note. In code, the following is how this would look.
 
 ```swift
 // Create a Person Entity.
@@ -128,10 +128,10 @@ company["name"] = "Tesla Motors"
 
 [Learn More About Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity)
 
-<a name="bond"></a>
-## Bond
+<a name="relationship"></a>
+## Relationship
 
-A Bond is a model object that forms a relationship between two [Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity). For example, "_Person is an Employee of Company_". Person and Company are two Entities that form a Bond -- of type Employee. In code, the following is how this would look.
+A **Relationship** is a model object that **forms a relationship between two [Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity)**. For example, "Person is an Employee of Company". _Person_ and _Company_ are two Entities that form a Relationship -- of type _Employee_. In code, the following is how this would look.
 
 ```swift
 // Create a Person Entity.
@@ -143,44 +143,42 @@ person["lastName"] = "Zuckerberg"
 let company: Entity = Entity(type: "Company")
 company["name"] = "Facebook"
 
-// Create an Employee Bond.
-let employee: Bond = Bond(type: "Employee")
+// Create an Employee Relationship.
+let employee: Relationship = Relationship(type: "Employee")
 employee["startDate"] = "February 4, 2004"
 
-// Make the relationship.
-employee.subject = user
+// Form the relationship.
+employee.subject = person
 employee.object = company
 ```
 
-Notice that information about the relationship is stored within the Bond leaving both _Mark_ and _Facebook_ to form other relationships freely. This is a key principal when using Bonds.
+Notice that information about the relationship is stored within the _Employee_ Relationship leaving both _Mark_ and _Facebook_ to form other relationships freely. This is a key principal when using Relationships.
 
-[Learn More About Bonds](https://github.com/CosmicMind/GraphKit/wiki/Bond)
+[Learn More About Relationships](https://github.com/CosmicMind/GraphKit/wiki/Relationship)
 
 <a name="action"></a>
 ## Action
 
-An Action is used to form a relationship between many Entity Objects. Like an Entity, an Action also has a type property that specifies the collection to which it belongs to. An Action's relationship structure is like a sentence, in that it relates a collection of Subjects to a collection of Objects. Below is an example of a User purchasing many Books. It may be thought of as "User Purchased these Book(s)."
+An **Action** is a model object that **forms a relationship between a collection of Entity subjects to a collection of Entity objects**. For example, "Person Purchased many Books". The _Purchased_ Action captures the _Person_ Entity and _Book_ Entities in a single relationship that may be used later to ask a question like, "what Books did the Person purchase?". In code, the following is how this would look.
 
 ```swift
-let graph: Graph = Graph()
-
-let user: Entity = Entity(type: "User")
+let person: Entity = Entity(type: "Person")
 let books: Array<Entity> = graph.searchForEntity(types: ["Book"])
 
 let purchased: Action = Action(type: "Purchased")
-purchased.addSubject(user)
+purchased.addSubject(person)
 
 for book in books {
 	purchased.addObject(book)
 }
-
-graph.save()
 ```
+
+[Learn More About Actions](https://github.com/CosmicMind/GraphKit/wiki/Action)
 
 <a name="groups"></a>
 ## Groups
 
-Groups are used to organize Entities, Bonds, and Actions into different collections from their types. This allows multiple types to exist in a single collection. For example, a Photo and Video Entity type may exist in a group called Media. Another example may be including a Photo and Book Entity type in a Favorites group for your users' account. Below are examples of using groups.
+Groups are used to organize Entities, Relationships, and Actions into different collections from their types. This allows multiple types to exist in a single collection. For example, a Photo and Video Entity type may exist in a group called Media. Another example may be including a Photo and Book Entity type in a Favorites group for your users' account. Below are examples of using groups.
 
 ```swift
 let photo: Entity = Entity(type: "Photo")
@@ -468,8 +466,8 @@ SortedSets are a powerful data structure for algorithm and analysis design. Elem
 ```swift
 let graph: Graph = Graph()
 
-let setA: SortedSet<Bond> = SortedSet<Bond>(elements: graph.searchForBond(types: ["Author"]))
-let setB: SortedSet<Bond> = SortedSet<Bond>(elements: graph.searchForBond(types: ["Director"]))
+let setA: SortedSet<Relationship> = SortedSet<Relationship>(elements: graph.searchForRelationship(types: ["Author"]))
+let setB: SortedSet<Relationship> = SortedSet<Relationship>(elements: graph.searchForRelationship(types: ["Director"]))
 
 let setC: SortedSet<Entity> = SortedSet<Entity>(elements: graph.searchForEntity(groups: ["Physics"]))
 let setD: SortedSet<Entity> = SortedSet<Entity>(elements: graph.searchForEntity(groups: ["Math"]))
