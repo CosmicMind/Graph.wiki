@@ -1,4 +1,4 @@
-A Relationship is a model object that forms a relationship between two [Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity). For example, "Person is an Employee of Company". Person and Company are two Entities that form a Relationship -- of type Employee. In code, the following is how this would look.
+A **Relationship** is a model object that **forms a relationship between two [Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity)**. For example, "Person is an Employee of Company". _Person_ and _Company_ are two Entities that form a Relationship -- of type _Employee_. In code, the following is how this would look.
 
 ```swift
 // Create a Person Entity.
