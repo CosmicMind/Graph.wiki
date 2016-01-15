@@ -128,9 +128,7 @@ person["lastName"] = "Musk"
 let company: Entity = Entity(type: "Company")
 company["name"] = "Tesla Motors"
 
-graph.save { (success: Bool, error: NSError?) in
-	// Do Something.
-}
+graph.save()
 ```
 
 [Learn More About Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity)
@@ -160,9 +158,7 @@ employee["startDate"] = "February 4, 2004"
 employee.subject = person
 employee.object = company
 
-graph.save { (success: Bool, error: NSError?) in
-	// Do Something.
-}
+graph.save()
 ```
 
 Notice that information about the relationship is stored within the _Employee_ Relationship leaving both _Mark_ and _Facebook_ to form other relationships freely. This is a key principal when using Relationships.
@@ -187,9 +183,7 @@ for book in books {
 	purchased.addObject(book)
 }
 
-graph.save { (success: Bool, error: NSError?) in
-	// Do Something.
-}
+graph.save()
 ```
 
 [Learn More About Actions](https://github.com/CosmicMind/GraphKit/wiki/Action)
@@ -214,9 +208,7 @@ let book: Entity = Entity(type: "Book")
 book.addGroup("Favorites")
 book.addGroup("To Read")
 
-graph.save { (success: Bool, error: NSError?) in
-	// Do Something.
-}
+graph.save()
 
 // Searching groups.
 let favorites: Array<Entity> = graph.searchForEntity(groups: ["Favorites"])
@@ -282,9 +274,7 @@ let button: Entity = Entity(type: "Button")
 clicked.addSubject(user)
 clicked.addObject(button)
 
-graph.save { (success: Bool, error: NSError?) in
-	// Do Something.
-}
+graph.save()
 
 // Delegate method.
 func graphDidInsertAction(graph: Graph, action: Action) {
