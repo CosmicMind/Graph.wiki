@@ -117,6 +117,8 @@ GraphKit is a growing project and will encounter changes throughout its developm
 An **Entity** is a model object that **represents a person, place, or thing**. For example, a Company, Photo, Video, User or Note. In code, the following is how this would look.
 
 ```swift
+let graph: Graph = Graph()
+
 // Create a Person Entity.
 let person: Entity = Entity(type: "Person")
 person["firstName"] = "Elon"
@@ -125,6 +127,10 @@ person["lastName"] = "Musk"
 // Create a Company Entity.
 let company: Entity = Entity(type: "Company")
 company["name"] = "Tesla Motors"
+
+graph.save { (success: Bool, error: NSError?) in
+	// Do Something.
+}
 ```
 
 [Learn More About Entities](https://github.com/CosmicMind/GraphKit/wiki/Entity)
@@ -135,6 +141,8 @@ company["name"] = "Tesla Motors"
 A **Relationship** is a model object that **forms a relationship between two Entities**. For example, "Person is an Employee of Company". _Person_ and _Company_ are two Entities that form a Relationship -- of type _Employee_. In code, the following is how this would look.
 
 ```swift
+let graph: Graph = Graph()
+
 // Create a Person Entity.
 let person: Entity = Entity(type: "Person")
 person["firstName"] = "Mark"
@@ -151,6 +159,10 @@ employee["startDate"] = "February 4, 2004"
 // Form the relationship.
 employee.subject = person
 employee.object = company
+
+graph.save { (success: Bool, error: NSError?) in
+	// Do Something.
+}
 ```
 
 Notice that information about the relationship is stored within the _Employee_ Relationship leaving both _Mark_ and _Facebook_ to form other relationships freely. This is a key principal when using Relationships.
@@ -173,6 +185,10 @@ purchased.addSubject(person)
 
 for book in books {
 	purchased.addObject(book)
+}
+
+graph.save { (success: Bool, error: NSError?) in
+	// Do Something.
 }
 ```
 
@@ -197,6 +213,10 @@ video.addGroup("Media")
 let book: Entity = Entity(type: "Book")
 book.addGroup("Favorites")
 book.addGroup("To Read")
+
+graph.save { (success: Bool, error: NSError?) in
+	// Do Something.
+}
 
 // Searching groups.
 let favorites: Array<Entity> = graph.searchForEntity(groups: ["Favorites"])
@@ -226,6 +246,7 @@ Recommending a Physics book if the user is likely to buy a Physics book.
 ```swift
 let graph: Graph = Graph()
 
+// Get all the Purchased Actions.
 let purchased: Array<Action> = graph.searchForAction(types: ["Purchased"])
 
 let probabilityOfX: Double = purchased.probabilityOf { (action: Action) in
@@ -261,7 +282,9 @@ let button: Entity = Entity(type: "Button")
 clicked.addSubject(user)
 clicked.addObject(button)
 
-graph.save()
+graph.save { (success: Bool, error: NSError?) in
+	// Do Something.
+}
 
 // Delegate method.
 func graphDidInsertAction(graph: Graph, action: Action) {
@@ -477,22 +500,20 @@ print(rbA.count) // Output: 3
 SortedSets are a powerful data structure for algorithm and analysis design. Elements within a SortedSet are unique and insert, remove, and search operations have a complexity of O(logn). The GraphKit implementation of a SortedSet also includes an order-statistic, which allows the data structure to be accessed using an index subscript like an array. Below are examples of its usage.
 
 ```swift
-let graph: Graph = Graph()
+let setA: SortedSet<Int> = SortedSet<Int>(elements: 1, 2, 3) // Sorted: [1, 2, 3]
+let setB: SortedSet<Int> = SortedSet<Int>(elements: 4, 3, 6) // Sorted: [3, 4, 6]
 
-let setA: SortedSet<Relationship> = SortedSet<Relationship>(elements: graph.searchForRelationship(types: ["Author"]))
-let setB: SortedSet<Relationship> = SortedSet<Relationship>(elements: graph.searchForRelationship(types: ["Director"]))
+let setC: SortedSet<Int> = SortedSet<Int>(elements: 7, 1, 2) // Sorted: [1, 2, 7]
+let setD: SortedSet<Int> = SortedSet<Int>(elements: 1, 7) // Sorted: [1, 7]
 
-let setC: SortedSet<Entity> = SortedSet<Entity>(elements: graph.searchForEntity(groups: ["Physics"]))
-let setD: SortedSet<Entity> = SortedSet<Entity>(elements: graph.searchForEntity(groups: ["Math"]))
-
-let setE: SortedSet<Entity> = SortedSet<Entity>(elements: graph.searchForEntity(types: ["User"]))
+let setE: SortedSet<Int> = SortedSet<Int>(elements: 1, 6, 7) // Sorted: [1, 6, 7]
 
 // Union.
-print((setA + setB).count) // Output: 3
-print(setA.union(setB).count) // Output: 3
+print((setA + setB).count) // Output: 5
+print(setA.union(setB).count) // Output: 5
 
 // Intersect.
-print(setC.intersect(setD).count) // Output: 1
+print(setC.intersect(setD).count) // Output: 2
 
 // Subset.
 print(setD < setC) // true
@@ -503,10 +524,10 @@ print(setD > setC) // false
 print(setD.isSupersetOf(setC)) // false
 
 // Contains.
-print(setE.contains(setA.first!.subject!)) // true
+print(setE.contains(setA.first!)) // true
 
 // Probability.
-print(setE.probabilityOf(setA.first!.subject!, setA.last!.subject!)) // 0.666666666666667
+print(setE.probabilityOf(setA.first!, setA.last!)) // 0.333333333333333
 ```
 
 <a name="sortedmultiset"></a>
@@ -531,7 +552,7 @@ let students: Array<Entity> = graph.searchForEntity(types: ["Student"])
 
 let dict: SortedMultiDictionary<String, Entity> = SortedMultiDictionary<String, Entity>()
 
-// Do something with an alphabetically SortedMultiDictionary of student Entity Objects.
+// Do something with an alphabetically SortedMultiDictionary of Student Entities.
 for student in students {
 	dict.insert(student["name"] as! String, value: student)
 }
