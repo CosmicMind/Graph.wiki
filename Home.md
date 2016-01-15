@@ -11,6 +11,7 @@ GraphKit is a CoreData framework written in Swift. GraphKit is designed to simpl
 - [x] Action Modeling For Analytics
 - [x] Model With Graph Theory and Set Theory
 - [x] Faceted Search API
+- [x] JSON Stringify / Parse
 - [x] Probability Extension For Predictive Analytics
 - [x] Never Migrate Data Again
 - [x] Library of Data Structures
@@ -98,6 +99,7 @@ GraphKit is a growing project and will encounter changes throughout its developm
 * [Probability](#probability)
 * [Data Driven](#datadriven)
 * [Faceted Search](#facetedsearch)
+* [JSON](#json)
 * [Data Structures](#datastructures)
 * [DoublyLinkedList](#doublylinkedlist)
 * [Stack](#stack)
@@ -161,6 +163,8 @@ Notice that information about the relationship is stored within the _Employee_ R
 An **Action** is a model object that **forms a relationship between a collection of Entity subjects and a collection of Entity objects**. For example, "Person Purchased many Books". The _Purchased_ Action captures the _Person_ Entity and _Book_ Entities in a single relationship that may be used later to ask questions like, "what Books has the Person Purchased?", or "Has the Person Purchased a physics Book?". In code, the following is how this would look.
 
 ```swift
+let graph: Graph = Graph()
+
 let person: Entity = Entity(type: "Person")
 let books: Array<Entity> = graph.searchForEntity(types: ["Book"])
 
@@ -180,6 +184,8 @@ for book in books {
 Groups are used to organize Entities, Relationships, and Actions into different collections from their types. This allows multiple types to exist in a single collection. For example, a Photo and Video Entity type may exist in a group called Media. Another example may be including a Photo and Book Entity type in a Favorites group for your users' account. Below are examples of using groups.
 
 ```swift
+let graph: Graph = Graph()
+
 let photo: Entity = Entity(type: "Photo")
 photo.addGroup("Media")
 photo.addGroup("Favorites")
@@ -218,6 +224,8 @@ print(die.expectedValueOf(100, elements: 3, 6)) // Output: 33.3333333333333
 Recommending a Physics book if the user is likely to buy a Physics book.
 
 ```swift
+let graph: Graph = Graph()
+
 let purchased: Array<Action> = graph.searchForAction(types: ["Purchased"])
 
 let probabilityOfX: Double = purchased.probabilityOf { (action: Action) in
@@ -276,30 +284,36 @@ To explore the intricate relationships within GraphKit, the search API adopts a 
 Searching multiple Entity types.
 
 ```swift
+let graph: Graph = Graph()
 let collection: Array<Entity> = graph.searchForEntity(types: ["Photo", "Video"])
 ```
 
 Searching multiple Entity groups.
 
 ```swift
+let graph: Graph = Graph()
 let collection: Array<Entity> = graph.searchForEntity(groups: ["Media", "Favorites"])
 ```
 
 Searching multiple Entity properties.
 
 ```swift
+let graph: Graph = Graph()
 let collection: Array<Entity> = graph.searchForEntity(properties: [(key: "name", value: "Eve"), ("age", 27)])
 ```
 
 Searching multiple facets simultaneously will aggregate all results into a single collection.
 
 ```swift
+let graph: Graph = Graph()
 let collection: Array<Entity> = graph.searchForEntity(types: ["Photo", "Friends"], groups: ["Media", "Favorites"])
 ```
 
 Filters may be used to narrow in on a search result. For example, searching a book title and group within purchases.
 
 ```swift
+let graph: Graph = Graph()
+
 let collection: Array<Action> = graph.searchForAction(types: ["Purchased"]).filter { (action: Action) -> Bool in
 	if let entity: Entity = action.objects.first {
 		if "Book" == entity.type && "The Holographic Universe" == entity["title"] as? String  {
@@ -308,6 +322,28 @@ let collection: Array<Action> = graph.searchForAction(types: ["Purchased"]).filt
 	}
 	return false
 }
+```
+
+<a name="json"></a>
+## JSON
+
+JSON is a widely used format for serializing data. GraphKit comes with a JSON toolset. Below are some examples of its usage.
+
+```swift
+// Serialize Dictionary.
+let data: NSData? = JSON.serialize(["user": ["username": "daniel", "password": "abc123", "token": 123456789]])
+
+// Parse NSData.
+let j1: JSON? = JSON.parse(data!)
+print(j1?["user"]?["username"]?.asString) // Output: "daniel"
+
+// Stringify.
+let stringified: String? = JSON.stringify(j1!)
+print(stringified) // Output: "{\"user\":{\"password\":\"abc123\",\"token\":123456789,\"username\":\"daniel\"}}"
+
+// Parse String.
+let j2: JSON? = JSON.parse(stringified!)
+print(j2?["user"]?["token"]?.asInt) // Output: 123456789
 ```
 
 <a name="datastructures"></a>
