@@ -241,6 +241,7 @@ let graph: Graph = Graph()
 // Get all the Purchased Actions.
 let purchased: Array<Action> = graph.searchForAction(types: ["Purchased"])
 
+// Determine the probability of getting a Book in the Physics group.
 let probabilityOfX: Double = purchased.probabilityOf { (action: Action) in
 	if let entity: Entity = action.objects.first {
 		if "Book" == entity.type {
