@@ -11,7 +11,7 @@ GraphKit is a CoreData and Algorithm framework written in Swift. It's designed t
 - [x] Action Modeling For Analytics
 - [x] Model With Graph Theory and Set Theory
 - [x] Faceted Search API
-- [x] JSON Stringify / Parse
+- [x] JSON Toolset
 - [x] Probability Extension For Predictive Analytics
 - [x] Never Migrate Data Again
 - [x] Library of Data Structures
