@@ -13,7 +13,5 @@ for book in books {
 	purchased.addObject(book)
 }
 
-graph.save { (success: Bool, error: NSError?) in
-	// Do Something.
-}
+graph.save()
 ```

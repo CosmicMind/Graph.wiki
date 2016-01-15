@@ -12,9 +12,7 @@ person["lastName"] = "Musk"
 let company: Entity = Entity(type: "Company")
 company["name"] = "Tesla Motors"
 
-graph.save { (success: Bool, error: NSError?) in
-	// Do Something.
-}
+graph.save()
 ```
 
 ## Properties

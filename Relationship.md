@@ -20,9 +20,7 @@ employee["startDate"] = "February 4, 2004"
 employee.subject = person
 employee.object = company
 
-graph.save { (success: Bool, error: NSError?) in
-	// Do Something.
-}
+graph.save()
 ```
 
 Notice that information about the relationship is stored within the _Employee_ Relationship leaving both _Mark_ and _Facebook_ to form other relationships freely. This is a key principal when using Relationships.
