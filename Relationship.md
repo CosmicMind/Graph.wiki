@@ -1,6 +1,8 @@
 A **Relationship** is a model object that **forms a relationship between two Entities**. For example, "Person is an Employee of Company". _Person_ and _Company_ are two Entities that form a Relationship -- of type _Employee_. In code, the following is how this would look.
 
 ```swift
+let graph: Graph = Graph()
+
 // Create a Person Entity.
 let person: Entity = Entity(type: "Person")
 person["firstName"] = "Mark"
@@ -17,6 +19,10 @@ employee["startDate"] = "February 4, 2004"
 // Form the relationship.
 employee.subject = person
 employee.object = company
+
+graph.save { (success: Bool, error: NSError?) in
+	// Do Something.
+}
 ```
 
 Notice that information about the relationship is stored within the _Employee_ Relationship leaving both _Mark_ and _Facebook_ to form other relationships freely. This is a key principal when using Relationships.

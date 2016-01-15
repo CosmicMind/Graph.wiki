@@ -1,6 +1,8 @@
 An **Entity** is a model object that **represents a person, place, or thing**. For example, a Company, Photo, Video, User or Note. In code, the following is how this would look.
 
 ```swift
+let graph: Graph = Graph()
+
 // Create a Person Entity.
 let person: Entity = Entity(type: "Person")
 person["firstName"] = "Elon"
@@ -9,6 +11,10 @@ person["lastName"] = "Musk"
 // Create a Company Entity.
 let company: Entity = Entity(type: "Company")
 company["name"] = "Tesla Motors"
+
+graph.save { (success: Bool, error: NSError?) in
+	// Do Something.
+}
 ```
 
 ## Properties
