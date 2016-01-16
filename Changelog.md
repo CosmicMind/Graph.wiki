@@ -1,5 +1,10 @@
 GraphKit is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 4.3.0
+
+* Added Graph.asyncSave, which allows for asynchronous saving.
+* Fixed threaded test issues.
+
 ## 4.2.0
 
 * An API change has been made to clarify the usage of Bond objects. Bonds are now called Relationships. There is an example project in the Examples directory. 
