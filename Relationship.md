@@ -32,7 +32,3 @@ The _subject_ instance property is an _Optional_ Entity type. The subject of a R
 ## Object
 
 The _object_ instance property is an _Optional_ Entity type. A complete Relationship contains two parts: a _subject_ and _object_. The subject is what (or whom) the Relationship is about, while the object tells something about the subject.
-
-## Properties
-
-A Relationship may add property key / value pairs that are accessed through subscripts. Properties allow for Relationship objects to act like a _Dictionary_ type that stores any amount of data in an easily accessible format. It is not necessary for all Relationship objects of the same type to have the same keys. This is a major advantage, as the Relationship becomes schemaless allowing for fast prototyping, and removing the need to migrate models between versions of your application.
