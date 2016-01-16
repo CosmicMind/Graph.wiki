@@ -1,5 +1,9 @@
 GraphKit is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 4.3.1
+
+* Updated README.
+
 ## 4.3.0
 
 * Added Graph.asyncSave, which allows for asynchronous saving.
