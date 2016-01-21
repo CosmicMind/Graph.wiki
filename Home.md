@@ -125,7 +125,9 @@ let graph: Graph = Graph()
 let person: Entity = Entity(type: "Person")
 person["firstName"] = "Elon"
 person["lastName"] = "Musk"
-person["photo"] = UIImage(contentsOfFile: NSBundle.mainBundle().pathForResource("ElonMusk", ofType: "png")!)
+
+let path: String = NSBundle.mainBundle().pathForResource("ElonMusk", ofType: "png")!
+person["photo"] = UIImage(contentsOfFile: path)
 
 graph.save()
 ```
