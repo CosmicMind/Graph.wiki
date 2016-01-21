@@ -139,6 +139,8 @@ graph.save()
 
 A **Relationship** is a model object that **forms a relationship between two Entities**. For example, "Person is an Employee of Company". _Person_ and _Company_ are two Entities that form a Relationship -- of type _Employee_. In code, the following is how this would look.
 
+![GraphKitEntity](http://graphkit.io/GK/GraphKitRelationship.png)
+
 ```swift
 let graph: Graph = Graph()
 
@@ -146,6 +148,9 @@ let graph: Graph = Graph()
 let person: Entity = Entity(type: "Person")
 person["firstName"] = "Mark"
 person["lastName"] = "Zuckerberg"
+
+let path: String = NSBundle.mainBundle().pathForResource("ElonMusk", ofType: "png")!
+person["photo"] = UIImage(contentsOfFile: path)
 
 // Create a Company Entity.
 let company: Entity = Entity(type: "Company")
