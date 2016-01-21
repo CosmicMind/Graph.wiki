@@ -108,7 +108,7 @@ let person: Entity = Entity(type: "Person")
 person["firstName"] = "Mark"
 person["lastName"] = "Zuckerberg"
 
-let path: String = NSBundle.mainBundle().pathForResource("ElonMusk", ofType: "png")!
+let path: String = NSBundle.mainBundle().pathForResource("MarkZuckerberg", ofType: "png")!
 person["photo"] = UIImage(contentsOfFile: path)
 
 // Create a Company Entity.
