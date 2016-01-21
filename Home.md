@@ -81,12 +81,12 @@ An **Entity** is a model object that **represents a person, place, or thing**. F
 let graph: Graph = Graph()
 
 // Create a Person Entity.
-let person: Entity = Entity(type: "Person")
-person["firstName"] = "Elon"
-person["lastName"] = "Musk"
+let elon: Entity = Entity(type: "Person")
+elon["firstName"] = "Elon"
+elon["lastName"] = "Musk"
 
 let path: String = NSBundle.mainBundle().pathForResource("ElonMusk", ofType: "png")!
-person["photo"] = UIImage(contentsOfFile: path)
+elon["photo"] = UIImage(contentsOfFile: path)
 
 graph.save()
 ```
@@ -96,7 +96,7 @@ graph.save()
 <a name="relationship"></a>
 ## Relationship
 
-A **Relationship** is a model object that **forms a relationship between two Entities**. For example, "Person is an Employee of Company". _Person_ and _Company_ are two Entities that form a Relationship -- of type _Employee_. In code, the following is how this would look.
+A **Relationship** is a model object that **forms a relationship between two Entities**. For example, "Mark is an Employee of Facebook". _Mark_ and _Facebook_ are two Entities that form a Relationship -- of type _Employee_. In code, the following is how this would look.
 
 ![GraphKitEntity](http://graphkit.io/GK/GraphKitRelationship.png)
 
@@ -104,24 +104,24 @@ A **Relationship** is a model object that **forms a relationship between two Ent
 let graph: Graph = Graph()
 
 // Create a Person Entity.
-let person: Entity = Entity(type: "Person")
-person["firstName"] = "Mark"
-person["lastName"] = "Zuckerberg"
+let mark: Entity = Entity(type: "Person")
+mark["firstName"] = "Mark"
+mark["lastName"] = "Zuckerberg"
 
 let path: String = NSBundle.mainBundle().pathForResource("MarkZuckerberg", ofType: "png")!
-person["photo"] = UIImage(contentsOfFile: path)
+mark["photo"] = UIImage(contentsOfFile: path)
 
 // Create a Company Entity.
-let company: Entity = Entity(type: "Company")
-company["name"] = "Facebook"
+let facebook: Entity = Entity(type: "Company")
+facebook["name"] = "Facebook"
 
 // Create an Employee Relationship.
 let employee: Relationship = Relationship(type: "Employee")
 employee["startDate"] = "February 4, 2004"
 
 // Form the relationship.
-employee.subject = person
-employee.object = company
+employee.subject = mark
+employee.object = facebook
 
 graph.save()
 ```
@@ -133,20 +133,20 @@ Notice that information about the relationship is stored within the _Employee_ R
 <a name="action"></a>
 ## Action
 
-An **Action** is a model object that **forms a relationship between a collection of Entity subjects and a collection of Entity objects**. For example, "Person Purchased many Books". The _Purchased_ Action captures the _Person_ Entity and _Book_ Entities in a single relationship that may be used later to ask questions like, "what Books has the Person Purchased?", or "Has the Person Purchased a Physics Book?". In code, the following is how this would look.
+An **Action** is a model object that **forms a relationship between a collection of Entity subjects and a collection of Entity objects**. For example, "Apple Acquired Beats Electronics". The _Acquired_ Action captures the _Company_ Entities in a single relationship that may be used later to ask questions like, "which company acquired Beats Electronics?", or "what companies did Apple acquire?". In code, the following is how this would look.
 
 ```swift
 let graph: Graph = Graph()
 
-let person: Entity = Entity(type: "Person")
-let books: Array<Entity> = graph.searchForEntity(types: ["Book"])
+let apple: Entity = Entity(type: "Company")
+apple["name"] = "Apple"
 
-let purchased: Action = Action(type: "Purchased")
-purchased.addSubject(person)
+let beats: Entity = Entity(type: "Company")
+beats["name"] = "Beats Electronics"
 
-for book in books {
-	purchased.addObject(book)
-}
+let acquired: Action = Action(type: "Acquired")
+acquired.addSubject(apple)
+acquired.addObject(beats)
 
 graph.save()
 ```

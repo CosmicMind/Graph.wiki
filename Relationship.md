@@ -1,4 +1,4 @@
-A **Relationship** is a model object that **forms a relationship between two Entities**. For example, "Person is an Employee of Company". _Person_ and _Company_ are two Entities that form a Relationship -- of type _Employee_. In code, the following is how this would look.
+A **Relationship** is a model object that **forms a relationship between two Entities**. For example, "Mark is an Employee of Facebook". _Mark_ and _Facebook_ are two Entities that form a Relationship -- of type _Employee_. In code, the following is how this would look.
 
 ![GraphKitEntity](http://graphkit.io/GK/GraphKitRelationship.png)
 
@@ -6,24 +6,24 @@ A **Relationship** is a model object that **forms a relationship between two Ent
 let graph: Graph = Graph()
 
 // Create a Person Entity.
-let person: Entity = Entity(type: "Person")
-person["firstName"] = "Mark"
-person["lastName"] = "Zuckerberg"
+let mark: Entity = Entity(type: "Person")
+mark["firstName"] = "Mark"
+mark["lastName"] = "Zuckerberg"
 
 let path: String = NSBundle.mainBundle().pathForResource("MarkZuckerberg", ofType: "png")!
-person["photo"] = UIImage(contentsOfFile: path)
+mark["photo"] = UIImage(contentsOfFile: path)
 
 // Create a Company Entity.
-let company: Entity = Entity(type: "Company")
-company["name"] = "Facebook"
+let facebook: Entity = Entity(type: "Company")
+facebook["name"] = "Facebook"
 
 // Create an Employee Relationship.
 let employee: Relationship = Relationship(type: "Employee")
 employee["startDate"] = "February 4, 2004"
 
 // Form the relationship.
-employee.subject = person
-employee.object = company
+employee.subject = mark
+employee.object = facebook
 
 graph.save()
 ```
