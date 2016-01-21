@@ -29,7 +29,7 @@ $ pod install
 
 ## Carthage
 
-Carthage is a decentralized dependency manager that builds your dependencies and provides you with binary frameworks.
+[Carthage](https://github.com/Carthage/Carthage) is a decentralized dependency manager that builds your dependencies and provides you with binary frameworks.
 
 You can install Carthage with Homebrew using the following command:
 

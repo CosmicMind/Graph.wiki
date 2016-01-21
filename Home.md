@@ -36,7 +36,10 @@ GraphKit is a CoreData and Algorithm framework written in Swift. It's designed t
 
 ## Installation
 
-Visit the (Installation)[]
+> **Embedded frameworks require a minimum deployment target of iOS 8 or OS X Mavericks (10.9).**
+> - [Download GraphKit](https://github.com/CosmicMind/GraphKit/archive/master.zip)
+
+Visit the [Installation](https://github.com/CosmicMind/GraphKit/wiki/Installation) page to learn how to install GraphKit using [CocoaPods](http://cocoapods.org) and [Carthage](https://github.com/Carthage/Carthage).
 
 ## Changelog
 
