@@ -23,3 +23,5 @@ acquired.addObject(beats)
 
 graph.save()
 ```
+
+Notice that information about the action is stored within the _Acquired_ Action leaving both _Apple_ and _Beats Electronics_ to form other actions freely. This is a key principal when using Actions.

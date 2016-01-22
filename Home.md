@@ -17,7 +17,7 @@ GraphKit is a CoreData and Algorithm framework written in Swift. It's designed t
 - [x] Library of Data Structures
 - [x] Asynchronous / Synchronous Saving
 - [x] Data-Driven Architecture
-- [x] Asynchronous Model Observation
+- [x] Data Model Observation
 - [x] Comprehensive Unit Test Coverage
 - [x] Example Projects
 
@@ -158,6 +158,8 @@ acquired.addObject(beats)
 
 graph.save()
 ```
+
+Notice that information about the action is stored within the _Acquired_ Action leaving both _Apple_ and _Beats Electronics_ to form other actions freely. This is a key principal when using Actions.
 
 [Learn More About Actions](https://github.com/CosmicMind/GraphKit/wiki/Action)
 
