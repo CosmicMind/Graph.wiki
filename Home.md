@@ -98,7 +98,7 @@ graph.save()
 
 A **Relationship** is a model object that **forms a relationship between two Entities**. For example, "Mark is an Employee of Facebook". _Mark_ and _Facebook_ are two Entities that form a Relationship -- of type _Employee_. In code, the following is how this would look.
 
-![GraphKitEntity](http://graphkit.io/GK/GraphKitRelationship.png)
+![GraphKitRelationship](http://graphkit.io/GK/GraphKitRelationship.png)
 
 ```swift
 let graph: Graph = Graph()
@@ -135,16 +135,24 @@ Notice that information about the relationship is stored within the _Employee_ R
 
 An **Action** is a model object that **forms a relationship between a collection of Entity subjects and a collection of Entity objects**. For example, "Apple Acquired Beats Electronics". The _Acquired_ Action captures the _Company_ Entities in a single relationship that may be used later to ask questions like, "which company acquired Beats Electronics?", or "what companies did Apple acquire?". In code, the following is how this would look.
 
+![GraphKitAction](http://graphkit.io/GK/GraphKitAction.png)
+
 ```swift
 let graph: Graph = Graph()
 
+// Create a Company Entity.
 let apple: Entity = Entity(type: "Company")
 apple["name"] = "Apple"
 
+// Create a Company Entity.
 let beats: Entity = Entity(type: "Company")
 beats["name"] = "Beats Electronics"
 
+// Create an Acquired Action.
 let acquired: Action = Action(type: "Acquired")
+acquired["acquisitionDate"] = "May 28, 2014"
+
+// Form the relationship.
 acquired.addSubject(apple)
 acquired.addObject(beats)
 

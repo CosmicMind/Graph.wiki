@@ -35,7 +35,7 @@ Since the value is of type _AnyObject_, it is possible to store binary data, suc
 
 ```swift
 let path: String = NSBundle.mainBundle().pathForResource("ElonMusk", ofType: "png")!
-person["image"] = UIImage(contentsOfFile: path)
+person["photo"] = UIImage(contentsOfFile: path)
 ```
 
 #### Accessing Property Key / Value Pairs
@@ -196,7 +196,7 @@ person.addGroup("Male")
 let company: Entity = Entity(type: "Company")
 company["name"] = "Tesla Motors"
 let path: String = NSBundle.mainBundle().pathForResource("TeslaMotors", ofType: "png")!
-company["image"] = UIImage(contentsOfFile: path)
+company["photo"] = UIImage(contentsOfFile: path)
 company.addGroup("Automotive")
 
 graph.save { (success: Bool, error: NSError?) in
