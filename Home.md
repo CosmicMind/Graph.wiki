@@ -152,7 +152,7 @@ beats["name"] = "Beats Electronics"
 let acquired: Action = Action(type: "Acquired")
 acquired["acquisitionDate"] = "May 28, 2014"
 
-// Form the relationship.
+// Form the action.
 acquired.addSubject(apple)
 acquired.addObject(beats)
 
