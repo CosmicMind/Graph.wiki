@@ -1,6 +1,6 @@
 A **Relationship** is a model object that **forms a relationship between two Entities**. For example, "Mark is an Employee of Facebook". _Mark_ and _Facebook_ are two Entities that form a Relationship -- of type _Employee_. In code, the following is how this would look.
 
-![GraphKitRelationship](http://graphkit.io/GK/GraphKitRelationship.png)
+![GraphRelationship](http://cosmicmind.io/GK/GraphRelationship.png)
 
 ```swift
 let graph: Graph = Graph()
