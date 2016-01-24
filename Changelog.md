@@ -1,5 +1,9 @@
 GraphKit is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 4.4.0
+
+* Data structures and algorithms are now in their own framework, [Algorithm](https://github.com/CosmicMind/Algorithm).
+
 ## 4.3.3
 
 * Added Actions example project.
