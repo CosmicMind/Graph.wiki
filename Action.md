@@ -1,6 +1,6 @@
 An **Action** is a model object that **forms a relationship between a collection of Entity subjects and a collection of Entity objects**. For example, "Apple Acquired Beats Electronics". The _Acquired_ Action captures the _Company_ Entities in a single relationship that may be used later to ask questions like, "which company acquired Beats Electronics?", or "what companies did Apple acquire?". In code, the following is how this would look.
 
-![GraphKitAction](http://graphkit.io/GK/GraphKitAction.png)
+![GraphAction](http://cosmicmind.io/GK/GraphAction.png)
 
 ```swift
 let graph: Graph = Graph()
