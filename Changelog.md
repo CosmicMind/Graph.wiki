@@ -1,5 +1,9 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.0.5
+
+* Added Graph.clear method to clear the datastore. 
+
 ## 1.0.4
 
 * Updated Graph async save to call delegation method on main thread to handle UI updates within delegation method calls. 
