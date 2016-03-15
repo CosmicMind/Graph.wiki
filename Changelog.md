@@ -1,5 +1,9 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.0.7
+
+* Disabled test coverage flag by default.
+
 ## 1.0.6
 
 * Eliminated Graph instantiation when seeking NSManagedObjectContext references.
