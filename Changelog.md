@@ -1,5 +1,9 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.0.9
+
+* Removed C-style for loops.
+
 ## 1.0.8
 
 * Added the ability to adjust the storage type, location, and name for Graph.
