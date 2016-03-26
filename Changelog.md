@@ -2,7 +2,7 @@ Graph is a growing project and will encounter changes throughout its development
 
 ## 1.0.9
 
-* Removed C-style for loops.
+* Removed c-style ```for``` loops.
 
 ## 1.0.8
 
