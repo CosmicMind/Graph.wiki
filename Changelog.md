@@ -1,5 +1,9 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.0.11
+
+* Removed c-style code.
+
 ## 1.0.10
 
 * Updated GraphObject to GraphNode to better resemble the GraphJS naming conventions.
