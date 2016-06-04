@@ -1,5 +1,11 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.1.0
+
+* Updated `addGroup` to `addToGroup` for `Entity`, `Relationship`, and `Action`.
+* Updated `removeGroup` to `removeFromGroup` for `Entity`, `Relationship`, and `Action`.
+* Updated `hasGroup` to `memberOfGroup` for `Entity`, `Relationship`, and `Action`.
+
 ## 1.0.13
 
 * Updated documentation for Entities, found [here](http://www.cosmicmind.io/graph/entity).
