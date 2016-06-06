@@ -1,5 +1,9 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.1.1
+
+* Updated documentation for `Entity`, `Relationship`, and `Action`.
+
 ## 1.1.0
 
 * Updated `addGroup` to `addToGroup` for `Entity`, `Relationship`, and `Action`.
