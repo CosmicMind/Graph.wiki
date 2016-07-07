@@ -1,5 +1,9 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.2.1
+
+* Added `fromCloud` boolean to `GraphDelegate` methods to allow the developer to know whether the update came from iCloud or local changes. 
+
 ## 1.2.0
 
 * Added iCloud support. 
