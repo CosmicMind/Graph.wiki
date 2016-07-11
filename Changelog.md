@@ -1,5 +1,9 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 1.2.3
+
+* Updated the notification handling for multi-graph instances.
+
 ## 1.2.2
 
 * Improvements to iCloud support. 
