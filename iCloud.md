@@ -1,3 +1,3 @@
-Apple's iCloud is a service that stores and shares content for users with an Apple ID and iCloud enabled account. Integrating the iCloud service with your application is an excellent way to improve the user experience across devices. As well, it acts as a backup tool, which protects your user's application data.
+Apple's iCloud is a service that stores and shares content for users with an Apple ID and iCloud enabled account. Integrating the iCloud service with your application is an excellent way to improve user experience across devices. As well, it acts as a backup tool, which protects your user's application data.
 
 In this tutorial, you will learn how to utilize Graph's iCloud support within your application. 
