@@ -1,5 +1,9 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.0.0
+
+* Complete rework.
+
 ## 1.2.3
 
 * Updated the notification handling for multi-graph instances.
