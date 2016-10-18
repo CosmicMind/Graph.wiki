@@ -1,19 +1,19 @@
-![Graph](http://www.cosmicmind.io/GK/Graph.png)
+![Graph](http://www.cosmicmind.io/graph/github/graph-logo.png)
 
 ## Welcome to Graph
 
-Graph is a data-driven framework for CoreData. It comes complete with iCloud support and the ability to create as many local and cloud instances as you would like.
+Graph is a semantic database that is used to create data-driven applications.
 
 ## Features
 
 - [x] iCloud Support
-- [x] Multi Storage Support
+- [x] Multi Local & Cloud Graphs
 - [x] Thread Safe
 - [x] Store Any Data Type, Including Binary Data
 - [x] Relationship Modeling
 - [x] Action Modeling For Analytics
 - [x] Model With Graph Theory and Set Theory
-- [x] Faceted Search API
+- [x] Asynchronous / Synchronous Search
 - [x] Asynchronous / Synchronous Saving
 - [x] Data-Driven Architecture
 - [x] Data Model Observation
@@ -22,8 +22,8 @@ Graph is a data-driven framework for CoreData. It comes complete with iCloud sup
 
 ## Requirements
 
-* iOS 8.0+ / Mac OS X 10.9+
-* Xcode 7.3+
+* iOS 8.0+ / Mac OS X 10.10+
+* Xcode 8.0+
 
 ## Communication
 
@@ -44,182 +44,97 @@ Visit the [Installation](https://github.com/CosmicMind/Graph/wiki/Installation) 
 
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the [Changelog](https://github.com/CosmicMind/Graph/wiki/Changelog) be reviewed prior to updating versions.
 
-## Examples
+# Examples
 
-* Visit the Examples directory to see example projects using Graph.
+The following are some examples to see how Graph may be used within your applications.
 
-## A Tour  
+* Visit the [Examples](https://github.com/CosmicMind/Graph/tree/development/Examples) directory to see example projects using Graph. Most examples use [CocoaPods](http://cocoapods.org) to install, so please open the project you are interested in and run the command `pod install` to get started.
 
-* [Entity](#entity)
-* [Relationship](#relationship)
-* [Action](#action)
-* [Data Driven](#data-driven)
-* [Faceted Search](#faceted-search)
+## Creating an Entity for an ImageCard
 
-<a name="entity"></a>
-## Entity
+An **Entity** is a model (data) object that represents a **person**, **place**, or **thing**. It may store property values, be a member of groups, and can be tagged.
 
-An Entity is a model object that represents a person, place, or thing. It may store property values and be a member of groups.
+In the following example, we create an ImageCard view using Material and populate it's properties with an entity that stores the data for that view.
 
-For example, creating a Person Entity:
+![Material Image](http://www.cosmicmind.io/gifs/white/image-card.gif)
+
+#### Creating data
 
 ```swift
 let graph = Graph()
 
-let person = Entity(type: "Person")
-person["firstName"] = "Elon"
-person["lastName"] = "Musk"
-person["age"] = 41
+let entity = Entity(type: "ImageCard")
+entity["title"] = "Graph"
+entity["detail"] = "Build Data-Driven Software"
+entity["content"] = "Graph is a semantic database that is used to create data-driven applications."
+entity["author"] = "CosmicMind"
+entity["image"] = UIImage.load(contentsOfFile: "frontier", ofType: "jpg")
 
-person.addToGroup("Male")
-person.addToGroup("Inspiring")
-
-graph.async()
+graph.sync()
 ```
 
-[Learn More About Entities](http://www.cosmicmind.io/graph/entity)
-
-<a name="relationship"></a>
-## Relationship
-
-A Relationship is a model object that forms a connection between two Entities. It may store property values and be a member of groups.
+#### Setting the view's properties
 
 ```swift
-let graph = Graph()
+imageCard.toolbar?.title = entity["title"] as? String
+imageCard.toolbar?.detail = entity["detail"] as? String
+imageCard.imageView?.image = entity["image"] as? UIImage
 
-let person = Entity(type: "Person")
-person["firstName"] = "Mark"
-person["lastName"] = "Zuckerberg"
+let contentLabel = UILabel()
+contentLabel.text = entity["content"] as? String
+imageCard.contentView = contentLabel
 
-let company = Entity(type: "Company")
-company["name"] = "Facebook"
-
-let employee = Relationship(type: "Employee")
-employee["startDate"] = "February 4, 2004"
-employee.addToGroup("CEO")
-employee.addToGroup("Founder")
-
-employee.subject = person
-employee.object = company
-
-graph.async()
+let authorLabel = UILabel()
+authorLabel.text = entity["author"] as? String
+imageCard.bottomBar?.centerViews = [authorLabel]
 ```
 
-[Learn More About Relationships](http://www.cosmicmind.io/graph/relationship)
+* Download the complete [ImageCard example](https://github.com/CosmicMind/Graph/tree/master/Examples/ImageCard).
+* Learn more about [Material's ImageCard](http://cosmicmind.io/material/imagecard).
 
-<a name="action"></a>
-## Action
 
-An Action is a model object that forms a connection between many Entities. It may store property values and be a member of groups.
+## Searching a list of users in realtime
+
+Using the **Search** API is incredibly flexible. In the following example, Search is used to create a live search on user names with a dynamic UI provided by [Material's SearchBar](http://cosmicmind.io/material/searchbar).
+
+![Material Image](http://www.cosmicmind.io/gifs/shared/search-bar-controller.gif)
+
+#### Preparing the search criteria
 
 ```swift
 let graph = Graph()
 
-let user = Entity(type: "User")
-user["name"] = "Daniel"
-
-let book1 = Entity(type: "Book")
-book1["title"] = "Learning Swift"
-book1.addToGroup("Programming")
-
-let book2 = Entity(type: "Book")
-book2["title"] = "The Holographic Universe"
-book2.addToGroup("Physics")
-
-let purchased = Action(type: "Purchased")
-purchased.addToGroup("Pending")
-
-purchased.addSubject(user)
-purchased.addObject(book1)
-purchased.addObject(book2)
-
-graph.async()
+let search = Search<Entity>(graph: graph).for(types: "User").where(properties: "name")
 ```
 
-[Learn More About Actions](http://www.cosmicmind.io/graph/action)
+#### Asynchronously searching graph
 
-<a name="data-driven"></a>
-## Data Driven
+```swift        
+search.async { [weak self, pattern = pattern] (users) in
 
-As data moves through your application, the state of information may be observed to create a reactive experience. Below is an example of watching when a "User Clicked a Button".
-
-```swift
-// Set Protocol to GraphDelegate.
-
-let graph = Graph()
-graph.delegate = self
-
-graph.watchForAction(types: ["Clicked"])
-
-let user: Entity = Entity(type: "User")
-let clicked = Action(type: "Clicked")
-let button = Entity(type: "Button")
-
-clicked.addSubject(user)
-clicked.addObject(button)
-
-graph.async()
-
-// Delegate method.
-func graphDidInsertAction(graph: Graph, action: Action, fromCloud: Bool) {
-    switch(action.type) {
-    case "Clicked":
-      print(action.subjects.first?.type) // User
-      print(action.objects.first?.type) // Button
-    case "Swiped":
-      // Handle swipe.
-    default:break
+	guard let regex = try? NSRegularExpression(pattern: pattern, options: []) else {
+	    return
     }
- }
-```
 
-<a name="faceted-search"></a>
-## Faceted Search
+	var data = [Entity]()
 
-To explore the intricate relationships within Graph, the search API adopts a faceted design. The below examples show how to use the _Graph_ search API:
+	for user in users {
+		if let name = user["name"] as? String {
+			let matches = regex.matches(in: name, range: NSRange(location: 0, length: name.utf16.count))
 
-Searching multiple Entity types.
-
-```swift
-let graph = Graph()
-let collection = graph.searchForEntity(types: ["Photo", "Video"])
-```
-
-Searching multiple Entity groups.
-
-```swift
-let graph = Graph()
-let collection = graph.searchForEntity(groups: ["Media", "Favorites"])
-```
-
-Searching multiple Entity properties.
-
-```swift
-let graph = Graph()
-let collection = graph.searchForEntity(properties: [(key: "name", value: "Eve"), ("age", 27)])
-```
-
-Searching multiple facets simultaneously will aggregate all results into a single collection.
-
-```swift
-let graph = Graph()
-let collection = graph.searchForEntity(types: ["Photo", "Friends"], groups: ["Media", "Favorites"])
-```
-
-Filters may be used to narrow in on a search result. For example, searching a book title and group within purchases.
-
-```swift
-let graph = Graph()
-
-let collection = graph.searchForAction(types: ["Purchased"]).filter { (action: Action) -> Bool in
-	if let entity = action.objects.first {
-		if "Book" == entity.type && "The Holographic Universe" == entity["title"] as? String  {
-			return entity.memberOfGroup("Physics")
+			if 0 < matches.count {
+				data.append(user)
+			}
 		}
 	}
-	return false
+
+	self?.tableView.data = data
 }
 ```
+
+* Download the complete [Search example](https://github.com/CosmicMind/Graph/tree/master/Examples/Search).
+* Learn more about [Material's SearchBar](http://cosmicmind.io/material/searchbar).
+
 
 ## License
 
