@@ -1,5 +1,9 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.0.3 
+
+* Updated the `Relationship` and `Action` API to return unique `subjects` and `objects` when using the `Array` search facility, [issue-119](https://github.com/CosmicMind/Graph/issues/119).
+
 ## 2.0.2
 
 * Updated `Relationship` API to return `subjects` and `objects` within a `Relationship` Array.
