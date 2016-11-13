@@ -1,5 +1,10 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.0.5
+
+* Reworked how `Relationship`'s `subject` and `object` are deleted when deleting an `Entity`. 
+* Added additional helpers for searching `Relationships` and `Actions`. 
+
 ## 2.0.4
 
 * Fixed issue where `Entity.relationships` and `Entity.actions` would potentially return an `Array` that has not been constructed.
