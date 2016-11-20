@@ -1,5 +1,9 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.0.6 
+
+* Watch defaults to a running state without needing to call the `Watch.resume` command.
+
 ## 2.0.5
 
 * Reworked how `Relationship`'s `subject` and `object` are deleted when deleting an `Entity`. 
