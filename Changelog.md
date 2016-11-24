@@ -1,5 +1,9 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.1.0
+
+* Moved iCloud related delegation methods from `WatchCloudDelegate` to `GraphDelegate`. More documentation can be found here with [Harness Apple's iCloud with Graph](http://cosmicmind.com/graph/icloud).  
+
 ## 2.0.6 
 
 * Watch defaults to a running state without needing to call the `Watch.resume` command.
