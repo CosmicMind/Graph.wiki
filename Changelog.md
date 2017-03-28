@@ -1,5 +1,9 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.1.3
+
+* Updated for Xcode 8.3.
+
 ## 2.1.2
 
 * [issue-123](https://github.com/CosmicMind/Graph/issues/123): Removed unused `Result` enum type that was conflicting with `Alamofire`. 
