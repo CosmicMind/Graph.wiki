@@ -1,5 +1,9 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.1.4
+
+* [issue-130](https://github.com/CosmicMind/Graph/issues/130): Updated README with correct sample links. 
+
 ## 2.1.3
 
 * Updated for Xcode 8.3.
