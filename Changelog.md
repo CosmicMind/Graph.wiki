@@ -1,5 +1,9 @@
 Graph is a growing project and will encounter changes throughout its development. It is recommended that the Changelog be reviewed prior to updating versions.
 
+## 2.2.0
+
+* Updated to `Swift 4.0`.
+
 ## 2.1.5
 
 * [pr-131](https://github.com/CosmicMind/Graph/pull/131): Merged PR-131, which allows for Package Manager to be used with Graph.
